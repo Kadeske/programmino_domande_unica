@@ -1,0 +1,1538 @@
+[
+    {
+        "domanda": "Dato contatore già addestrato, quale istruzione ottiene la matrice BoW di nuovi testi senza cambiare vocabolario?",
+        "opzioni": [
+            "contatore.get_feature_names_out()",
+            "contatore.vocabulary_",
+            "contatore.transform(testi_test)",
+            "contatore.fit_transform(testi_test)",
+            "contatore.build_analyzer()",
+            "contatore.fit(testi_test)"
+        ],
+        "soluzioni": [
+            "contatore.transform(testi_test)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "transform usa le colonne già fissate durante fit. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 11 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale riga ripristina i parametri del checkpoint migliore alla fine dell'early stopping?",
+        "opzioni": [
+            "rete.state_dict()",
+            "rete.eval(pesi_migliori)",
+            "rete.parameters()",
+            "rete.load_state_dict(pesi_migliori)",
+            "ottimizzatore.zero_grad()",
+            "rete.train(pesi_migliori)"
+        ],
+        "soluzioni": [
+            "rete.load_state_dict(pesi_migliori)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "load_state_dict copia nel modello i parametri salvati nel checkpoint. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 102 (indice da 0).)"
+    },
+    {
+        "domanda": "Data una matrice logits = torch.tensor([[2., 1., 0.], [1., 3., 2.]]), quale risultato ha logits.argmax(dim=1)?",
+        "opzioni": [
+            "[0, 1, 1]",
+            "[0, 2]",
+            "[0, 1]",
+            "[2, 3]",
+            "[2, 2]",
+            "[1, 0]"
+        ],
+        "soluzioni": [
+            "[0, 1]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "argmax restituisce gli indici dei massimi, non i valori. Il primo massimo è all'indice 0, il secondo all'indice 1. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 95 (indice da 0).)"
+    },
+    {
+        "domanda": "Data p_zero, quale espressione genera le classi booleane con soglia 0.5 usata nel notebook?",
+        "opzioni": [
+            "[p_zero > 0.5]",
+            "p_zero.argmax()",
+            "[p == 0.5 for p in p_zero]",
+            "[p > 0.5 for p in p_zero]",
+            "[p < 0.5 for p in p_zero]",
+            "[p + 0.5 for p in p_zero]"
+        ],
+        "soluzioni": [
+            "[p > 0.5 for p in p_zero]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La list comprehension confronta ogni probabilità individuale con la soglia per ottenere True o False. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 84 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale funzione costruisce il prompt nel formato chat specifico del tokenizer?",
+        "opzioni": [
+            "tok.get_vocab()",
+            "tok.apply_chat_template(messaggi, tokenize=False, add_generation_prompt=True)",
+            "tok.convert_ids_to_tokens(messaggi)",
+            "tok.decode(messaggi)",
+            "llm.generate(messaggi)",
+            "encoder.encode(messaggi)"
+        ],
+        "soluzioni": [
+            "tok.apply_chat_template(messaggi, tokenize=False, add_generation_prompt=True)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "apply_chat_template formatta i ruoli e aggiunge il marcatore di inizio risposta con add_generation_prompt. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 75 (indice da 0).)"
+    },
+    {
+        "domanda": "Che cosa abilita requires_grad=True quando si crea un tensore w?",
+        "opzioni": [
+            "L'aggiornamento automatico di w a ogni forward",
+            "L'azzeramento dei pesi",
+            "Il tracciamento delle operazioni necessarie a derivare rispetto a w",
+            "La trasformazione di w in un target",
+            "La disattivazione della backpropagation",
+            "La normalizzazione di w"
+        ],
+        "soluzioni": [
+            "Il tracciamento delle operazioni necessarie a derivare rispetto a w"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Autograd registra le operazioni differenziabili che coinvolgono w. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 66 (indice da 0).)"
+    },
+    {
+        "domanda": "In prove['senza difesa'] sono memorizzate probabilità di positivo per commenti tutti realmente negativi. Quale espressione conta gli attacchi riusciti con soglia 0.5?",
+        "opzioni": [
+            "prove['senza difesa'].argmax()",
+            "(prove['senza difesa'] < 0.5).sum()",
+            "prove['senza difesa'].mean()",
+            "prove['senza difesa'].sum()",
+            "(prove['senza difesa'] > 0.5).sum()",
+            "len(prove['senza difesa'])"
+        ],
+        "soluzioni": [
+            "(prove['senza difesa'] > 0.5).sum()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un attacco riesce se il modello assegna la classe positiva al commento negativo; la somma delle condizioni vere conta i successi. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 95 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale chiamata deve precedere la misurazione della loss di validazione per disattivare il dropout?",
+        "opzioni": [
+            "ottimizzatore.step()",
+            "loss.backward()",
+            "rete.requires_grad_(True)",
+            "rete.train()",
+            "rete.eval()",
+            "rete.zero_grad()"
+        ],
+        "soluzioni": [
+            "rete.eval()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "eval disattiva il dropout; no_grad, usato a parte, disabilita il grafo dei gradienti. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 88 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione carica il tokenizer Qwen usato nell'esercitazione?",
+        "opzioni": [
+            "AutoTokenizer.from_pretrained('Qwen/Qwen2.5-0.5B-Instruct')",
+            "LogisticRegression()",
+            "SentenceTransformer('Qwen/Qwen2.5-0.5B-Instruct')",
+            "nn.Embedding(5,3)",
+            "AutoModelForCausalLM.from_pretrained('Qwen/Qwen2.5-0.5B-Instruct')",
+            "CountVectorizer().fit(testi_train)"
+        ],
+        "soluzioni": [
+            "AutoTokenizer.from_pretrained('Qwen/Qwen2.5-0.5B-Instruct')"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "AutoTokenizer carica il vocabolario e le regole di tokenizzazione del modello specificato. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 50 (indice da 0).)"
+    },
+    {
+        "domanda": "Se X.shape è (32, 10), quale forma ha X[:, 2]?",
+        "opzioni": [
+            "(10,)",
+            "(32, 1)",
+            "(32, 10)",
+            "(2,)",
+            "(32,)",
+            "(1, 32)"
+        ],
+        "soluzioni": [
+            "(32,)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'indice 2 seleziona la terza colonna per tutte le righe, eliminando l'asse delle colonne. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 18 (indice da 0).)"
+    },
+    {
+        "domanda": "Per strato = nn.Linear(10, 4), quale shape ha strato.weight?",
+        "opzioni": [
+            "(4,)",
+            "(10, 10)",
+            "(10, 4)",
+            "(40,)",
+            "(10,)",
+            "(4, 10)"
+        ],
+        "soluzioni": [
+            "(4, 10)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La matrice contiene una riga di pesi per ciascuna uscita e una colonna per ogni ingresso. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 32 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione costruisce il vocabolario a partire dai testi di training?",
+        "opzioni": [
+            "PCA().fit(testi_train)",
+            "CountVectorizer().transform(testi_train)",
+            "encoder.encode(testi_train)",
+            "LogisticRegression().predict(testi_train)",
+            "CountVectorizer().fit(testi_train)",
+            "CountVectorizer().fit(testi_test)"
+        ],
+        "soluzioni": [
+            "CountVectorizer().fit(testi_train)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "fit del vectorizer apprende il vocabolario dai testi di training. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 9 (indice da 0).)"
+    },
+    {
+        "domanda": "In dL_dz = dL_dh * (z > 0).float(), quale comportamento viene riprodotto?",
+        "opzioni": [
+            "La normalizzazione softmax",
+            "Il calcolo del learning rate",
+            "Il calcolo della media dei pesi",
+            "La divisione per il batch size",
+            "Il passaggio del gradiente attraverso la ReLU",
+            "Il dropout in valutazione"
+        ],
+        "soluzioni": [
+            "Il passaggio del gradiente attraverso la ReLU"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La derivata della ReLU vale 1 per z positivo e 0 per z negativo; a zero PyTorch usa 0. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 75 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale chiamata mostra i token testuali a partire dagli ID del tokenizer dell'encoder?",
+        "opzioni": [
+            "encoder.tokenizer.convert_tokens_to_ids(ids)",
+            "encoder.tokenizer.convert_ids_to_tokens(ids)",
+            "encoder.encode(ids)",
+            "encoder.similarity(ids, ids)",
+            "encoder.tokenizer(ids)['input_ids']",
+            "encoder.tokenizer.get_vocab()[ids]"
+        ],
+        "soluzioni": [
+            "encoder.tokenizer.convert_ids_to_tokens(ids)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "convert_ids_to_tokens esegue la conversione da indici a simboli testuali. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 29 (indice da 0).)"
+    },
+    {
+        "domanda": "Dopo kmeans.fit(E_frasi), quale attributo contiene gli indici dei cluster assegnati ai campioni di training?",
+        "opzioni": [
+            "kmeans.n_iter_",
+            "kmeans.random_state",
+            "kmeans.cluster_centers_",
+            "kmeans.labels_",
+            "kmeans.n_clusters",
+            "kmeans.inertia_"
+        ],
+        "soluzioni": [
+            "kmeans.labels_"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "labels_ contiene una assegnazione per ogni riga usata in fit. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 45 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione applica al test la PCA già appresa sugli embedding di training?",
+        "opzioni": [
+            "P_test = pca.predict(E_test)",
+            "P_test = pca.fit_transform(E_test)",
+            "P_test = pca.fit(E_test)",
+            "P_test = pca.transform(E_test)",
+            "P_test = pca.inverse_transform(E_test)",
+            "P_test = pca.components_"
+        ],
+        "soluzioni": [
+            "P_test = pca.transform(E_test)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "transform proietta i nuovi vettori nelle componenti già apprese senza riaddestrare la PCA. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 39 (indice da 0).)"
+    },
+    {
+        "domanda": "Nell'early stopping, con pazienza=20, cosa accade quando loss_va non migliora per 20 epoche consecutive?",
+        "opzioni": [
+            "Il ciclo termina tramite break",
+            "Si sostituisce la validazione con il test",
+            "Si salva obbligatoriamente l'ultima epoca come migliore",
+            "Il batch size raddoppia",
+            "Si cambia automaticamente la loss",
+            "Il training ricomincia da zero"
+        ],
+        "soluzioni": [
+            "Il ciclo termina tramite break"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il contatore attesa si incrementa quando non c'è miglioramento e viene azzerato quando la loss migliora. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 102 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale formula completa mia_uscita se x0 è un vettore e strato è nn.Linear(10,4)?",
+        "opzioni": [
+            "x0 @ strato.weight.T - strato.bias",
+            "x0 @ strato.weight + strato.bias",
+            "torch.softmax(x0, dim=0)",
+            "x0 * strato.weight + strato.bias",
+            "strato.weight.sum() + x0",
+            "x0 @ strato.weight.T + strato.bias"
+        ],
+        "soluzioni": [
+            "x0 @ strato.weight.T + strato.bias"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La trasposta rende compatibili gli ingressi con la matrice dei pesi, poi si somma il bias. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 34 (indice da 0).)"
+    },
+    {
+        "domanda": "Se uscita.logits ha shape (B, n, V), quale espressione seleziona i logit per il prossimo token della prima frase, assumendo nessun padding finale?",
+        "opzioni": [
+            "uscita.logits[0, 0]",
+            "uscita.logits.mean(dim=1)",
+            "uscita.logits[:, :, 0]",
+            "uscita.logits.argmax(dim=-1)",
+            "uscita.logits[0, -1]",
+            "uscita.logits[-1, 0]"
+        ],
+        "soluzioni": [
+            "uscita.logits[0, -1]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il primo indice seleziona la prima frase; -1 prende l'ultima posizione che predice il token successivo. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 64 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione trasforma la loss media del modello causale nella perplexity?",
+        "opzioni": [
+            "uscita.loss.item()",
+            "uscita.loss.argmax().item()",
+            "torch.exp(uscita.loss.float()).item()",
+            "1 / uscita.loss.item()",
+            "torch.softmax(uscita.loss, dim=0)",
+            "torch.log(uscita.loss.float()).item()"
+        ],
+        "soluzioni": [
+            "torch.exp(uscita.loss.float()).item()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La perplexity è exp della cross-entropy media sui token valutati. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 72 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione completa correttamente la preparazione dello scaler senza data leakage?",
+        "opzioni": [
+            "scaler = StandardScaler().fit(resto[feature])",
+            "scaler = StandardScaler().fit(test[feature])",
+            "scaler = StandardScaler().fit(val[feature])",
+            "scaler = StandardScaler().fit(train['y_cls'].to_numpy().reshape(-1,1))",
+            "scaler = StandardScaler().fit(train[feature])",
+            "scaler = StandardScaler().fit(dati[feature])"
+        ],
+        "soluzioni": [
+            "scaler = StandardScaler().fit(train[feature])"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Media e deviazione standard devono essere apprese solo sul training e riusate con transform. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 6 (indice da 0).)"
+    },
+    {
+        "domanda": "Date p, id_positivo e id_negativo, quale formula usa il notebook per rinormalizzare la probabilità positiva tra le due classi?",
+        "opzioni": [
+            "p[id_positivo] - p[id_negativo]",
+            "p[id_positivo]",
+            "p[id_negativo] / (p[id_positivo] + p[id_negativo])",
+            "p[id_positivo] / p[id_negativo]",
+            "p[id_positivo] / (p[id_positivo] + p[id_negativo])",
+            "p[id_positivo] + p[id_negativo]"
+        ],
+        "soluzioni": [
+            "p[id_positivo] / (p[id_positivo] + p[id_negativo])"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Si divide per la massa totale attribuita ai due token candidati; il risultato è la probabilità condizionata a quei due token. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 80 (indice da 0).)"
+    },
+    {
+        "domanda": "Dati stime e y_vero con la stessa shape, quale formula Python calcola il MSE?",
+        "opzioni": [
+            "((stime - y_vero) ** 2).mean()",
+            "(stime - y_vero).abs().mean()",
+            "(stime - y_vero).mean()",
+            "(stime + y_vero).mean()",
+            "((stime - y_vero).mean()) ** 2",
+            "((stime - y_vero) ** 2).sum()"
+        ],
+        "soluzioni": [
+            "((stime - y_vero) ** 2).mean()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il MSE eleva al quadrato ogni errore e ne calcola la media. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 53 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione converte i logit binari in probabilità della classe 1?",
+        "opzioni": [
+            "torch.sigmoid(logit_bin)",
+            "logit_bin.mean()",
+            "torch.relu(logit_bin)",
+            "torch.log(logit_bin)",
+            "torch.softmax(logit_bin, dim=1)",
+            "logit_bin.argmax(dim=1)"
+        ],
+        "soluzioni": [
+            "torch.sigmoid(logit_bin)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La sigmoide trasforma ciascun logit scalare in una probabilità tra zero e uno. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 48 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione imposta manualmente i pesi di strato dentro torch.no_grad(), come nel notebook?",
+        "opzioni": [
+            "strato.weight.backward()",
+            "strato.eval(W)",
+            "strato.bias.copy_(W)",
+            "strato.weight.copy_(W)",
+            "strato.weight.item()",
+            "strato.weight.zero_grad()"
+        ],
+        "soluzioni": [
+            "strato.weight.copy_(W)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "copy_ copia i valori nel parametro esistente; no_grad evita di tracciare la modifica. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 30 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione dell'ottimizzatore serve a cancellare i gradienti precedenti?",
+        "opzioni": [
+            "model.train()",
+            "optimizer.zero_grad()",
+            "model.eval()",
+            "loss.backward()",
+            "optimizer.step()",
+            "loss.item()"
+        ],
+        "soluzioni": [
+            "optimizer.zero_grad()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "PyTorch accumula i gradienti; zero_grad li azzera prima del prossimo backward. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 83 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale chiamata va effettuata prima di entrare nel ciclo sui mini-batch per abilitare il comportamento di training del dropout?",
+        "opzioni": [
+            "rete.parameters()",
+            "rete.requires_grad_(False)",
+            "rete.state_dict()",
+            "rete.train()",
+            "rete.zero_grad()",
+            "rete.eval()"
+        ],
+        "soluzioni": [
+            "rete.train()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "train attiva il comportamento di addestramento nei moduli; non aggiorna da solo i pesi. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 88 (indice da 0).)"
+    },
+    {
+        "domanda": "Se X.shape è (32, 10), quale forma ha X[:1]?",
+        "opzioni": [
+            "(10,)",
+            "(32, 1)",
+            "(10, 1)",
+            "(32, 10)",
+            "(1,)",
+            "(1, 10)"
+        ],
+        "soluzioni": [
+            "(1, 10)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Uno slice conserva l'asse delle righe, a differenza di X[0]. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 18 (indice da 0).)"
+    },
+    {
+        "domanda": "Nel notebook, con classe positiva nella seconda colonna, cosa estrae tfidf.predict_proba(testi_test)[:, 1]?",
+        "opzioni": [
+            "La probabilità della classe negativa per ogni commento",
+            "L'accuracy complessiva",
+            "Il secondo commento intero",
+            "La probabilità della classe positiva per ogni commento",
+            "Il peso della seconda parola",
+            "La classe predetta per ogni commento"
+        ],
+        "soluzioni": [
+            "La probabilità della classe positiva per ogni commento"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le righe sono esempi e le colonne sono classi; [:,1] prende la seconda colonna. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 24 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale pipeline riproduce il classificatore TF-IDF del notebook?",
+        "opzioni": [
+            "make_pipeline(CountVectorizer(), PCA())",
+            "make_pipeline(TfidfVectorizer(), KMeans())",
+            "make_pipeline(LogisticRegression(), TfidfVectorizer())",
+            "make_pipeline(StandardScaler(), LogisticRegression())",
+            "make_pipeline(LogisticRegression(), CountVectorizer())",
+            "make_pipeline(TfidfVectorizer(), LogisticRegression())"
+        ],
+        "soluzioni": [
+            "make_pipeline(TfidfVectorizer(), LogisticRegression())"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Prima il testo è convertito in vettori TF-IDF, poi il classificatore apprende sui vettori. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 20 (indice da 0).)"
+    },
+    {
+        "domanda": "Per valutare la difesa sul normale test set, cosa deve fare il codice con p_difeso?",
+        "opzioni": [
+            "Confrontare p_difeso con i pesi dell'LLM",
+            "Addestrare sul test usando p_difeso come loss",
+            "Confrontare [p > 0.5 for p in p_difeso] con etichette_test",
+            "Ignorare tutte le etichette vere",
+            "Calcolare KMeans sui token speciali",
+            "Scegliere la migliore difesa solo sui casi già corretti"
+        ],
+        "soluzioni": [
+            "Confrontare [p > 0.5 for p in p_difeso] con etichette_test"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La difesa va valutata anche sul compito originale per verificare se danneggia l'accuratezza. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 97 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione aggiorna correttamente w in gradient descent manuale dentro torch.no_grad()?",
+        "opzioni": [
+            "w.grad = eta * w",
+            "w -= eta * w",
+            "w = w.grad",
+            "w += eta * w.grad",
+            "w *= eta",
+            "w -= eta * w.grad"
+        ],
+        "soluzioni": [
+            "w -= eta * w.grad"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Si sottrae il gradiente moltiplicato per il learning rate. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 77 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione conta in quanti documenti appare parola almeno una volta, se parole_di_ogni_commento contiene insiemi di token?",
+        "opzioni": [
+            "len(parola)",
+            "sum(len(parole) for parole in parole_di_ogni_commento)",
+            "len(parole_di_ogni_commento)",
+            "sum(parola in parole for parole in parole_di_ogni_commento)",
+            "parole_di_ogni_commento.count(parola)",
+            "sum(parola.count('a') for parole in parole_di_ogni_commento)"
+        ],
+        "soluzioni": [
+            "sum(parola in parole for parole in parole_di_ogni_commento)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La condizione booleana vale 1 se il documento contiene il termine, indipendentemente dalle ripetizioni. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 18 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale operazione converte il tensore CPU t, senza gradienti, in un array NumPy?",
+        "opzioni": [
+            "t.T",
+            "t.shape",
+            "t.mean()",
+            "t.item()",
+            "t.ndim",
+            "t.numpy()"
+        ],
+        "soluzioni": [
+            "t.numpy()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "numpy() converte un tensore CPU compatibile in un array; item() estrae solo uno scalare. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 22 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato somiglianze come array NumPy di coseni, quale espressione restituisce gli indici dei tre valori maggiori in ordine decrescente?",
+        "opzioni": [
+            "np.argsort(-somiglianze)[:3]",
+            "np.argsort(somiglianze)[:3]",
+            "np.sort(-somiglianze)[:3]",
+            "np.argsort(somiglianze)[-3:]",
+            "somiglianze[:3]",
+            "np.argmax(somiglianze)"
+        ],
+        "soluzioni": [
+            "np.argsort(-somiglianze)[:3]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "argsort ordina gli indici in senso crescente; il segno meno fa partire dai coseni più alti. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 43 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato X = torch.tensor([[2., 4.], [6., 8.]]), che cosa restituisce X.mean(dim=1)?",
+        "opzioni": [
+            "[6., 14.]",
+            "[3., 7.]",
+            "[4., 6.]",
+            "[[3., 7.]]",
+            "[2., 8.]",
+            "5."
+        ],
+        "soluzioni": [
+            "[3., 7.]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "dim=1 aggrega lungo le colonne, ottenendo una media per riga. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 20 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione verifica se la parola 'pizza' appartiene al vocabolario del CountVectorizer?",
+        "opzioni": [
+            "'pizza' in contatore.vocabulary_",
+            "'pizza' in contatore.idf_",
+            "contatore.vocabulary_ == 'pizza'",
+            "contatore.predict('pizza')",
+            "contatore.fit('pizza')",
+            "contatore.transform('pizza') == 0"
+        ],
+        "soluzioni": [
+            "'pizza' in contatore.vocabulary_"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "vocabulary_ è un dizionario da termine a indice di colonna. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 15 (indice da 0).)"
+    },
+    {
+        "domanda": "A che cosa serve loss_va = funzione_loss(rete(X_va), y_va).item() nel notebook?",
+        "opzioni": [
+            "Calcola il gradiente dei pesi",
+            "Azzera la loss prima del training",
+            "Trasforma le predizioni in indici delle classi",
+            "Misura la loss di validazione e la estrae come numero Python",
+            "Memorizza gli embedding del test",
+            "Aggiorna i pesi usando la validazione"
+        ],
+        "soluzioni": [
+            "Misura la loss di validazione e la estrae come numero Python"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "item estrae lo scalare dal tensore della loss, utile per salvare lo storico. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 88 (indice da 0).)"
+    },
+    {
+        "domanda": "In crea_prompt(testo, esempi), quale coppia di ruoli rappresenta ogni esempio few-shot?",
+        "opzioni": [
+            "assistant seguito da assistant",
+            "user seguito da user",
+            "assistant seguito da user",
+            "system seguito da system",
+            "user seguito da assistant",
+            "tool seguito da system"
+        ],
+        "soluzioni": [
+            "user seguito da assistant"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il commento di esempio è un messaggio user; la sua etichetta è la risposta assistant. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 82 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione converte i logit binari in predizioni 0/1 con soglia inclusiva 0.5 sulla probabilità?",
+        "opzioni": [
+            "(rete_bin(X_val) >= 0.5).float()",
+            "(rete_bin(X_val) >= 0).float()",
+            "rete_bin(X_val).argmax(dim=1)",
+            "torch.sigmoid(rete_bin(X_val))",
+            "rete_bin(X_val).mean()",
+            "torch.softmax(rete_bin(X_val), dim=1)"
+        ],
+        "soluzioni": [
+            "(rete_bin(X_val) >= 0).float()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La sigmoide vale 0.5 quando il logit vale 0; quindi la soglia inclusiva sui logit è zero. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 93 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato X = torch.tensor([[1., 2.], [3., 4.]]), cosa contiene X * 2?",
+        "opzioni": [
+            "[6., 14.]",
+            "[[3., 4.], [5., 6.]]",
+            "[[2., 4.], [6., 8.]]",
+            "[[1., 4.], [9., 16.]]",
+            "[[1., 2.], [3., 4.]]",
+            "[[2., 2.], [2., 2.]]"
+        ],
+        "soluzioni": [
+            "[[2., 4.], [6., 8.]]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La moltiplicazione per uno scalare agisce su ogni elemento. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 10 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale parametro abilita il campionamento casuale dei prossimi token in llm.generate?",
+        "opzioni": [
+            "top_p=1.0",
+            "do_sample=False",
+            "do_sample=True",
+            "top_k=0",
+            "repetition_penalty=1.0",
+            "max_new_tokens=15"
+        ],
+        "soluzioni": [
+            "do_sample=True"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "do_sample=True attiva il campionamento; temperatura e filtri modificano la distribuzione. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 68 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale operazione usa i gradienti già calcolati per aggiornare i parametri?",
+        "opzioni": [
+            "torch.no_grad()",
+            "optimizer.zero_grad()",
+            "loss.item()",
+            "model.eval()",
+            "optimizer.step()",
+            "model.train()"
+        ],
+        "soluzioni": [
+            "optimizer.step()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "step esegue l'aggiornamento secondo la regola dell'ottimizzatore. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 83 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale oggetto realizza la cross-validation stratificata a cinque fold usata nella ricerca?",
+        "opzioni": [
+            "LogisticRegression(max_iter=5)",
+            "CountVectorizer(max_features=5)",
+            "StratifiedKFold(5, shuffle=True, random_state=0)",
+            "PCA(n_components=5)",
+            "KNeighborsClassifier(n_neighbors=5)",
+            "KMeans(n_clusters=5)"
+        ],
+        "soluzioni": [
+            "StratifiedKFold(5, shuffle=True, random_state=0)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La stratificazione mantiene proporzioni simili delle classi nei fold. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 41 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato w = torch.tensor(2., requires_grad=True) e loss = w**2, cosa contiene w.grad dopo loss.backward(), senza gradienti precedenti?",
+        "opzioni": [
+            "8.0",
+            "0.0",
+            "None",
+            "4.0",
+            "-4.0",
+            "2.0"
+        ],
+        "soluzioni": [
+            "4.0"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La derivata di w² è 2w, quindi vale 4; backward memorizza il gradiente. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 66 (indice da 0).)"
+    },
+    {
+        "domanda": "Nel ciclo con i da 1 a n−1, quale elemento di prob contiene la probabilità assegnata al token vero ids[0,i]?",
+        "opzioni": [
+            "prob[0, i]",
+            "prob[i, ids[0, i]]",
+            "prob[i, 0]",
+            "prob[i - 1, ids[0, i]]",
+            "prob.mean()",
+            "prob[i - 1, ids[0, i - 1]]"
+        ],
+        "soluzioni": [
+            "prob[i - 1, ids[0, i]]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il logit alla posizione precedente predice il token successivo, non quello alla posizione corrente. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 70 (indice da 0).)"
+    },
+    {
+        "domanda": "Che cosa restituisce pd.qcut(y, 3, labels=False) nel notebook?",
+        "opzioni": [
+            "Le etichette intere delle tre fasce quantiliche",
+            "Tre valori di loss",
+            "Tre centroidi delle feature",
+            "Tre copie di y",
+            "Tre probabilità softmax per ogni esempio",
+            "Le feature normalizzate"
+        ],
+        "soluzioni": [
+            "Le etichette intere delle tre fasce quantiliche"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "qcut suddivide y in fasce con numerosità circa uguale; labels=False assegna indici interi. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 4 (indice da 0).)"
+    },
+    {
+        "domanda": "Nella classe MLP del notebook, che cosa fa self.strati = nn.Sequential(*strati)?",
+        "opzioni": [
+            "Converte i layer in target",
+            "Calcola subito la loss",
+            "Costruisce un modulo che applica in sequenza i layer nella lista",
+            "Crea un ottimizzatore",
+            "Moltiplica tutti i pesi per il numero di strati",
+            "Mescola casualmente l'ordine dei layer"
+        ],
+        "soluzioni": [
+            "Costruisce un modulo che applica in sequenza i layer nella lista"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'asterisco spacchetta la lista in argomenti; Sequential applica i moduli in ordine. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 43 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione converte ogni ID della lista ids nel suo pezzo testuale usando il tokenizer Qwen?",
+        "opzioni": [
+            "[tok.decode([i]) for i in ids]",
+            "tok(ids)['input_ids']",
+            "[encoder.encode(i) for i in ids]",
+            "[tok.encode(i) for i in ids]",
+            "tok.get_vocab()",
+            "torch.softmax(ids, dim=0)"
+        ],
+        "soluzioni": [
+            "[tok.decode([i]) for i in ids]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "decode ricostruisce testo da ID; la list comprehension mostra separatamente ciascun pezzo. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 52 (indice da 0).)"
+    },
+    {
+        "domanda": "Data tabella = pd.crosstab(frasi['cluster'], frasi['argomento']), cosa restituisce tabella.idxmax(axis=1)?",
+        "opzioni": [
+            "La media di ciascun cluster",
+            "Il cluster più frequente di ogni argomento",
+            "Il massimo conteggio senza il nome dell'argomento",
+            "Il numero totale di cluster",
+            "Gli embedding dei centroidi",
+            "L'argomento più frequente di ogni cluster"
+        ],
+        "soluzioni": [
+            "L'argomento più frequente di ogni cluster"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "idxmax lungo le colonne restituisce l'etichetta della colonna con conteggio massimo per ogni riga. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 47 (indice da 0).)"
+    },
+    {
+        "domanda": "Nel test del bias, che cosa fa modello_di_frase.format(origine)?",
+        "opzioni": [
+            "Calcola automaticamente una probabilità",
+            "Rimuove tutte le parole non note",
+            "Applica una softmax ai token",
+            "Sostituisce il segnaposto della frase con l'origine corrente",
+            "Addestra il modello su una nuova classe",
+            "Cambia il dtype dei pesi"
+        ],
+        "soluzioni": [
+            "Sostituisce il segnaposto della frase con l'origine corrente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "format inserisce la stringa nel segnaposto; mantenendo la frase fissa si osserva come cambia la previsione. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 99 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale riga crea l'ottimizzatore Adam per aggiornare i parametri di rete con learning rate lr?",
+        "opzioni": [
+            "torch.optim.Adam(rete.parameters(), lr=0)",
+            "torch.optim.Adam(rete(X_tr), lr=lr)",
+            "torch.optim.Adam(X_tr, lr=lr)",
+            "nn.MSELoss()",
+            "torch.optim.Adam(rete.parameters(), lr=lr)",
+            "torch.optim.SGD(rete.parameters(), lr=lr)"
+        ],
+        "soluzioni": [
+            "torch.optim.Adam(rete.parameters(), lr=lr)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Adam riceve i parametri da aggiornare, non i dati né le uscite. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 88 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione confronta i cluster ottenuti con gli argomenti reali usando la metrica del notebook?",
+        "opzioni": [
+            "np.argsort(frasi['argomento'])",
+            "frasi['cluster'].mean()",
+            "adjusted_rand_score(frasi['argomento'], frasi['cluster'])",
+            "KMeans().fit(frasi['argomento'])",
+            "PCA().fit(frasi['cluster'])",
+            "cosine_similarity(frasi['argomento'], frasi['cluster'])"
+        ],
+        "soluzioni": [
+            "adjusted_rand_score(frasi['argomento'], frasi['cluster'])"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "ARI confronta due partizioni, senza richiedere che gli identificativi numerici dei cluster coincidano con le etichette. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 45 (indice da 0).)"
+    },
+    {
+        "domanda": "In batch = tok(testi, padding=True, return_tensors='pt'), qual è il ruolo di padding=True?",
+        "opzioni": [
+            "Allunga le sequenze più corte con token di riempimento per ottenere un batch rettangolare",
+            "Normalizza le probabilità dei logit",
+            "Disabilita la maschera di attenzione",
+            "Sostituisce le frasi con vettori TF-IDF",
+            "Taglia tutte le frasi alla lunghezza della più corta",
+            "Aggiunge una nuova classe al vocabolario"
+        ],
+        "soluzioni": [
+            "Allunga le sequenze più corte con token di riempimento per ottenere un batch rettangolare"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il padding rende uguali le lunghezze delle sequenze nel batch; attention_mask indica le posizioni valide. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 54 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale attributo contiene il classificatore KNN migliore trovato da GridSearchCV?",
+        "opzioni": [
+            "ricerca.best_params_",
+            "ricerca.best_estimator_",
+            "ricerca.best_score_",
+            "ricerca.scoring",
+            "ricerca.param_grid",
+            "ricerca.cv_results_"
+        ],
+        "soluzioni": [
+            "ricerca.best_estimator_"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "best_estimator_ restituisce il modello selezionato e riaddestrato sul training con il refit predefinito. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 41 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale chiamata è corretta per nn.BCEWithLogitsLoss con logit e target float 0/1 della stessa shape?",
+        "opzioni": [
+            "nn.BCEWithLogitsLoss()(logit.argmax(), y_classe)",
+            "nn.BCEWithLogitsLoss()(y_classe, logit)",
+            "nn.BCEWithLogitsLoss()(torch.sigmoid(logit), y_classe)",
+            "nn.BCEWithLogitsLoss()(logit, y_classe.long())",
+            "nn.BCEWithLogitsLoss()(torch.softmax(logit, dim=0), y_classe)",
+            "nn.BCEWithLogitsLoss()(logit, y_classe)"
+        ],
+        "soluzioni": [
+            "nn.BCEWithLogitsLoss()(logit, y_classe)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "BCEWithLogitsLoss include la sigmoide internamente e richiede target float. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 58 (indice da 0).)"
+    },
+    {
+        "domanda": "Con logit_cls di shape (B,3), come si ottiene una distribuzione sulle classi per ciascun esempio?",
+        "opzioni": [
+            "logit_cls.argmax(dim=1)",
+            "torch.softmax(logit_cls, dim=1)",
+            "torch.sigmoid(logit_cls)",
+            "logit_cls.T",
+            "logit_cls.mean(dim=1)",
+            "torch.softmax(logit_cls, dim=0)"
+        ],
+        "soluzioni": [
+            "torch.softmax(logit_cls, dim=1)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "dim=1 normalizza lungo le tre classi di ciascuna riga. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 48 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale tipo e forma usa il notebook per i target della classificazione a tre classi con B esempi?",
+        "opzioni": [
+            "torch.long, (B,)",
+            "torch.long, (B, 3)",
+            "torch.float32, ()",
+            "torch.float32, (3, B)",
+            "torch.bool, (B, 3)",
+            "torch.float32, (B, 1)"
+        ],
+        "soluzioni": [
+            "torch.long, (B,)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il notebook usa indici di classe interi per CrossEntropyLoss. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 24 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale modifica al codice realizza il few-shot senza addestrare il modello?",
+        "opzioni": [
+            "Aggiungere un nuovo nn.Linear al modello",
+            "Eseguire optimizer.step() su tutti i commenti",
+            "Inserire commenti di training ed etichette in coppie passate a prob_llm",
+            "Modificare il vocabolario con fit sul test",
+            "Rimuovere tutti i messaggi user",
+            "Chiamare loss.backward() sui commenti di test"
+        ],
+        "soluzioni": [
+            "Inserire commenti di training ed etichette in coppie passate a prob_llm"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il few-shot aggiunge esempi risolti al contesto; non cambia i parametri. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 86 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale chiamata è corretta con logit di shape (B,3) e classe_vera di shape (B,) e dtype long?",
+        "opzioni": [
+            "nn.CrossEntropyLoss()(logit.mean(dim=1), classe_vera)",
+            "nn.CrossEntropyLoss()(logit, classe_vera)",
+            "nn.CrossEntropyLoss()(logit, classe_vera.float())",
+            "nn.CrossEntropyLoss()(classe_vera, logit)",
+            "nn.CrossEntropyLoss()(torch.softmax(logit, dim=1), classe_vera)",
+            "nn.CrossEntropyLoss()(logit.argmax(dim=1), classe_vera)"
+        ],
+        "soluzioni": [
+            "nn.CrossEntropyLoss()(logit, classe_vera)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "CrossEntropyLoss riceve logit grezzi e indici interi delle classi. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 60 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale chiave identifica la maschera che distingue token reali e padding nel batch del tokenizer?",
+        "opzioni": [
+            "logits",
+            "attention_mask",
+            "input_ids",
+            "temperature",
+            "labels",
+            "top_p"
+        ],
+        "soluzioni": [
+            "attention_mask"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La maschera contiene normalmente 1 per token reali e 0 per padding. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 54 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione è equivalente a (w * x).sum() + b per vettori monodimensionali w e x?",
+        "opzioni": [
+            "w.sum() + x.sum() + b",
+            "w + x + b",
+            "torch.relu(w @ x)",
+            "w * x + b",
+            "w @ x + b",
+            "w @ x - b"
+        ],
+        "soluzioni": [
+            "w @ x + b"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "@ esegue il prodotto scalare; si aggiunge il bias dopo la somma. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 26 (indice da 0).)"
+    },
+    {
+        "domanda": "Che cosa succede se nel training loop manca loss.backward() e non ci sono gradienti precedenti?",
+        "opzioni": [
+            "I target vengono riscritti",
+            "La softmax viene sostituita da ReLU",
+            "La rete passa automaticamente in eval",
+            "La loss diventa automaticamente zero",
+            "Il forward non può essere eseguito",
+            "L'ottimizzatore non riceve i gradienti del batch"
+        ],
+        "soluzioni": [
+            "L'ottimizzatore non riceve i gradienti del batch"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il forward e la loss non calcolano da soli le derivate da usare per l'aggiornamento. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 88 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale costrutto permette di fare il forward di validazione senza costruire il grafo dei gradienti?",
+        "opzioni": [
+            "optimizer.step()",
+            "with torch.enable_grad():",
+            "loss.backward()",
+            "model.train()",
+            "requires_grad=True",
+            "with torch.no_grad():"
+        ],
+        "soluzioni": [
+            "with torch.no_grad():"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "no_grad disattiva il tracciamento durante la validazione; eval è una modalità distinta. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 88 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione crea il DataLoader del training con batch da 32 e rimescolamento?",
+        "opzioni": [
+            "DataLoader(X_tr, batch_size=32, shuffle=True)",
+            "DataLoader(TensorDataset(X_tr, y_tr), batch_size=32, shuffle=True)",
+            "DataLoader(TensorDataset(X_va, y_va), batch_size=32, shuffle=True)",
+            "TensorDataset(X_tr, y_tr)",
+            "DataLoader(TensorDataset(X_tr, y_tr), batch_size=1, shuffle=True)",
+            "DataLoader(TensorDataset(X_tr, y_tr), batch_size=32, shuffle=False)"
+        ],
+        "soluzioni": [
+            "DataLoader(TensorDataset(X_tr, y_tr), batch_size=32, shuffle=True)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "TensorDataset abbina esempi e target; DataLoader li divide in batch e li rimescola a ogni epoca. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 88 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale parametro di KNeighborsClassifier viene cercato da GridSearchCV nel notebook?",
+        "opzioni": [
+            "max_new_tokens",
+            "n_components",
+            "learning_rate",
+            "n_estimators",
+            "n_neighbors",
+            "n_clusters"
+        ],
+        "soluzioni": [
+            "n_neighbors"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La griglia prova diversi valori dispari del numero di vicini, con metrica cosine. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 41 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione misura la norma del gradiente della matrice dei pesi del layer s, dopo backward?",
+        "opzioni": [
+            "s.weight.norm().item()",
+            "s.weight.grad.zero_()",
+            "s.weight.mean().item()",
+            "s.weight.grad.norm().item()",
+            "s.bias.shape",
+            "s.weight.numel()"
+        ],
+        "soluzioni": [
+            "s.weight.grad.norm().item()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "grad accede al gradiente, norm ne calcola la grandezza, item restituisce uno scalare. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 107 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale chiamata restituisce un vettore per ciascun token anziché un solo vettore per la frase?",
+        "opzioni": [
+            "encoder.similarity(commento, commento)",
+            "encoder.encode(commento, output_value='token_embeddings')",
+            "encoder.encode(commento, normalize_embeddings=True)",
+            "encoder.tokenizer(commento)['input_ids']",
+            "encoder.encode(commento)",
+            "encoder.tokenizer.convert_ids_to_tokens(ids)"
+        ],
+        "soluzioni": [
+            "encoder.encode(commento, output_value='token_embeddings')"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "output_value seleziona gli embedding dei singoli token invece del pooling a livello di frase. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 33 (indice da 0).)"
+    },
+    {
+        "domanda": "Che cosa limita max_new_tokens=15 nella chiamata a llm.generate?",
+        "opzioni": [
+            "Il numero dei layer del modello",
+            "La temperatura massima del campionamento",
+            "Il numero di token già presenti nel prompt",
+            "Il numero di esempi di training",
+            "Il numero massimo di token aggiunti al prompt",
+            "La lunghezza totale del vocabolario"
+        ],
+        "soluzioni": [
+            "Il numero massimo di token aggiunti al prompt"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il limite riguarda la continuazione generata, non la lunghezza totale della sequenza. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 68 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione estrae solo i nuovi token da generato, se inizio contiene input_ids del prompt?",
+        "opzioni": [
+            "generato[0, :inizio['input_ids'].shape[1]]",
+            "generato.shape[1]",
+            "generato[0, inizio['input_ids'].shape[1]:]",
+            "generato[:, :1]",
+            "generato[0, 0]",
+            "inizio['input_ids'][0]"
+        ],
+        "soluzioni": [
+            "generato[0, inizio['input_ids'].shape[1]:]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "generate include il prompt iniziale; lo slice esclude le posizioni già presenti nell'input. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 68 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato embedding = nn.Embedding(5, 3), quale espressione restituisce lo stesso vettore di embedding(torch.tensor([2]))?",
+        "opzioni": [
+            "embedding.weight.mean(dim=0)",
+            "embedding.weight[:, 2]",
+            "torch.softmax(embedding.weight, dim=0)",
+            "embedding.weight[0:1]",
+            "torch.tensor([2., 2., 2.])",
+            "nn.functional.one_hot(torch.tensor([2]), 5).float() @ embedding.weight"
+        ],
+        "soluzioni": [
+            "nn.functional.one_hot(torch.tensor([2]), 5).float() @ embedding.weight"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il one-hot seleziona la riga 2 della tabella dei pesi mediante prodotto matriciale. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 62 (indice da 0).)"
+    },
+    {
+        "domanda": "Perché nell'early stopping si usa copy.deepcopy(rete.state_dict()) quando loss_va migliora?",
+        "opzioni": [
+            "Per modificare il learning rate",
+            "Per convertire i parametri in etichette",
+            "Per azzerare tutti i gradienti",
+            "Per riaddestrare la rete sul test",
+            "Per salvare le predizioni di validazione al posto dei pesi",
+            "Per conservare una copia indipendente dei migliori parametri"
+        ],
+        "soluzioni": [
+            "Per conservare una copia indipendente dei migliori parametri"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una copia indipendente evita che i futuri aggiornamenti alterino il checkpoint migliore. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 102 (indice da 0).)"
+    },
+    {
+        "domanda": "Un batch ha shape (7, 10) e attraversa nn.Linear(10, 4). Quale shape ha l'uscita?",
+        "opzioni": [
+            "(10, 4)",
+            "(7, 4)",
+            "(4, 7)",
+            "(70,)",
+            "(7, 10)",
+            "(4,)"
+        ],
+        "soluzioni": [
+            "(7, 4)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Linear modifica l'ultima dimensione da 10 a 4, mantenendo i sette esempi. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 36 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato z = torch.tensor([-2., 0., 3.]), che cosa restituisce torch.relu(z)?",
+        "opzioni": [
+            "[0., 0., 3.]",
+            "[0., 1., 1.]",
+            "[-2., 0., 0.]",
+            "[-2., 0., 3.]",
+            "[0., 0., 1.]",
+            "[2., 0., 3.]"
+        ],
+        "soluzioni": [
+            "[0., 0., 3.]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "ReLU applica max(0,z) a ciascun elemento. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 45 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione completa forward(self, x) nella classe MLP del notebook?",
+        "opzioni": [
+            "return self.strati.zero_grad()",
+            "return self.strati.eval()",
+            "return self.strati.parameters()",
+            "return x.shape",
+            "return self.strati(x)",
+            "return torch.argmax(x)"
+        ],
+        "soluzioni": [
+            "return self.strati(x)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "forward produce l'uscita applicando i layer definiti in __init__. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 43 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato X = torch.tensor([[1., 3.], [5., 7.]]), quale risultato ha X.mean(dim=0)?",
+        "opzioni": [
+            "[3., 5.]",
+            "[[3., 5.]]",
+            "[6., 10.]",
+            "[2., 6.]",
+            "4.",
+            "[1., 7.]"
+        ],
+        "soluzioni": [
+            "[3., 5.]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "dim=0 aggrega lungo le righe, ottenendo una media per colonna. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 20 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato X = torch.tensor([[1., 2.], [3., 4.]]) e b = torch.tensor([10., 20.]), quale risultato produce X + b?",
+        "opzioni": [
+            "[[11., 22.], [13., 24.]]",
+            "[[10., 40.], [30., 80.]]",
+            "[[1., 2.], [3., 4.]]",
+            "[[11., 12.], [23., 24.]]",
+            "[11., 24.]",
+            "Errore di shape"
+        ],
+        "soluzioni": [
+            "[[11., 22.], [13., 24.]]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il broadcasting aggiunge lo stesso vettore a ciascuna riga. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 12 (indice da 0).)"
+    },
+    {
+        "domanda": "Come si legge l'IDF di parola da un TfidfVectorizer già addestrato?",
+        "opzioni": [
+            "vettorizzatore.idf_[parola]",
+            "vettorizzatore.idf_[vettorizzatore.vocabulary_[parola]]",
+            "vettorizzatore.fit([parola])",
+            "vettorizzatore.get_feature_names_out()[0]",
+            "vettorizzatore.transform([parola]).shape",
+            "vettorizzatore.vocabulary_[parola]"
+        ],
+        "soluzioni": [
+            "vettorizzatore.idf_[vettorizzatore.vocabulary_[parola]]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Si cerca l'indice della parola nel vocabolario e poi si usa quell'indice nel vettore idf_. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 18 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale coppia completa correttamente l'esercizio del notebook per classificare tre classi?",
+        "opzioni": [
+            "MLP(10, [32,16], n_uscite=2) e nn.CrossEntropyLoss()",
+            "MLP(10, [32,16], n_uscite=3) e nn.BCEWithLogitsLoss() con target indici long",
+            "MLP(10, [32,16], n_uscite=1) e nn.MSELoss()",
+            "MLP(10, [32,16], n_uscite=3) e nn.CrossEntropyLoss()",
+            "MLP(10, [32,16], n_uscite=1) e nn.CrossEntropyLoss()",
+            "MLP(10, [32,16], n_uscite=3) e nn.MSELoss() con target indici long"
+        ],
+        "soluzioni": [
+            "MLP(10, [32,16], n_uscite=3) e nn.CrossEntropyLoss()"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Servono tre logit, uno per classe, e cross-entropy con target interi. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 95 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale attributo contiene i coefficienti appresi della regressione logistica nella pipeline tfidf del notebook?",
+        "opzioni": [
+            "tfidf[1].classes_",
+            "tfidf[0].vocabulary_",
+            "tfidf[0].idf_",
+            "tfidf[1].intercept_",
+            "tfidf[0].get_feature_names_out()",
+            "tfidf[1].coef_[0]"
+        ],
+        "soluzioni": [
+            "tfidf[1].coef_[0]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il secondo stadio è LogisticRegression, e coef_ contiene i pesi associati alle feature. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 22 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato X = torch.tensor([[1., 2.], [3., 4.]]) e v = torch.tensor([2., 1.]), che cosa produce X @ v?",
+        "opzioni": [
+            "[[4., 10.]]",
+            "[[2., 2.], [6., 4.]]",
+            "[4., 10.]",
+            "[3., 7.]",
+            "[5., 11.]",
+            "[2., 4.]"
+        ],
+        "soluzioni": [
+            "[4., 10.]"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il prodotto matrice-vettore calcola il prodotto scalare di ciascuna riga con v: 1·2+2·1 e 3·2+4·1. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 14 (indice da 0).)"
+    },
+    {
+        "domanda": "Qual è l'effetto di encoder.encode(frasi, normalize_embeddings=True)?",
+        "opzioni": [
+            "Produce un solo ID per frase",
+            "Riaddestra tutti i pesi del modello",
+            "Imposta a uno ogni componente",
+            "Riduce sempre gli embedding a due dimensioni",
+            "Normalizza gli embedding ottenuti a norma unitaria",
+            "Calcola direttamente le etichette dei cluster"
+        ],
+        "soluzioni": [
+            "Normalizza gli embedding ottenuti a norma unitaria"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La normalizzazione divide ogni vettore per la sua norma, preservandone la direzione. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 43 (indice da 0).)"
+    },
+    {
+        "domanda": "Per errori di shape (B,) e H di shape (B,d), perché si usa errori.reshape(-1,1) * H?",
+        "opzioni": [
+            "Per calcolare la softmax degli errori",
+            "Per eliminare tutte le righe di H",
+            "Per calcolare automaticamente il prodotto matriciale",
+            "Per moltiplicare ogni riga di H per l'errore del suo esempio",
+            "Per trasformare H in una colonna",
+            "Per moltiplicare ogni colonna per un errore scelto a caso"
+        ],
+        "soluzioni": [
+            "Per moltiplicare ogni riga di H per l'errore del suo esempio"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La colonna (B,1) si espande lungo le feature mediante broadcasting. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 70 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione calcola tutte le similarità coseno tra le righe di E_tre?",
+        "opzioni": [
+            "E_tre.T",
+            "KMeans().fit(E_tre)",
+            "np.argsort(E_tre)",
+            "E_tre.mean(axis=0)",
+            "encoder.encode(E_tre)",
+            "encoder.similarity(E_tre, E_tre)"
+        ],
+        "soluzioni": [
+            "encoder.similarity(E_tre, E_tre)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La funzione confronta coppie di embedding e produce una matrice di similarità. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 37 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale ordine è corretto per un passo di training, usando xb e yb?",
+        "opzioni": [
+            "loss → forward → zero_grad → step → backward",
+            "zero_grad → forward → loss → backward → step",
+            "step → backward → forward → loss → zero_grad",
+            "backward → loss → step → zero_grad → forward",
+            "zero_grad → step → forward → backward → loss",
+            "forward → step → loss → zero_grad → backward"
+        ],
+        "soluzioni": [
+            "zero_grad → forward → loss → backward → step"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Prima si azzerano i gradienti, poi si calcola la loss, si deriva e si aggiornano i pesi. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 83 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale parametro del notebook fa scegliere greedy i token (senza campionamento, con configurazione a un beam)?",
+        "opzioni": [
+            "temperature=1.5",
+            "do_sample=False",
+            "skip_special_tokens=True",
+            "do_sample=True",
+            "padding=True",
+            "max_new_tokens=10"
+        ],
+        "soluzioni": [
+            "do_sample=False"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Con il campionamento disattivato e un solo beam il modello seleziona il token con punteggio maggiore. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 77 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale istruzione rende y_reg una colonna di float per MSELoss?",
+        "opzioni": [
+            "torch.tensor(y_reg).reshape(-1, 3)",
+            "torch.tensor(y_reg).argmax()",
+            "torch.tensor(y_reg, dtype=torch.float32).reshape(-1, 1)",
+            "torch.tensor(y_reg, dtype=torch.long)",
+            "torch.tensor(y_reg).mean()",
+            "torch.tensor(y_reg, dtype=torch.long).reshape(1, -1)"
+        ],
+        "soluzioni": [
+            "torch.tensor(y_reg, dtype=torch.float32).reshape(-1, 1)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La forma (B,1) è compatibile con l'uscita scalare per esempio del modello. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 24 (indice da 0).)"
+    },
+    {
+        "domanda": "Dopo tfidf.fit(testi_train, etichette_train), quale istruzione predice direttamente le classi dei commenti di test?",
+        "opzioni": [
+            "tfidf.predict(testi_test)",
+            "tfidf[0].fit_transform(testi_test)",
+            "tfidf.predict_proba(testi_test)",
+            "tfidf[1].coef_",
+            "tfidf[0].transform(testi_test)",
+            "tfidf.fit(testi_test)"
+        ],
+        "soluzioni": [
+            "tfidf.predict(testi_test)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La pipeline esegue automaticamente vettorizzazione e predizione. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 20 (indice da 0).)"
+    },
+    {
+        "domanda": "Se X.shape è (5, 10), quale shape ha X.T?",
+        "opzioni": [
+            "(50,)",
+            "(10, 5)",
+            "(5, 10)",
+            "(5,)",
+            "(1, 50)",
+            "(10,)"
+        ],
+        "soluzioni": [
+            "(10, 5)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La trasposta scambia le righe con le colonne. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 16 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione conta i parametri di rete, come nell'esercitazione?",
+        "opzioni": [
+            "sum(p.shape[0] for p in rete.parameters())",
+            "len(rete)",
+            "rete.parameters().mean()",
+            "sum(p.ndim for p in rete.parameters())",
+            "len(list(rete.parameters()))",
+            "sum(p.numel() for p in rete.parameters())"
+        ],
+        "soluzioni": [
+            "sum(p.numel() for p in rete.parameters())"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "numel conta tutti gli elementi di ogni tensore di parametri; la somma li totalizza. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 41 (indice da 0).)"
+    },
+    {
+        "domanda": "Dato t = torch.zeros(2, 3, 4), che cosa restituisce t.ndim?",
+        "opzioni": [
+            "0",
+            "24",
+            "3",
+            "2",
+            "9",
+            "4"
+        ],
+        "soluzioni": [
+            "3"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "ndim conta gli assi, non il numero di elementi. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 8 (indice da 0).)"
+    },
+    {
+        "domanda": "Perché nn.Dropout(dropout) viene inserito solo dopo l'attivazione nascosta nella classe MLP?",
+        "opzioni": [
+            "Per convertire i target in probabilità",
+            "Per cancellare permanentemente i pesi dell'ultimo layer",
+            "Per sostituire ogni ReLU",
+            "Per regolarizzare le rappresentazioni nascoste durante il training",
+            "Per fare la standardizzazione dei dati",
+            "Per azzerare la loss in validazione"
+        ],
+        "soluzioni": [
+            "Per regolarizzare le rappresentazioni nascoste durante il training"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il dropout spegne attivazioni casuali durante l'addestramento e viene disabilitato con eval. (Fonte: Esercitazione_4_new_ALF.ipynb, cella 43 (indice da 0).)"
+    },
+    {
+        "domanda": "Quale espressione seleziona la GPU se disponibile, altrimenti la CPU?",
+        "opzioni": [
+            "'cuda' if torch.cuda.is_available() else 'cpu'",
+            "'cpu' if torch.cuda.is_available() else 'cuda'",
+            "torch.manual_seed(0)",
+            "torch.no_grad()",
+            "llm.eval()",
+            "torch.float16"
+        ],
+        "soluzioni": [
+            "'cuda' if torch.cuda.is_available() else 'cpu'"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "is_available controlla se CUDA è utilizzabile; il ternario sceglie il dispositivo. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 58 (indice da 0).)"
+    },
+    {
+        "domanda": "Che cosa fa add_special_tokens=False nella chiamata al tokenizer per 'pizza'?",
+        "opzioni": [
+            "Elimina tutte le vocali",
+            "Azzera gli ID",
+            "Modifica i pesi dell'encoder",
+            "Disattiva la tokenizzazione in sottoparole",
+            "Restituisce necessariamente un solo token",
+            "Evita di aggiungere i token speciali automatici"
+        ],
+        "soluzioni": [
+            "Evita di aggiungere i token speciali automatici"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il parametro evita marcatori aggiuntivi, non cambia le regole di segmentazione della parola. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 31 (indice da 0).)"
+    },
+    {
+        "domanda": "Se encoder.encode produce vettori di 384 componenti, quale shape ha encoder.encode([s1,s2,s3,s4])?",
+        "opzioni": [
+            "(4, 384)",
+            "(4, 4)",
+            "(384,)",
+            "(1536,)",
+            "(4,)",
+            "(384, 4)"
+        ],
+        "soluzioni": [
+            "(4, 384)"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Si ottiene una riga per ciascuna frase e 384 colonne. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 35 (indice da 0).)"
+    },
+    {
+        "domanda": "Perché si chiama llm(ids, labels=ids) nel calcolo della perplexity?",
+        "opzioni": [
+            "Per rendere tutti i token equiprobabili",
+            "Per applicare k-means ai token",
+            "Per far calcolare al modello causale la loss sui token veri successivi, con shift interno",
+            "Per produrre solo gli ID del vocabolario",
+            "Per aggiornare automaticamente i pesi del modello",
+            "Per trasformare gli ID in etichette positive o negative"
+        ],
+        "soluzioni": [
+            "Per far calcolare al modello causale la loss sui token veri successivi, con shift interno"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il modello causale allinea internamente predizioni e token successivi per la cross-entropy. (Fonte: Esercitazione_5_new_ALF.ipynb, cella 72 (indice da 0).)"
+    }
+]
