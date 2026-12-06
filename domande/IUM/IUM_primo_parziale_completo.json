@@ -1,0 +1,2918 @@
+[
+    {
+        "domanda": "Il coinvolgimento degli utenti nel processo di design aiuta a mantenere realistiche le aspettative delle parti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Coinvolgimento degli utenti. Risposta: Vero. Coinvolgerli permette di comunicare tempestivamente possibilità e limiti del prodotto, evitando aspettative irrealistiche. (IUM_primoparziale.pdf, pag. 53.)"
+    },
+    {
+        "domanda": "Nel processo di design, gli utenti coinvolti possono essere sempre sostituiti da un esperto nella creazione di interfacce",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: User-centered design. Risposta: Falso. L'esperto può progettare soluzioni, ma non sostituisce la conoscenza dei bisogni e il feedback degli utenti reali. (IUM_primoparziale.pdf, pp. 52-54.)"
+    },
+    {
+        "domanda": "I requisiti non forniscono alcuna informazione sul contesto d'uso",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Requisiti. Risposta: Falso. I requisiti di contesto descrivono l'ambiente fisico, sociale e organizzativo in cui il sistema sarà usato. (IUM_primoparziale.pdf, pag. 76.)"
+    },
+    {
+        "domanda": "I requisiti forniscono una informazione approssimativa su ciò che si vuole realizzare",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Requisiti. Risposta: Falso. Un requisito deve essere chiaro, specifico e non ambiguo, non una descrizione approssimativa. (IUM_primoparziale.pdf, pag. 77.)"
+    },
+    {
+        "domanda": "I bastoncelli sono in numero diverso per ogni colore.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Fotorecettori. Risposta: Falso. Sono i coni a differenziarsi per sensibilità cromatica; i bastoncelli rilevano soprattutto luminosità e movimento. (IUM_primoparziale.pdf, pp. 188-189.)"
+    },
+    {
+        "domanda": "Il nostro cervello percepisce oggetti familiari con dimensioni costanti, anche variando l'angolo visuale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Costanza percettiva. Risposta: Vero. Il cervello riconosce le dimensioni familiari anche quando la distanza modifica l'angolo visuale. (IUM_primoparziale.pdf, pag. 190.)"
+    },
+    {
+        "domanda": "L'indizio di profondità della prospettiva lineare può modificare la percezione delle dimensioni di un oggetto.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Prospettiva. Risposta: Vero. La convergenza delle linee suggerisce profondità e può alterare la grandezza percepita, come nell'illusione di Ponzo. (IUM_primoparziale.pdf, pp. 205, 216.)"
+    },
+    {
+        "domanda": "Le immagini percepite dagli occhi sono perfettamente uguali.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Disparità binoculare. Risposta: Falso. I due occhi osservano da posizioni differenti; il cervello fonde le immagini e usa le differenze come indizio di profondità. (IUM_primoparziale.pdf, pag. 211.)"
+    },
+    {
+        "domanda": "La percezione visiva è un processo combinato di acquisizione dell'informazione dagli occhi e elaborazione da parte del cervello.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Percezione visiva. Risposta: Vero. La retina acquisisce il segnale luminoso e il cervello lo interpreta riconoscendo forme e movimento. (IUM_primoparziale.pdf, pp. 183, 190.)"
+    },
+    {
+        "domanda": "La lunghezza della riga ha impatto sulla velocità di lettura.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Lettura. Risposta: Vero. La velocità varia anche con la lunghezza della riga; le slide riportano un intervallo sperimentale di 58–132 mm. (IUM_primoparziale.pdf, pag. 228.)"
+    },
+    {
+        "domanda": "Per facilitare il processo di lettura, la scelta del font e delle sue dimensioni non è influenzata dall'età media degli utenti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tipografia e utenti. Risposta: Falso. Le capacità visive e le caratteristiche degli utenti, comprese le variazioni legate all'età, influenzano la scelta di font e dimensione. (IUM_primoparziale.pdf, pp. 82, 248, 328.)"
+    },
+    {
+        "domanda": "È possibile aumentare la leggibilità del testo aumentando il contrasto fra colore di foreground e background.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Contrasto. Risposta: Vero. Un contrasto adeguato tra testo e sfondo permette di distinguere meglio i caratteri; non ogni aumento è necessariamente utile. (IUM_primoparziale.pdf, pp. 78, 186, 195.)"
+    },
+    {
+        "domanda": "Il riconoscimento di una parola avviene durante la fissazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Fissazioni. Risposta: Vero. Durante la fissazione l'occhio acquisisce l'informazione utile al riconoscimento; le saccadi spostano lo sguardo. (IUM_primoparziale.pdf, pag. 224.)"
+    },
+    {
+        "domanda": "Nel processo di lettura, nel caso una parola fosse sconosciuta al lettore, si avrà un numero maggiore di fissazioni dovuto alla scansione delle lettere.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Riconoscimento delle parole. Risposta: Vero. Una parola familiare si riconosce dalla forma; una sconosciuta può richiedere più scansione e fissazioni. È una conseguenza del modello di lettura illustrato. (IUM_primoparziale.pdf, pp. 224, 226-228.)"
+    },
+    {
+        "domanda": "La legge di Fitts predice il tempo di movimento per puntare un oggetto date le dimensioni e la distanza da coprire tramite il puntatore.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Vero. Il tempo di movimento dipende dalla distanza D e dalla dimensione W del bersaglio, secondo un modello empirico. (IUM_primoparziale.pdf, pag. 260.)"
+    },
+    {
+        "domanda": "La legge di Fitts è utile per calcolare in modo preciso il tempo medio di puntamento per ogni pulsante.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Falso. Le costanti sono determinate empiricamente: il modello stima il tempo di movimento, non lo misura esattamente per ogni pulsante. (IUM_primoparziale.pdf, pp. 260-262.)"
+    },
+    {
+        "domanda": "È possibile modellare gli angoli attivi come punti a distanza infinita.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Angoli attivi. Risposta: Falso. Nel modello gli angoli hanno dimensione effettiva infinita, non distanza infinita, perché il puntatore non può oltrepassare il bordo. (IUM_primoparziale.pdf, pag. 264.)"
+    },
+    {
+        "domanda": "Per calcolare il tempo di movimento è necessario conoscere la relazione fra la distanza percorsa dal mouse sulla scrivania e quella percorsa dal puntatore sullo schermo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Falso. Per il modello del puntamento su schermo servono distanza e dimensione del bersaglio sullo schermo e costanti empiriche; non è richiesto il rapporto mouse-scrivania. (IUM_primoparziale.pdf, pag. 260.)"
+    },
+    {
+        "domanda": "La legge di Fitts è utilizzata dai progettisti di interfacce per privilegiare il puntamento delle funzionalità utilizzate più di frequente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Vero. I controlli frequenti possono essere ingranditi e collocati in zone facilmente accessibili per ridurre il tempo di puntamento. (IUM_primoparziale.pdf, pag. 261.)"
+    },
+    {
+        "domanda": "La memoria a breve termine organizza le informazioni in blocchi.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Chunking. Risposta: Vero. La memoria a breve termine raggruppa elementi in unità significative, dette chunks. (IUM_primoparziale.pdf, pp. 274, 276.)"
+    },
+    {
+        "domanda": "La memoria a breve termine può essere suddivisa in più componenti per stimolo sensoriale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria sensoriale e STM. Risposta: Falso. La suddivisione in buffer iconico, ecoico e aptico appartiene alla memoria sensoriale. Attenzione: il modello di Baddeley distingue anche componenti della STM, fra cui il loop fonologico e il taccuino visuo-spaziale; la frase originale è ambigua e la soluzione del file va intesa come distinzione dai buffer sensoriali. (IUM_primoparziale.pdf, pp. 271, 279.)"
+    },
+    {
+        "domanda": "La memoria a breve termine ha una rapidità intermedia sia per l'accesso che per decadimento rispetto alle altre tipologie di memoria.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tipi di memoria. Risposta: Vero. La STM ha accesso e decadimento rapidi, intermedi nel modello rispetto alla memoria sensoriale e a quella a lungo termine. (IUM_primoparziale.pdf, pp. 270-274, 281.)"
+    },
+    {
+        "domanda": "La memoria a breve termine passa informazioni alla memoria a lungo termine tramite il meccanismo di attenzione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Trasferimento in LTM. Risposta: Falso. Il passaggio dalla STM alla LTM avviene tramite ripasso (rehearsal); l'attenzione seleziona invece il passaggio dalla memoria sensoriale alla STM. (IUM_primoparziale.pdf, pp. 270, 290.)"
+    },
+    {
+        "domanda": "Il designer di una interfaccia non può influenzare in nessun modo la formazione di chunk nella memoria a breve termine",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Chunking e design. Risposta: Falso. Il designer può raggruppare informazioni coerenti, per esempio separando un numero di telefono in gruppi di cifre. (IUM_primoparziale.pdf, pp. 276, 280.)"
+    },
+    {
+        "domanda": "La memoria a lungo termine permette di mantenere le relazioni tra informazioni.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria semantica. Risposta: Vero. La struttura della memoria semantica rappresenta le relazioni tra informazioni e supporta le inferenze. (IUM_primoparziale.pdf, pag. 283.)"
+    },
+    {
+        "domanda": "La memoria a lungo termine ha una struttura che può essere rappresentata con vari modelli.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Modelli della LTM. Risposta: Vero. Reti semantiche, frames, scripts e regole di produzione sono modelli complementari. (IUM_primoparziale.pdf, pag. 283.)"
+    },
+    {
+        "domanda": "Il modello delle regole di produzione permette di esprimere le relazioni tipo-sottotipo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Frames e regole di produzione. Risposta: Falso. Le relazioni tipo-sottotipo sono proprie dei frames; le regole di produzione descrivono condizioni e azioni. (IUM_primoparziale.pdf, pp. 286, 288.)"
+    },
+    {
+        "domanda": "Il processo del riconoscimento è più difficoltoso rispetto al ricordo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Recupero in LTM. Risposta: Falso. Il riconoscimento è meno complesso perché l'informazione presentata costituisce già un indizio; il ricordo richiede di recuperarla. (IUM_primoparziale.pdf, pag. 295.)"
+    },
+    {
+        "domanda": "In generale, le persone tendono a richiamare dalla memoria a lungo termine esperienze positive e a inibire l'accesso a quelle negative.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Oblio ed emozioni. Risposta: Vero. Le slide riportano che gli eventi positivi tendono a essere ricordati meglio di quelli negativi; non è una regola assoluta per ogni esperienza. (IUM_primoparziale.pdf, pag. 294.)"
+    },
+    {
+        "domanda": "La memoria a lungo termine conscia ci permette di gestire la coordinazione di movimenti che abbiamo imparato con la pratica, come per esempio andare in bicicletta.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: LTM implicita. Risposta: Falso. Andare in bicicletta è un esempio di conoscenza procedurale, utilizzata senza richiamo conscio delle singole azioni. (IUM_primoparziale.pdf, pag. 281.)"
+    },
+    {
+        "domanda": "È possibile che nella memoria a lungo termine l'informazione vecchia interferisca con la nuova",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Interferenza proattiva. Risposta: Vero. Una vecchia informazione può ostacolare il recupero di una nuova, come tornare al vecchio indirizzo dopo un trasloco. (IUM_primoparziale.pdf, pag. 294.)"
+    },
+    {
+        "domanda": "Per facilitare la memorizzazione delle funzionalità di una applicazione è necessario utilizzare nomi più corti possibile",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Significato delle informazioni. Risposta: Falso. La familiarità e il significato aiutano il ricordo; un nome breve ma incomprensibile non è necessariamente più facile da memorizzare. (IUM_primoparziale.pdf, pp. 142, 290.)"
+    },
+    {
+        "domanda": "La capacità di risolvere un problema può essere stimolata tramite l'uso di analogie.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Analogia. Risposta: Vero. Si trasferiscono metodi e soluzioni da un dominio conosciuto a un problema nuovo attraverso una corrispondenza. (IUM_primoparziale.pdf, pag. 313.)"
+    },
+    {
+        "domanda": "Gli operatori sono quegli stati intermedi dello spazio del problema che ci avvicinano alla soluzione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Problem space. Risposta: Falso. Gli stati descrivono configurazioni del problema; gli operatori sono le mosse che trasformano una configurazione in un'altra. (IUM_primoparziale.pdf, pp. 310-311.)"
+    },
+    {
+        "domanda": "La teoria del problem space tiene conto delle condizioni emotive della persona.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Problem space. Risposta: Falso. Il modello descritto considera stati, operatori, euristiche e limiti cognitivi; le emozioni sono trattate separatamente, pur influenzando il problem solving reale. (IUM_primoparziale.pdf, pp. 310-311, 327.)"
+    },
+    {
+        "domanda": "Nella teoria del problem space, tutti gli operatori sono applicabili a prescindere dalla configurazione dello stato del problema.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Operatori legali. Risposta: Falso. Una mossa è applicabile soltanto se le condizioni richieste dallo stato corrente sono soddisfatte. (IUM_primoparziale.pdf, pp. 310-311.)"
+    },
+    {
+        "domanda": "Le personas sono delle persone reali",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Personas. Risposta: Falso. Una persona è un archetipo fittizio ma realistico, costruito sintetizzando caratteristiche di utenti reali. (IUM_primoparziale.pdf, pp. 84-85.)"
+    },
+    {
+        "domanda": "Le personas servono a focalizzare le categorie di utenti per l'applicazione considerata",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Personas. Risposta: Vero. Rendono concrete le diverse categorie di utenti, permettendo di progettare per obiettivi e bisogni specifici. (IUM_primoparziale.pdf, pp. 84-85, 87.)"
+    },
+    {
+        "domanda": "Le personas non contengono alcuna informazione sugli interessi che non siano correlati all'applicazione in oggetto",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Contenuto delle personas. Risposta: Falso. Possono includere attività sociali, caratteristiche personali e informazioni sulla vita reale utili a rendere credibile il profilo. (IUM_primoparziale.pdf, pp. 85, 89.)"
+    },
+    {
+        "domanda": "Le personas rappresentano una descrizione astratta di una categoria di utenti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Personas. Risposta: Falso. Lo scopo è rendere concreto il concetto astratto di utente attraverso un profilo dettagliato e realistico. (IUM_primoparziale.pdf, pp. 84, 87.)"
+    },
+    {
+        "domanda": "Gli scenari vengono utilizzati per focalizzare un caso di utilizzo dell'applicazione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Scenari. Risposta: Vero. Uno scenario è una narrazione informale di un compito, utile a esplorare contesto, bisogni e requisiti. (IUM_primoparziale.pdf, pp. 98-99.)"
+    },
+    {
+        "domanda": "Gli scenari possono contenere la descrizione del comportamento del software",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Scenari. Risposta: Vero. La descrizione del ruolo del software è possibile e frequente, ma non obbligatoria. (IUM_primoparziale.pdf, pag. 98.)"
+    },
+    {
+        "domanda": "Gli scenari si utilizzano per descrivere interazioni che allo stato attuale della tecnologia non si possono supportare",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Scenari futuri. Risposta: Vero. Gli scenari possono descrivere interazioni previste anche con supporti non ancora tecnicamente realizzabili. (IUM_primoparziale.pdf, pag. 98.)"
+    },
+    {
+        "domanda": "Le persone che interagiscono nella descrizione di uno scenario sono generiche",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Attori degli scenari. Risposta: Falso. Lo scenario rende concreto il caso d'uso descrivendo un attore, motivazione, obiettivo, azione e soluzione; non un utente indistinto. (IUM_primoparziale.pdf, pp. 99, 101.)"
+    },
+    {
+        "domanda": "Vari sensi condividono lo stesso buffer di memoria sensoriale",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria sensoriale. Risposta: Falso. Sono distinti buffer iconico per la vista, ecoico per l'udito e aptico per il tatto. (IUM_primoparziale.pdf, pag. 271.)"
+    },
+    {
+        "domanda": "Il modello della memoria a lungo termine delle regole di produzione permette di modellare regole del tipo condizione-azione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Regole di produzione. Risposta: Vero. Una regola ha forma SE condizione ALLORA azione; descrive una conoscenza procedurale. (IUM_primoparziale.pdf, pag. 288.)"
+    },
+    {
+        "domanda": "Il numero dei coni nel nostro occhio è lo stesso per tutti i colori",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Coni. Risposta: Falso. Le slide indicano quantità differenti per le tre sensibilità: blu x, verde 2x, rosso 4x. (IUM_primoparziale.pdf, pag. 189.)"
+    },
+    {
+        "domanda": "I blocchi della memoria sono 20 +- 7",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Capacità della STM. Risposta: Falso. Nel modello di Miller riportato dal corso il valore è 7 ± 2 chunks, non 20 ± 7. (IUM_primoparziale.pdf, pag. 274.)"
+    },
+    {
+        "domanda": "I blocchi della memoria a breve termine sono mediamente 7 +- 2",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Capacità della STM. Risposta: Vero. Il modello di Miller indica 7 ± 2 blocchi, cioè circa 5–9 unità significative. (IUM_primoparziale.pdf, pag. 274.)"
+    },
+    {
+        "domanda": "La memoria semantica è una parte della memoria a lungo termine esplicita",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: LTM esplicita. Risposta: Vero. La memoria dichiarativa si divide in episodica (eventi) e semantica (fatti e concetti). (IUM_primoparziale.pdf, pp. 281-282.)"
+    },
+    {
+        "domanda": "Secondo Miller, con l'allenamento è possibile aumentare il numero di blocchi disponibili in memoria a breve termine",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Chunking. Risposta: Falso. L'allenamento può migliorare la quantità di informazioni contenute in ciascun blocco tramite raggruppamento; non implica aumentare il numero di blocchi del modello di Miller. (IUM_primoparziale.pdf, pp. 274, 276.)"
+    },
+    {
+        "domanda": "Nella memoria sensoriale, il buffer aptico mantiene le informazioni visuali",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria aptica. Risposta: Falso. L'aptica registra stimoli tattili; quella iconica registra stimoli visivi. (IUM_primoparziale.pdf, pag. 271.)"
+    },
+    {
+        "domanda": "La pupilla è la parte colorata dell'occhio",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Occhio. Risposta: Falso. L'iride è la parte colorata, mentre la pupilla è l'apertura al suo centro. (IUM_primoparziale.pdf, pag. 185.)"
+    },
+    {
+        "domanda": "Suoni inaspettati possono distogliere l'utente dal suo compito corrente",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Udito. Risposta: Vero. Un suono insolito non viene filtrato come il rumore familiare e può catturare involontariamente l'attenzione. (IUM_primoparziale.pdf, pp. 251, 254.)"
+    },
+    {
+        "domanda": "Il modello dei frames descrive la memoria organizzata come un grafo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Modelli LTM. Risposta: Falso. Il grafo diretto appartiene alle reti semantiche; i frames sono strutture dati con campi e valori. (IUM_primoparziale.pdf, pp. 284, 286.)"
+    },
+    {
+        "domanda": "Il processo di riconoscimento è cognitivamente meno impegnativo del processo di ricordo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Riconoscimento. Risposta: Vero. Il riconoscimento presenta all'utente un indizio già disponibile, riducendo la difficoltà rispetto al recupero spontaneo. (IUM_primoparziale.pdf, pag. 295.)"
+    },
+    {
+        "domanda": "Il ragionamento induttivo deriva le conseguenze dalle premesse in modo logico",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Ragionamento. Risposta: Falso. La derivazione logica dalle premesse è deduttiva; l'induzione generalizza dalle osservazioni. (IUM_primoparziale.pdf, pp. 300, 302.)"
+    },
+    {
+        "domanda": "Le metafore sono sempre il modo migliore per rappresentare concetti digitali",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Metafore. Risposta: Falso. Possono aiutare, ma anche limitare le funzionalità o suggerire un modello concettuale scorretto. (IUM_primoparziale.pdf, pp. 314, 319.)"
+    },
+    {
+        "domanda": "La legge di Fitts stabilisce che il tempo di movimento cresce linearmente rispetto alla distanza fra il puntatore e l'oggetto",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Falso. La relazione è logaritmica rispetto al rapporto fra distanza e dimensione, non lineare rispetto alla distanza. (IUM_primoparziale.pdf, pp. 260-262.)"
+    },
+    {
+        "domanda": "Le metafore non hanno alcun impatto sui tempi di apprendimento",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Metafore. Risposta: Falso. Trasferire conoscenze da un oggetto familiare può facilitare l'apprendimento; una metafora fuorviante può ostacolarlo. (IUM_primoparziale.pdf, pp. 314, 319.)"
+    },
+    {
+        "domanda": "Nel leggere una pagina web, l'utente segue sempre la F-shape qualsiasi sia la formattazione dei contenuti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: F-shape. Risposta: Falso. La scansione a F emerge soprattutto quando l'attenzione non viene guidata; titoli e raggruppamenti possono contrastarla. (IUM_primoparziale.pdf, pp. 243-244.)"
+    },
+    {
+        "domanda": "Alcune zone del nostro corpo sono più sensibili di altre agli stimoli tattili",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tatto. Risposta: Vero. La sensibilità tattile varia tra le diverse aree del corpo, anche in relazione al loro uso. (IUM_primoparziale.pdf, pag. 256.)"
+    },
+    {
+        "domanda": "I bastoncelli sono poco sensibili all'illuminazione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Bastoncelli. Risposta: Falso. Sono molto sensibili alla luce e alle variazioni di luminosità, permettendo la visione in condizioni di scarsa luce. (IUM_primoparziale.pdf, pag. 188.)"
+    },
+    {
+        "domanda": "Miller sostiene che la memoria a breve termine contenga 7 +- 2 blocchi di informazione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Miller. Risposta: Vero. La capacità indicata nelle slide è 7 ± 2 chunks; è il modello classico trattato dal corso. (IUM_primoparziale.pdf, pag. 274.)"
+    },
+    {
+        "domanda": "In una pagina web utilizziamo il grassetto per evidenziare i sostantivi e gli aggettivi importanti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Grassetto. Risposta: Vero. Il grassetto evidenzia sostantivi e aggettivi rilevanti e deve essere riservato a porzioni brevi. (IUM_primoparziale.pdf, pag. 241.)"
+    },
+    {
+        "domanda": "Per facilitare il processo di lettura, la scelta della dimensione del font non dipende dalla tipologia di utente che mediamente utilizzerà l'applicazione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Leggibilità. Risposta: Falso. La dimensione va scelta considerando le capacità e le caratteristiche degli utenti, oltre al supporto. (IUM_primoparziale.pdf, pp. 82, 248, 328.)"
+    },
+    {
+        "domanda": "L'indizio della convergenza prospettica può alterare la percezione delle dimensioni di un oggetto",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Convergenza prospettica. Risposta: Vero. Il punto di fuga suggerisce profondità; nell'illusione di Ponzo due elementi uguali possono sembrare diversi. (IUM_primoparziale.pdf, pp. 205, 216.)"
+    },
+    {
+        "domanda": "La cinestesia è la consapevolezza della posizione (e del moto) propria del corpo e degli arti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Cinestesia. Risposta: Vero. È la consapevolezza della posizione e del movimento del corpo e degli arti tramite feedback propriocettivo. (IUM_primoparziale.pdf, pag. 257.)"
+    },
+    {
+        "domanda": "Nella teoria del problem space, le condizioni consentono alle persone di modificare lo stato del problema",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Problem space. Risposta: Falso. Gli operatori modificano lo stato; le condizioni stabiliscono quando gli operatori sono applicabili. (IUM_primoparziale.pdf, pp. 310-311.)"
+    },
+    {
+        "domanda": "L'utilizzo di indizi visuali, come icone e immagini, può aiutare l'utente a ritrovare informazioni nelle memoria a lungo termine per completare un compito",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Indizi visivi. Risposta: Vero. Le immagini favoriscono la memorizzazione e la visualizzazione può fornire indizi per il recupero delle informazioni. (IUM_primoparziale.pdf, pp. 293, 295.)"
+    },
+    {
+        "domanda": "Le metafore possono essere utilizzate solo se sono in grado di descrivere l'intero funzionamento del sistema",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Metafore. Risposta: Falso. È difficile rappresentare tutto il sistema con una sola metafora; si può usare una corrispondenza parziale. (IUM_primoparziale.pdf, pag. 314.)"
+    },
+    {
+        "domanda": "Il ragionamento deduttivo deriva conclusioni logiche dalle premesse",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Deduzione. Risposta: Vero. Se le premesse e la regola di inferenza sono valide, la conclusione segue logicamente. (IUM_primoparziale.pdf, pag. 300.)"
+    },
+    {
+        "domanda": "Il ragionamento abduttivo si basa su una generalizzazione a partire da un insieme ristretto di istanze",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Abduzione. Risposta: Falso. La generalizzazione da casi osservati è induttiva; l'abduzione ipotizza una causa a partire da un evento. (IUM_primoparziale.pdf, pp. 302, 305.)"
+    },
+    {
+        "domanda": "La lettura avviene lettera per lettera",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Lettura. Risposta: Falso. Le parole familiari vengono riconosciute dalla forma globale; la scansione dei caratteri può servire in altri casi. (IUM_primoparziale.pdf, pag. 228.)"
+    },
+    {
+        "domanda": "L'occhio compensa la sovrastimolazione dovuta ad un colore con il colore opposto",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Opponenza cromatica. Risposta: Vero. La sovrastimolazione di un colore viene compensata quando termina lo stimolo, facendo emergere l'opposto. (IUM_primoparziale.pdf, pag. 194.)"
+    },
+    {
+        "domanda": "Le ombre sono usate come indizio di profondità",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Profondità. Risposta: Vero. Le ombre sono indizi monoculari che aiutano a interpretare la posizione degli oggetti. (IUM_primoparziale.pdf, pp. 203, 208.)"
+    },
+    {
+        "domanda": "I bastoncelli ci permettono di vedere oggetti in movimento anche in scarse condizioni di luminosità",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Bastoncelli. Risposta: Vero. Sono sensibili alla luce, rilevano movimenti e contribuiscono alla visione periferica e notturna. (IUM_primoparziale.pdf, pag. 188.)"
+    },
+    {
+        "domanda": "Ingrandire le dimensioni di un oggetto su schermo non sempre migliora in modo sensibile il tempo impiegato per puntarlo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Vero. L'ingrandimento di un bersaglio già grande può produrre un beneficio poco significativo perché la relazione è logaritmica. (IUM_primoparziale.pdf, pag. 262.)"
+    },
+    {
+        "domanda": "E' possibile che alcune informazioni memorizzate in memoria a lungo termine interferiscano fra loro al momento del recupero",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Interferenza. Risposta: Vero. L'interferenza proattiva o retroattiva può rendere difficile recuperare informazioni simili o concorrenti. (IUM_primoparziale.pdf, pag. 294.)"
+    },
+    {
+        "domanda": "Per una lettura facilitata, è bene bilanciare le aree piene di testo e gli spazi vuoti all'interno di una pagina web",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tipografia. Risposta: Vero. Equilibrare testo e spazi vuoti rende più regolare e leggibile la struttura della pagina. (IUM_primoparziale.pdf, pag. 240.)"
+    },
+    {
+        "domanda": "Considerando l'utilizzo di un mouse, nella seconda fase del movimento, l'utente diminuisce la velocità per migliorare la precisione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Fasi del movimento. Risposta: Vero. Dopo lo spostamento iniziale rapido, l'utente rallenta per correggere la traiettoria e aumentare la precisione. (IUM_primoparziale.pdf, pag. 263.)"
+    },
+    {
+        "domanda": "Nell'ultima parte del movimento per puntare un oggetto su schermo l'utente aumenta la velocità",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Fasi del movimento. Risposta: Falso. La fase finale è più lenta e precisa; quella iniziale è rapida e meno precisa. (IUM_primoparziale.pdf, pag. 263.)"
+    },
+    {
+        "domanda": "Per aumentare le possibilità di memorizzazione a breve termine, è utile aiutare l'utente nella creazione di blocchi di informazione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Chunking. Risposta: Vero. Raggruppare informazioni coerenti consente di gestire più elementi all'interno dei blocchi disponibili nella STM. (IUM_primoparziale.pdf, pp. 276, 280.)"
+    },
+    {
+        "domanda": "Il tempo impiegato da un utente a puntare un oggetto su schermo può essere predetto in modo preciso con la legge di Fitts",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Falso. È una previsione empirica del tempo di movimento, non una misura esatta di ogni singola interazione. (IUM_primoparziale.pdf, pag. 260.)"
+    },
+    {
+        "domanda": "La percezione del colore non dipende dall'età",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Percezione e variabilità. Risposta: Falso. La percezione dipende anche dalla persona; le slide richiamano i cambiamenti delle capacità con l'invecchiamento. L'effetto specifico sul colore è un'applicazione di questi principi. (IUM_primoparziale.pdf, pp. 186, 328.)"
+    },
+    {
+        "domanda": "La memoria iconica mantiene le informazioni visuali",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria iconica. Risposta: Vero. Il buffer iconico conserva temporaneamente gli stimoli visivi. (IUM_primoparziale.pdf, pag. 271.)"
+    },
+    {
+        "domanda": "Nel processo di lettura, la percezione delle parole avviene durante le fissazioni",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Fissazioni. Risposta: Vero. L'acquisizione percettiva nella lettura avviene durante la fissazione, che occupa la maggior parte del tempo. (IUM_primoparziale.pdf, pag. 224.)"
+    },
+    {
+        "domanda": "Il modello delle regole di produzione della memoria a lungo termine ci permette di rappresentare la conoscenza procedurale",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Regole di produzione. Risposta: Vero. Le regole condizione-azione rappresentano conoscenza procedurale, cioè cosa fare in determinate circostanze. (IUM_primoparziale.pdf, pag. 288.)"
+    },
+    {
+        "domanda": "Per favorire la lettura, è utile utilizzare i cosiddetti \"wall of text\"",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Wall of text. Risposta: Falso. Le slide raccomandano di evitare muri di testo e di bilanciare aree piene e vuote. (IUM_primoparziale.pdf, pag. 240.)"
+    },
+    {
+        "domanda": "La teoria del problem space modella il processo di risoluzione di un problema come una visita di un grafo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Problem space. Risposta: Vero. Gli stati possono essere rappresentati come nodi e gli operatori come archi; risolvere il problema equivale a trovare un percorso verso il goal. (IUM_primoparziale.pdf, pp. 310-312.)"
+    },
+    {
+        "domanda": "Le metafore a volte rendono necessarie alcune forzature nella rappresentazione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Limiti delle metafore. Risposta: Vero. La corrispondenza con il mondo reale non è perfetta; il cestino sulla scrivania digitale è un esempio di forzatura. (IUM_primoparziale.pdf, pag. 319.)"
+    },
+    {
+        "domanda": "Il ragionamento abduttivo risale dagli eventi alle cause",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Abduzione. Risposta: Vero. Da un evento osservato si ipotizza una possibile causa; la spiegazione non è necessariamente vera. (IUM_primoparziale.pdf, pag. 305.)"
+    },
+    {
+        "domanda": "I colori analoghi garantiscono un alto contrasto",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Colori analoghi. Risposta: Falso. Sono adiacenti sulla ruota cromatica e utili per schemi armonici; i complementari danno una distinzione più netta. (IUM_primoparziale.pdf, pag. 198.)"
+    },
+    {
+        "domanda": "Nella teoria del problem space, l'utente non considera gli stati successivi che, a suo parere, lo allontanerebbero dalla soluzione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Means-ends analysis. Risposta: Vero. L'euristica privilegia gli operatori che sembrano ridurre la distanza dal goal. Non è un divieto generale di esplorare altri stati: la frase va letta come descrizione della strategia euristica. (IUM_primoparziale.pdf, pag. 311.)"
+    },
+    {
+        "domanda": "Per contrastare l'F-shape è utile posizionare i contenuti più importanti nei primi due paragrafi della pagina",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: F-shape. Risposta: Vero. Collocare le informazioni essenziali nei primi due paragrafi è una delle strategie esplicite delle slide. (IUM_primoparziale.pdf, pag. 244.)"
+    },
+    {
+        "domanda": "La percezione visiva dipende dall'illuminazione degli oggetti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Illuminazione. Risposta: Vero. Il colore e l'aspetto percepito dipendono anche dalle caratteristiche della luce incidente. (IUM_primoparziale.pdf, pag. 186.)"
+    },
+    {
+        "domanda": "La memoria sensoriale ha il tempo di accesso più rapido rispetto alle altre tipologie",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tipi di memoria. Risposta: Vero. La memoria sensoriale registra gli stimoli immediatamente; il modello distingue la STM e la LTM, con accessi progressivamente meno rapidi. (IUM_primoparziale.pdf, pp. 270-274, 281.)"
+    },
+    {
+        "domanda": "Il carico cognitivo del puntamento di un oggetto su schermo è modellato dalla legge di Fitts",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Falso. Descrive il tempo del movimento di puntamento, in relazione a distanza e dimensione; non misura il carico cognitivo. (IUM_primoparziale.pdf, pag. 260.)"
+    },
+    {
+        "domanda": "La generalizzazione da casi visti a casi non visti è una forma di ragionamento non sempre affidabile",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Induzione. Risposta: Vero. Un insieme di osservazioni può sostenere un'ipotesi ma non garantire una generalizzazione vera per tutti i casi. (IUM_primoparziale.pdf, pag. 302.)"
+    },
+    {
+        "domanda": "Nell'occhio umano, i coni permettono di percepire i colori",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Coni. Risposta: Vero. I coni rispondono a differenti lunghezze d'onda e consentono la percezione cromatica. (IUM_primoparziale.pdf, pag. 189.)"
+    },
+    {
+        "domanda": "La legge di Fitts stabilisce che, data una icona a distanza d, il tempo di movimento può essere raddoppiato a distanza 2d",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Falso. Raddoppiare D non implica raddoppiare il tempo: la relazione del modello è logaritmica. (IUM_primoparziale.pdf, pp. 260-262.)"
+    },
+    {
+        "domanda": "Stabilire una analogia equivale a stabilire una funzione fra due grafi del problem space per due domini differenti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Analogia. Risposta: Vero. Si può interpretare la corrispondenza tra domini come una mappatura fra stati e operatori dei rispettivi spazi; non è richiesta una corrispondenza perfetta fra tutti i nodi. (IUM_primoparziale.pdf, pp. 310-313.)"
+    },
+    {
+        "domanda": "Per diminuire il tempo di movimento si può aumentare la distanza fra il puntatore e l'oggetto da puntare",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Falso. Ridurre D o aumentare W diminuisce il tempo previsto; aumentare D produce l'effetto opposto. (IUM_primoparziale.pdf, pag. 261.)"
+    },
+    {
+        "domanda": "Nel processo di lettura, il riconoscimento delle parole avviene durante le saccadi",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Saccadi. Risposta: Falso. Le saccadi spostano lo sguardo; il riconoscimento percettivo avviene durante le fissazioni. (IUM_primoparziale.pdf, pag. 224.)"
+    },
+    {
+        "domanda": "I concetti in memoria semantica non hanno nulla a che fare con le nostre esperienze, ma solo con lo studio astratto",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria semantica. Risposta: Falso. I fatti e i concetti possono derivare dalle esperienze conservate nella memoria episodica. (IUM_primoparziale.pdf, pag. 282.)"
+    },
+    {
+        "domanda": "Per diminuire il tempo di puntamento, si può ridurre la distanza fra oggetti correlati",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Vero. Avvicinare controlli usati in sequenza riduce la distanza del puntatore e quindi il tempo di movimento previsto. (IUM_primoparziale.pdf, pag. 261.)"
+    },
+    {
+        "domanda": "Le metafore costituiscono l'unica strada percorribile per aiutare a risolvere il suo problema",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Problem solving. Risposta: Falso. Oltre alle metafore esistono altre strategie, come l'analisi means-ends e la ristrutturazione del problema. (IUM_primoparziale.pdf, pp. 308-314.)"
+    },
+    {
+        "domanda": "La memoria sensoriale viene controllata dalla persona in modo conscio",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria sensoriale. Risposta: Falso. I buffer registrano temporaneamente gli stimoli in modo continuo; la selezione tramite attenzione è un processo distinto. (IUM_primoparziale.pdf, pp. 271, 273.)"
+    },
+    {
+        "domanda": "La memoria sensoriale passa informazioni alla memoria a breve termine tramite il meccanismo dell'attenzione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Attenzione. Risposta: Vero. Seleziona gli stimoli rilevanti che passano dalla memoria sensoriale alla memoria di lavoro. (IUM_primoparziale.pdf, pp. 270, 273.)"
+    },
+    {
+        "domanda": "La memoria sensoriale ha la capacità più alta rispetto alle altre tipologie",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Capacità della memoria. Risposta: Falso. Nel modello delle slide la SM ha capacità limitatissima, mentre alla LTM viene attribuita capacità enorme. (IUM_primoparziale.pdf, pp. 270, 281.)"
+    },
+    {
+        "domanda": "L'interferenza retroattiva è legata all'impossibilita di recuperare una vecchia informazione rimpiazzata da una nuova",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Interferenza retroattiva. Risposta: Vero. Una nuova informazione ostacola il recupero di quella vecchia, come un nuovo numero di telefono che rimpiazza il precedente. (IUM_primoparziale.pdf, pag. 294.)"
+    },
+    {
+        "domanda": "La memoria sensoriale passa informazioni alla memoria a breve termine tramite il meccanismo della ripetizione",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Trasferimento in memoria. Risposta: Falso. Dalla SM alla STM opera l'attenzione; la ripetizione riguarda il trasferimento dalla STM alla LTM. (IUM_primoparziale.pdf, pp. 270, 290.)"
+    },
+    {
+        "domanda": "Nella teoria del problem space, gli operatori sono applicabili solo nel caso siano rispettate determinate condizioni",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Condizioni degli operatori. Risposta: Vero. Una mossa è legale solo quando le sue precondizioni sono rispettate nello stato attuale. (IUM_primoparziale.pdf, pp. 310-311.)"
+    },
+    {
+        "domanda": "Nella modellazione della legge di Fitts, gli angoli attivi possono essere considerati dei punti a distanza infinita",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Angoli attivi. Risposta: Falso. Sono modellati come bersagli di dimensione effettiva infinita perché i bordi arrestano il puntatore, non come bersagli a distanza infinita. (IUM_primoparziale.pdf, pag. 264.)"
+    },
+    {
+        "domanda": "Il raggruppamento dei contenuti non ha impatto nel contrastare l'F-shape",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: F-shape. Risposta: Falso. Raggruppare i contenuti è esplicitamente consigliato per guidare la scansione della pagina. (IUM_primoparziale.pdf, pag. 244.)"
+    },
+    {
+        "domanda": "Le persone utilizzano la loro conoscenza del mondo per rimediare a conclusioni di ragionamento impossibili",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Deduzione e conoscenza del mondo. Risposta: Vero. Una conclusione può seguire logicamente da premesse date ma apparire assurda rispetto all'esperienza reale. (IUM_primoparziale.pdf, pag. 300.)"
+    },
+    {
+        "domanda": "Il modello di memoria a lungo termine delle regole di produzione spiega i meccanismi di reazione a stimoli esterni",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Regole di produzione. Risposta: Vero. Una condizione riconosciuta può attivare un'azione associata, rappresentando una risposta a uno stimolo. (IUM_primoparziale.pdf, pag. 288.)"
+    },
+    {
+        "domanda": "Per facilitare la lettura, si deve tenere conto del supporto utilizzato per la visualizzazione del testo per la scelta del font",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Font e supporto. Risposta: Vero. Le raccomandazioni tipografiche per carta e schermo possono differire, anche per la qualità della visualizzazione. (IUM_primoparziale.pdf, pp. 236-237, 248.)"
+    },
+    {
+        "domanda": "La percezione del colore di primo piano non è influenzata dallo sfondo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Contrasto simultaneo. Risposta: Falso. Lo stesso colore in primo piano può apparire diverso quando cambia lo sfondo. (IUM_primoparziale.pdf, pp. 186, 195.)"
+    },
+    {
+        "domanda": "Il ragionamento induttivo generalizza dai casi visti a quelli non visti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Induzione. Risposta: Vero. Estende una regolarità osservata a casi non ancora osservati; la conclusione non è garantita. (IUM_primoparziale.pdf, pag. 302.)"
+    },
+    {
+        "domanda": "La distribuzione dei recettori tattili è uniforme su tutto il corpo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tatto. Risposta: Falso. La sensibilità non è uniforme: alcune zone del corpo sono più sensibili di altre. Il quesito usa la distribuzione dei recettori come spiegazione di questa differenza. (IUM_primoparziale.pdf, pag. 256.)"
+    },
+    {
+        "domanda": "La memoria sensoriale ha un tempo di accesso rapidissimo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memoria sensoriale. Risposta: Vero. Registra gli stimoli immediatamente e li conserva per intervalli molto brevi, prima della selezione attentiva. (IUM_primoparziale.pdf, pp. 270-271.)"
+    },
+    {
+        "domanda": "Il ragionamento deduttivo generalizza da casi visti a non visti",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Deduzione e induzione. Risposta: Falso. Generalizzare dalle osservazioni è induzione; dedurre significa ricavare conseguenze logiche dalle premesse. (IUM_primoparziale.pdf, pp. 300, 302.)"
+    },
+    {
+        "domanda": "Le fissazioni occupano una parte minoritaria nel tempo di lettura",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Fissazioni. Risposta: Falso. Secondo le slide le fissazioni occupano circa il 94% del tempo di lettura, dunque la parte maggioritaria. (IUM_primoparziale.pdf, pag. 224.)"
+    },
+    {
+        "domanda": "Il recupero di informazione della memoria a lungo termine può avvenire per riconoscimento",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Recupero dalla LTM. Risposta: Vero. Il riconoscimento è una modalità di recupero distinta dal ricordo e sfrutta l'informazione presentata come indizio. (IUM_primoparziale.pdf, pag. 295.)"
+    },
+    {
+        "domanda": "È possibile per l'uomo essere cosciente della propria posizione nello spazio anche senza l'utilizzo della vista",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Propriocezione. Risposta: Vero. La cinestesia fornisce informazioni sulla posizione e sul movimento grazie ai recettori di muscoli e tendini, anche senza vista. (IUM_primoparziale.pdf, pag. 257.)"
+    },
+    {
+        "domanda": "Il modello della memoria a lungo termine degli scripts ci permette di spiegare il meccanismo di ricostruzione di informazioni contestuali",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Scripts. Risposta: Vero. Descrivono situazioni stereotipate con condizioni, compiti, scene e risultati, permettendo di ricostruire dettagli contestuali impliciti. (IUM_primoparziale.pdf, pag. 287.)"
+    },
+    {
+        "domanda": "Alcune conclusioni logiche derivate dal ragionamento possono essere giudicate senza senso facendo affidamento sulla propria conoscenza del mondo",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Deduzione. Risposta: Vero. Una conclusione formalmente valida può risultare priva di senso rispetto alla conoscenza del mondo se le premesse sono irrealistiche. (IUM_primoparziale.pdf, pag. 300.)"
+    },
+    {
+        "domanda": "L'apprendibilità misura la velocità di esecuzione dei compiti dopo che l'utente ha imparato a usare il sistema.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Apprendibilità. Risposta: Falso. Questa è l'efficienza; l'apprendibilità riguarda la facilità dei primi utilizzi. (IUM_primoparziale.pdf, pag. 45.)"
+    },
+    {
+        "domanda": "Per le notizie, l'organizzazione cronologica non è una modalità di strutturazione prevista dall'architettura dell'informazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Organizzazione dei contenuti. Risposta: Falso. Le notizie, gli eventi e gli aggiornamenti sono esempi espliciti di organizzazione cronologica. (IUM_primoparziale.pdf, pag. 171.)"
+    },
+    {
+        "domanda": "La percezione dello stato del sistema precede la formulazione dell'intenzione nello stesso ciclo di Norman.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Ciclo di Norman. Risposta: Falso. Prima si stabilisce l'obiettivo, poi intenzione, specifica ed esecuzione; seguono percezione, interpretazione e valutazione. (IUM_primoparziale.pdf, pag. 335.)"
+    },
+    {
+        "domanda": "Due utenti con lo stesso ruolo lavorativo devono necessariamente appartenere alla stessa persona.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Personas. Risposta: Falso. Possono avere obiettivi, competenze ed esigenze differenti anche se condividono il ruolo. (IUM_primoparziale.pdf, pag. 85.)"
+    },
+    {
+        "domanda": "Nel modello di Abowd e Beale l'articolazione traduce lo stato del sistema in un output dell'interfaccia.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Abowd e Beale. Risposta: Falso. Quella è la presentazione; l'articolazione traduce il compito dell'utente in azioni di input. (IUM_primoparziale.pdf, pp. 359-360.)"
+    },
+    {
+        "domanda": "Il modello di Norman non analizza separatamente la comunicazione fra sistema e interfaccia.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Limiti del modello di Norman. Risposta: Vero. L'estensione di Abowd e Beale introduce esplicitamente le componenti di input e output. (IUM_primoparziale.pdf, pag. 357.)"
+    },
+    {
+        "domanda": "Gli scripts possono contenere le condizioni iniziali e i risultati tipici di una situazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Scripts. Risposta: Vero. Il modello rappresenta contesto, compiti, scene, proprietà e risultati di situazioni abituali. (IUM_primoparziale.pdf, pag. 287.)"
+    },
+    {
+        "domanda": "L'introduzione di una tecnologia può modificare i bisogni che ne avevano motivato la creazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Task-Artifact Cycle. Risposta: Vero. Le persone adattano le attività all'artefatto e sviluppano nuove esigenze, alimentando il ciclo. (IUM_primoparziale.pdf, pag. 58.)"
+    },
+    {
+        "domanda": "Due suoni con la stessa frequenza possono avere intensità differenti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Udito. Risposta: Vero. Il pitch dipende dalla frequenza; l'intensità o loudness riguarda il volume. (IUM_primoparziale.pdf, pag. 253.)"
+    },
+    {
+        "domanda": "Durante il movimento dell'osservatore, gli oggetti vicini sembrano spostarsi più rapidamente di quelli lontani.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Parallasse. Risposta: Vero. La parallasse sfrutta il movimento relativo come indizio di profondità. (IUM_primoparziale.pdf, pag. 209.)"
+    },
+    {
+        "domanda": "Un prodotto può risultare piacevole anche per ragioni che non dipendono dalla sua utilità.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Utilità e piacevolezza. Risposta: Vero. Utilità, usabilità e piacevolezza sono aspetti distinti, benché possano essere collegati. (IUM_primoparziale.pdf, pag. 43.)"
+    },
+    {
+        "domanda": "La retentività riguarda la capacità di recuperare la propria competenza dopo un periodo di inattività.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Retentività. Risposta: Vero. La memorability misura quanto facilmente si torna a utilizzare il sistema dopo una pausa. (IUM_primoparziale.pdf, pag. 45.)"
+    },
+    {
+        "domanda": "Nel modello di Norman uno sbaglio presuppone sempre che obiettivo e intenzione siano corretti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Sbagli. Risposta: Falso. Nello sbaglio l'obiettivo o l'intenzione sono errati, mentre nella svista l'intenzione è corretta. (IUM_primoparziale.pdf, pp. 353-354.)"
+    },
+    {
+        "domanda": "Per individuare i bisogni è sufficiente chiedere agli utenti quali soluzioni tecnologiche vogliono implementare.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Bisogni degli utenti. Risposta: Falso. Gli utenti possono non conoscere le possibilità tecniche; occorre studiare i task e il loro contesto. (IUM_primoparziale.pdf, pag. 55.)"
+    },
+    {
+        "domanda": "Un'etichetta comprensibile può costituire un'affordance cognitiva.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Affordance cognitiva. Risposta: Vero. Aiuta l'utente a conoscere o comprendere il significato di un elemento. (IUM_primoparziale.pdf, pag. 344.)"
+    },
+    {
+        "domanda": "I prototipi a bassa fedeltà richiedono necessariamente gli stessi materiali del prodotto finale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Bassa fedeltà. Risposta: Falso. Possono usare materiali differenti, per esempio carta e post-it, e sono rapidi da modificare. (IUM_primoparziale.pdf, pag. 126.)"
+    },
+    {
+        "domanda": "La rumorosità dell'ambiente può essere rilevante nella definizione dei requisiti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Requisiti di contesto. Risposta: Vero. Il rumore è una caratteristica dell'ambiente fisico in cui l'applicazione viene utilizzata. (IUM_primoparziale.pdf, pag. 76.)"
+    },
+    {
+        "domanda": "Se i task figli sono di tipi differenti, il task padre è astratto.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: ConcurTaskTrees. Risposta: Vero. È la regola di decomposizione gerarchica riportata nelle slide. (IUM_primoparziale.pdf, pag. 113.)"
+    },
+    {
+        "domanda": "Il recency effect rimane invariato se l'utente viene impegnato in un altro compito prima del recupero.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Recency effect. Risposta: Falso. Le interferenze possono far scomparire il vantaggio degli elementi presentati più recentemente. (IUM_primoparziale.pdf, pag. 277.)"
+    },
+    {
+        "domanda": "Una volta selezionate le idee più promettenti, il processo di design esclude la possibilità di considerarne altre.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Elaborazione e riduzione. Risposta: Falso. Nuove idee possono essere valutate anche durante il processo. (IUM_primoparziale.pdf, pag. 64.)"
+    },
+    {
+        "domanda": "Un modello di task descrive esclusivamente un singolo episodio di utilizzo in un contesto specifico.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Task models. Risposta: Falso. È lo scenario a descrivere un episodio specifico; il modello rappresenta attività possibili e relazioni. (IUM_primoparziale.pdf, pag. 109.)"
+    },
+    {
+        "domanda": "Nel contesto d'uso si considerano anche le risorse disponibili all'utente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Contesto d'uso. Risposta: Vero. Il contesto comprende utenti, obiettivi, compiti, risorse e ambiente. (IUM_primoparziale.pdf, pag. 40.)"
+    },
+    {
+        "domanda": "Lo stress rende più semplici le operazioni di problem solving.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Stress. Risposta: Falso. Le slide indicano che lo stress aumenta la difficoltà di risoluzione dei problemi. (IUM_primoparziale.pdf, pag. 327.)"
+    },
+    {
+        "domanda": "La possibilità di annullare un'operazione aiuta a garantire il controllo dell'utente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Libertà e controllo. Risposta: Vero. Undo ed uscite da stati indesiderati consentono di recuperare da scelte effettuate per errore. (IUM_primoparziale.pdf, pag. 143.)"
+    },
+    {
+        "domanda": "I focus group impediscono che alcuni partecipanti influenzino maggiormente la discussione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Focus group. Risposta: Falso. Un limite dei focus group è che alcuni individui possono dominare la conversazione. (IUM_primoparziale.pdf, pag. 90.)"
+    },
+    {
+        "domanda": "Il timbro è determinato esclusivamente dal volume del suono.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Udito. Risposta: Falso. Il timbro è legato alla sorgente o allo strumento che produce il suono. (IUM_primoparziale.pdf, pag. 253.)"
+    },
+    {
+        "domanda": "Le personas dovrebbero essere create il prima possibile utilizzando i dati della user research.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Personas. Risposta: Vero. La loro funzione è guidare il design fin dalle fasi iniziali sulla base di dati disponibili. (IUM_primoparziale.pdf, pag. 88.)"
+    },
+    {
+        "domanda": "Per ridurre il carico della memoria è opportuno nascondere le opzioni e chiedere all'utente di ricordarle.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Riconoscimento piuttosto che memoria. Risposta: Falso. Le opzioni e le informazioni necessarie dovrebbero essere visibili o facilmente recuperabili. (IUM_primoparziale.pdf, pag. 149.)"
+    },
+    {
+        "domanda": "Il buffer episodico è il componente che coordina tutti gli altri sistemi della memoria di lavoro.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Baddeley. Risposta: Falso. Il coordinamento spetta all'esecutivo centrale; il buffer episodico integra le informazioni dei sistemi con la LTM. (IUM_primoparziale.pdf, pag. 279.)"
+    },
+    {
+        "domanda": "Un prototipo può tralasciare alcune funzionalità del prodotto finale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Prototipazione. Risposta: Vero. Un prototipo seleziona gli aspetti da rappresentare, omettendo quelli non necessari alla prova. (IUM_primoparziale.pdf, pag. 118.)"
+    },
+    {
+        "domanda": "L'analisi dei task comprende la ripartizione delle attività fra utente e sistema.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Task analysis. Risposta: Vero. Si individuano attività, oggetti, conoscenze necessarie e allocazione dei compiti. (IUM_primoparziale.pdf, pag. 108.)"
+    },
+    {
+        "domanda": "La visibilità dello stato del sistema richiede che l'utente riceva feedback in tempi ragionevoli.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Euristiche di Nielsen. Risposta: Vero. Il feedback comunica ciò che sta accadendo dopo un'azione. (IUM_primoparziale.pdf, pag. 141.)"
+    },
+    {
+        "domanda": "Le scorciatoie da tastiera possono accelerare l'interazione degli utenti esperti senza ostacolare quelli inesperti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Flessibilità ed efficienza. Risposta: Vero. Gli acceleratori permettono agli esperti di svolgere più rapidamente le operazioni comuni. (IUM_primoparziale.pdf, pag. 151.)"
+    },
+    {
+        "domanda": "Per rispettare l'euristica della consistenza è utile attribuire significati diversi alla stessa icona in schermate differenti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Consistenza. Risposta: Falso. La consistenza evita che gli utenti debbano interpretare diversamente gli stessi elementi in contesti analoghi. (IUM_primoparziale.pdf, pag. 146.)"
+    },
+    {
+        "domanda": "Le etichette dovrebbero usare il vocabolario dell'utente e suggerire correttamente il contenuto associato.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Etichette. Risposta: Vero. Una buona etichetta permette di anticipare il significato della categoria o destinazione. (IUM_primoparziale.pdf, pag. 172.)"
+    },
+    {
+        "domanda": "Nella valutazione degli errori conta esclusivamente il loro numero.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Usabilità ed errori. Risposta: Falso. Si considerano anche gravità e facilità di recupero. (IUM_primoparziale.pdf, pag. 45.)"
+    },
+    {
+        "domanda": "Quando un'informazione non viene ricordata, è certo che sia stata cancellata dalla memoria a lungo termine.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Oblio. Risposta: Falso. Le slide distinguono la possibile rimozione dalla difficoltà di recupero: non è chiaro quale si sia verificata. (IUM_primoparziale.pdf, pag. 294.)"
+    },
+    {
+        "domanda": "Richiedere un'azione dopo che l'utente ha raggiunto il suo obiettivo può favorire un errore.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Post-completion error. Risposta: Vero. Una volta raggiunto il goal, la STM può essere svuotata; un'azione residua rischia di essere dimenticata. (IUM_primoparziale.pdf, pag. 276.)"
+    },
+    {
+        "domanda": "Valutare lo stato del sistema rispetto all'obiettivo è una fase del ciclo di Norman.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Ciclo di Norman. Risposta: Vero. L'utente confronta il risultato interpretato con ciò che voleva ottenere. (IUM_primoparziale.pdf, pag. 335.)"
+    },
+    {
+        "domanda": "Un'interfaccia a riga di comando non può essere considerata un sistema interattivo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Sistemi interattivi. Risposta: Falso. Una console SSH è citata come esempio di sistema interattivo: riceve comandi e restituisce risposte. (IUM_primoparziale.pdf, pag. 38.)"
+    },
+    {
+        "domanda": "L'interazione uomo-macchina comprende anche la valutazione dei sistemi interattivi.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Definizione di HCI. Risposta: Vero. La disciplina si occupa di progettazione, implementazione e valutazione dei sistemi interattivi per uso umano. (IUM_primoparziale.pdf, pag. 37.)"
+    },
+    {
+        "domanda": "I bastoncelli sono responsabili principalmente della visione dei dettagli ad alta risoluzione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Bastoncelli. Risposta: Falso. Hanno bassa risoluzione e contribuiscono a visione periferica, movimento e sensibilità luminosa. (IUM_primoparziale.pdf, pag. 188.)"
+    },
+    {
+        "domanda": "Il golfo dell'esecuzione riguarda esclusivamente la difficoltà di interpretare il feedback ricevuto dal sistema.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Golfo dell'esecuzione. Risposta: Falso. La difficoltà di interpretare lo stato riguarda la valutazione; l'esecuzione riguarda le azioni necessarie e disponibili. (IUM_primoparziale.pdf, pag. 339.)"
+    },
+    {
+        "domanda": "Il problem solving riproduttivo consiste nel trovare una soluzione senza utilizzare l'esperienza precedente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Gestalt e problem solving. Risposta: Falso. Si basa proprio sulla riproduzione di soluzioni apprese in precedenza. (IUM_primoparziale.pdf, pag. 309.)"
+    },
+    {
+        "domanda": "I collegamenti a contenuti correlati possono essere inseriti in funzione del contesto dell'informazione corrente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Link contestuali. Risposta: Vero. Il significato del contesto aiuta a proporre collegamenti pertinenti. (IUM_primoparziale.pdf, pag. 175.)"
+    },
+    {
+        "domanda": "Richiedere che un sito sia attraente, senza ulteriori precisazioni, è un requisito specifico e non ambiguo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Specificità dei requisiti. Risposta: Falso. L'aggettivo attraente non fornisce un criterio preciso; le slide lo propongono come esempio di requisito inadeguato. (IUM_primoparziale.pdf, pag. 77.)"
+    },
+    {
+        "domanda": "Il cristallino permette di mettere a fuoco le immagini.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Occhio. Risposta: Vero. Il cristallino è la lente dell'occhio; la luce viene focalizzata sulla retina. (IUM_primoparziale.pdf, pag. 185.)"
+    },
+    {
+        "domanda": "Le emozioni positive possono rendere più tollerabili alcuni difetti di usabilità.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Emozioni. Risposta: Vero. Un utente rilassato può apprendere più facilmente e tollerare meglio i difetti dell'interfaccia. (IUM_primoparziale.pdf, pp. 326-327.)"
+    },
+    {
+        "domanda": "Il modello di Abowd e Beale può essere utilizzato anche per valutare comparativamente sistemi non strettamente computerizzati.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Abowd e Beale. Risposta: Vero. È una cornice generale per comprendere l'interazione e non si limita ai sistemi computerizzati. (IUM_primoparziale.pdf, pag. 363.)"
+    },
+    {
+        "domanda": "Per testi lunghi su schermo è consigliabile usare esclusivamente caratteri maiuscoli.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tipografia. Risposta: Falso. Le maiuscole rendono meno variabile la forma delle parole e possono rallentare la lettura. (IUM_primoparziale.pdf, pp. 228, 248.)"
+    },
+    {
+        "domanda": "Un obiettivo può richiedere l'esecuzione di più task.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Task analysis. Risposta: Vero. Ogni task è collegato a un obiettivo, che può a sua volta richiedere più compiti. (IUM_primoparziale.pdf, pag. 107.)"
+    },
+    {
+        "domanda": "Uno scenario comprende un elemento motivatore oltre all'obiettivo dell'attore.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Scenari. Risposta: Vero. La motivazione spiega perché l'attore intraprende il compito descritto. (IUM_primoparziale.pdf, pag. 99.)"
+    },
+    {
+        "domanda": "Un prototipo ad alta fedeltà è necessariamente un prodotto completo pronto per la distribuzione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Alta fedeltà. Risposta: Falso. Può assomigliare al prodotto finale senza avere tutte le funzionalità; gli utenti potrebbero erroneamente ritenerlo completo. (IUM_primoparziale.pdf, pag. 136.)"
+    },
+    {
+        "domanda": "Nella tecnica del Mago di Oz le risposte del sistema possono essere prodotte da una persona.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Mago di Oz. Risposta: Vero. Si simula un sistema non ancora implementato, mentre uno sviluppatore genera le risposte. (IUM_primoparziale.pdf, pag. 133.)"
+    },
+    {
+        "domanda": "Lo studio della documentazione dovrebbe essere utilizzato come unica tecnica di raccolta dei requisiti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Raccolta dei requisiti. Risposta: Falso. I manuali sono utili per procedure, regole e contesto, ma non devono essere utilizzati isolatamente. (IUM_primoparziale.pdf, pag. 92.)"
+    },
+    {
+        "domanda": "L'affaticamento può modificare temporaneamente le prestazioni dello stesso utente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Differenze fra utenti. Risposta: Vero. È una differenza di breve termine, distinta dalle caratteristiche relativamente stabili degli utenti. (IUM_primoparziale.pdf, pag. 328.)"
+    },
+    {
+        "domanda": "Il loop fonologico mantiene ed elabora informazioni verbali e acustiche.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Baddeley. Risposta: Vero. È una componente della memoria di lavoro, distinta dal taccuino visuo-spaziale. (IUM_primoparziale.pdf, pag. 279.)"
+    },
+    {
+        "domanda": "Un comportamento divenuto automatico non può generare errori quando cambia il contesto.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Esperienza. Risposta: Falso. L'automatismo dell'esperto può favorire sviste quando le condizioni cambiano. (IUM_primoparziale.pdf, pag. 321.)"
+    },
+    {
+        "domanda": "Se dopo il salvataggio di un documento l'utente non riesce a capire se l'operazione è riuscita, si manifesta un golfo della valutazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Golfo della valutazione. Risposta: Vero. Il problema è comprendere lo stato del sistema e confrontarlo con l'obiettivo raggiunto. (IUM_primoparziale.pdf, pag. 339.)"
+    },
+    {
+        "domanda": "Un buon messaggio di errore dovrebbe indicare anche come rimediare al problema.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Messaggi di errore. Risposta: Vero. Oltre a spiegare il problema in linguaggio comprensibile, deve suggerire una soluzione. (IUM_primoparziale.pdf, pag. 155.)"
+    },
+    {
+        "domanda": "Nel modello di Paivio le immagini possono essere codificate sia nel sistema visuale sia in quello verbale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Superiorità dell'immagine. Risposta: Vero. La doppia codifica contribuisce a spiegare perché le immagini tendono a essere ricordate meglio. (IUM_primoparziale.pdf, pag. 293.)"
+    },
+    {
+        "domanda": "Il linguaggio dei compiti descrive esclusivamente le operazioni interne del sistema.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Interazione. Risposta: Falso. Il linguaggio dei compiti rappresenta obiettivi e azioni dell'utente; il linguaggio core descrive il sistema. (IUM_primoparziale.pdf, pp. 331, 338.)"
+    },
+    {
+        "domanda": "L'osservazione traduce il linguaggio dei compiti direttamente nel linguaggio di input.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Abowd e Beale. Risposta: Falso. L'osservazione è l'interpretazione dell'output da parte dell'utente; la traduzione verso l'input è l'articolazione. (IUM_primoparziale.pdf, pag. 360.)"
+    },
+    {
+        "domanda": "I task figli di uno stesso padre devono essere necessariamente eseguiti in sequenza.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: ConcurTaskTrees. Risposta: Falso. Gli operatori temporali possono esprimere anche scelta, parallelismo e altri ordinamenti. (IUM_primoparziale.pdf, pp. 113-114.)"
+    },
+    {
+        "domanda": "I requisiti nello user-centered design possono evolvere durante lo sviluppo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Requisiti UCD. Risposta: Vero. Il processo iterativo richiede flessibilità e integra esigenze emerse nel corso della progettazione. (IUM_primoparziale.pdf, pag. 74.)"
+    },
+    {
+        "domanda": "Disabilitare un comando quando mancano le condizioni necessarie alla sua esecuzione è un esempio di prevenzione degli errori.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Prevenzione degli errori. Risposta: Vero. Impedisce di avviare un'operazione non valida prima che l'errore si verifichi. (IUM_primoparziale.pdf, pp. 147-148.)"
+    },
+    {
+        "domanda": "La misurazione empirica delle prestazioni degli utenti è una caratteristica dello user-centered design.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: User-centered design. Risposta: Vero. Le prestazioni e le interazioni degli utenti vengono osservate e misurate per verificare le scelte progettuali. (IUM_primoparziale.pdf, pag. 54.)"
+    },
+    {
+        "domanda": "L'affordance funzionale aiuta ad associare un'azione a un risultato utile per l'obiettivo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Affordance funzionale. Risposta: Vero. Riguarda il legame tra azione disponibile e risultato che permette di conseguire. (IUM_primoparziale.pdf, pag. 346.)"
+    },
+    {
+        "domanda": "Il principio di chiusura stabilisce che una figura incompleta non possa essere percepita come chiusa.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Gestalt. Risposta: Falso. Il sistema percettivo può completare una struttura aperta quando la sua regolarità lo permette. (IUM_primoparziale.pdf, pag. 242.)"
+    },
+    {
+        "domanda": "Le costanti della legge di Fitts sono determinate empiricamente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Legge di Fitts. Risposta: Vero. I parametri a e b sono stimati sperimentalmente e non sono costanti universali per tutte le situazioni. (IUM_primoparziale.pdf, pag. 260.)"
+    },
+    {
+        "domanda": "Uno storyboard rappresenta in modo completo tutte le transizioni dinamiche fra gli stati dell'interazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Storyboard. Risposta: Falso. Gli storyboard rappresentano soprattutto stati tramite schizzi; le transizioni dinamiche sono difficili da mostrare. (IUM_primoparziale.pdf, pag. 131.)"
+    },
+    {
+        "domanda": "Il tempo massimo di risposta del sistema è un requisito funzionale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Requisiti funzionali. Risposta: Falso. I tempi di risposta sono requisiti non funzionali o di performance, non descrivono una funzionalità. (IUM_primoparziale.pdf, pag. 76.)"
+    },
+    {
+        "domanda": "Un elemento lampeggiante può attirare l'attenzione in maniera involontaria.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Attenzione visiva. Risposta: Vero. È un esempio di reperimento esogeno, distinto dalla ricerca volontaria endogena. (IUM_primoparziale.pdf, pag. 201.)"
+    },
+    {
+        "domanda": "Utilizzare etichette poco differenziate fra loro facilita la scelta della categoria corretta.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Etichette. Risposta: Falso. Le etichette poco rappresentative o indistinguibili costituiscono un errore frequente. (IUM_primoparziale.pdf, pag. 174.)"
+    },
+    {
+        "domanda": "In un frame tutti i campi devono avere necessariamente valori fissi.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Frames. Risposta: Falso. I frames possono comprendere campi fissi, valori di default e campi variabili. (IUM_primoparziale.pdf, pag. 286.)"
+    },
+    {
+        "domanda": "A parità di tempo totale, concentrare tutta la ripetizione in un'unica sessione è sempre preferibile a distribuirla nel tempo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Memorizzazione. Risposta: Falso. Le slide illustrano il distribution of practice effect: la pratica distribuita può dare risultati migliori. (IUM_primoparziale.pdf, pag. 290.)"
+    },
+    {
+        "domanda": "Cliccare per disattenzione sul pulsante adiacente a quello che si intendeva premere è una svista.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Svista. Risposta: Vero. L'obiettivo e l'intenzione sono corretti; l'errore riguarda l'esecuzione dell'azione. (IUM_primoparziale.pdf, pag. 353.)"
+    },
+    {
+        "domanda": "La creazione di un prototipo è utile soltanto dopo aver scelto definitivamente la soluzione da implementare.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Prototipazione. Risposta: Falso. La prototipazione permette di esplorare, confrontare e raffinare idee prima della decisione finale. (IUM_primoparziale.pdf, pp. 119-120.)"
+    },
+    {
+        "domanda": "Nel prototipo cartaceo delle schermate è possibile tralasciare gli aspetti grafici dettagliati.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Schizzi. Risposta: Vero. Gli schizzi servono a riflettere su disposizione e struttura senza investire nella resa definitiva. (IUM_primoparziale.pdf, pag. 127.)"
+    },
+    {
+        "domanda": "La granularità delle informazioni non ha alcuna rilevanza nella loro organizzazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Strutturazione. Risposta: Falso. La granularità stabilisce il livello di dettaglio con cui vengono suddivisi i contenuti. (IUM_primoparziale.pdf, pag. 164.)"
+    },
+    {
+        "domanda": "Un obiettivo secondario può essere introdotto per rendere applicabile un operatore.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Means-ends analysis. Risposta: Vero. Per esempio, alleggerire una scrivania prima di poterla sollevare soddisfa una condizione necessaria. (IUM_primoparziale.pdf, pag. 311.)"
+    },
+    {
+        "domanda": "Il problem solving produttivo cerca di ristrutturare il problema attraverso l'intuito.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Gestalt e problem solving. Risposta: Vero. Il processo produttivo è distinto dalla riproduzione di soluzioni già sperimentate. (IUM_primoparziale.pdf, pag. 309.)"
+    },
+    {
+        "domanda": "L'occlusione richiede necessariamente la visione contemporanea da entrambi gli occhi.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Occlusione. Risposta: Falso. È un indizio monoculare: la sovrapposizione di due oggetti può essere osservata anche con un solo occhio. (IUM_primoparziale.pdf, pag. 204.)"
+    },
+    {
+        "domanda": "Secondo il principio di prossimità, elementi vicini vengono percepiti come appartenenti allo stesso gruppo.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Gestalt. Risposta: Vero. La vicinanza spaziale suggerisce un raggruppamento percettivo. (IUM_primoparziale.pdf, pag. 242.)"
+    },
+    {
+        "domanda": "La presenza di una guida dettagliata rende superflua la progettazione di un'interfaccia facile da usare.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Documentazione e aiuto. Risposta: Falso. L'ideale è un sistema usabile senza documentazione, con aiuto disponibile quando necessario. (IUM_primoparziale.pdf, pag. 157.)"
+    },
+    {
+        "domanda": "La ricerca esplorativa presuppone che l'utente conosca già esattamente il contenuto da trovare.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Ricerca. Risposta: Falso. La ricerca esplorativa è aperta; la ricerca di un contenuto conosciuto ha un bersaglio specifico. (IUM_primoparziale.pdf, pp. 167-168.)"
+    },
+    {
+        "domanda": "Il modello di Norman si concentra principalmente sul punto di vista dell'utente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Modello di Norman. Risposta: Vero. Il ciclo di esecuzione e valutazione rappresenta il modo in cui l'utente agisce e interpreta il sistema. (IUM_primoparziale.pdf, pp. 333, 335.)"
+    },
+    {
+        "domanda": "Gli utenti frequenti possono beneficiare di scorciatoie per accedere alle funzionalità.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Tipi di utenti. Risposta: Vero. Le scorciatoie riducono i passaggi ripetuti; per gli utenti occasionali sono più utili indicazioni chiare. (IUM_primoparziale.pdf, pag. 81.)"
+    },
+    {
+        "domanda": "Il ritrovamento dell'informazione riguarda anche contenuti consultati in precedenza.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Ritrovamento. Risposta: Vero. Si cerca di tornare in un momento successivo a un'informazione già individuata. (IUM_primoparziale.pdf, pag. 170.)"
+    },
+    {
+        "domanda": "I questionari possono essere utilizzati per raccogliere sia dati qualitativi sia quantitativi.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Questionari. Risposta: Vero. Le slide indicano entrambe le forme di dato e l'utilità di combinare i questionari con altre tecniche. (IUM_primoparziale.pdf, pag. 91.)"
+    },
+    {
+        "domanda": "La dimensione di un pulsante non ha alcuna relazione con l'affordance fisica.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Affordance fisica. Risposta: Falso. Dimensione e posizione dei controlli possono facilitare o ostacolare fisicamente l'azione. (IUM_primoparziale.pdf, pag. 345.)"
+    },
+    {
+        "domanda": "Chi non dispone di visione stereoscopica non può utilizzare alcun indizio di profondità.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Visione stereoscopica. Risposta: Falso. Gli indizi monoculari e quelli prodotti dal movimento possono essere utilizzati anche senza stereoscopia. (IUM_primoparziale.pdf, pag. 211.)"
+    },
+    {
+        "domanda": "Le violazioni sono esclusivamente errori commessi involontariamente.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Violazioni. Risposta: Falso. Sono errori deliberati, in contrasto con regole o procedure previste. (IUM_primoparziale.pdf, pp. 352, 354.)"
+    },
+    {
+        "domanda": "Anche i prototipi software possono presentare compromessi nella velocità di risposta.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Compromessi. Risposta: Vero. Il prototipo non deve necessariamente riprodurre le prestazioni definitive. (IUM_primoparziale.pdf, pag. 137.)"
+    },
+    {
+        "domanda": "La fovea coincide con il punto in cui il nervo ottico entra nella retina.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Occhio. Risposta: Falso. La fovea è la parte centrale ricca di coni; il punto cieco corrisponde al passaggio del nervo ottico. (IUM_primoparziale.pdf, pag. 185.)"
+    },
+    {
+        "domanda": "Il genius design assume come guida principale i risultati della ricerca sugli utenti.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Approcci di design. Risposta: Falso. Il genius design si affida all'esperienza del designer; lo user-centered design parte dai bisogni degli utenti. (IUM_primoparziale.pdf, pag. 52.)"
+    },
+    {
+        "domanda": "Un'etichetta con terminologia corretta ma illeggibile soddisfa necessariamente l'affordance sensoriale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Affordance sensoriale. Risposta: Falso. L'affordance sensoriale riguarda la percepibilità: un testo corretto ma invisibile non aiuta la percezione. (IUM_primoparziale.pdf, pag. 347.)"
+    },
+    {
+        "domanda": "Uno scenario dovrebbe descrivere sin dall'inizio la posizione esatta di ogni pulsante dell'interfaccia.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Scenari. Risposta: Falso. Le linee guida raccomandano di mantenere il racconto ad alto livello evitando dettagli specifici del design. (IUM_primoparziale.pdf, pag. 101.)"
+    },
+    {
+        "domanda": "In una rete semantica un nodo figlio può ereditare proprietà del nodo padre.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Reti semantiche. Risposta: Vero. L'ereditarietà permette di rappresentare proprietà comuni e supportare la deduzione. (IUM_primoparziale.pdf, pag. 284.)"
+    },
+    {
+        "domanda": "La ricerca esaustiva è orientata a conoscere tutto ciò che riguarda un determinato contenuto.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Ricerca esaustiva. Risposta: Vero. Si distingue dalla ricerca di una singola risposta perché mira alla completezza. (IUM_primoparziale.pdf, pag. 169.)"
+    },
+    {
+        "domanda": "Nel design iterativo, dopo aver corretto un problema emerso da un test utente, non occorre effettuare ulteriori test.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Design iterativo. Risposta: Falso. La soluzione va nuovamente valutata: il processo alterna correzioni e test. (IUM_primoparziale.pdf, pag. 54.)"
+    },
+    {
+        "domanda": "Lo User Experience Design si limita alla disposizione dei controlli grafici.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: User Experience. Risposta: Falso. Considera l'intera esperienza della persona in un contesto d'uso più ampio. (IUM_primoparziale.pdf, pag. 42.)"
+    },
+    {
+        "domanda": "Un'interfaccia utente deve necessariamente essere digitale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Interfaccia utente. Risposta: Falso. Anche pulsanti, leve e manopole fisiche possono costituire un'interfaccia utente. (IUM_primoparziale.pdf, pag. 39.)"
+    },
+    {
+        "domanda": "La scelta delle etichette è uno dei tre ingredienti dell'architettura dell'informazione.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Architettura dell'informazione. Risposta: Vero. Gli altri due sono strutturazione dell'informazione e supporto alla navigazione. (IUM_primoparziale.pdf, pag. 163.)"
+    },
+    {
+        "domanda": "Il design minimale raccomanda di visualizzare tutte le informazioni disponibili, anche quelle non rilevanti per il compito.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Design minimale. Risposta: Falso. Le informazioni inutili competono con quelle rilevanti e ne riducono la visibilità. (IUM_primoparziale.pdf, pag. 153.)"
+    },
+    {
+        "domanda": "La prestazione traduce le azioni di input in operazioni sul sistema.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Abowd e Beale. Risposta: Vero. È la fase in cui l'input produce operazioni che modificano lo stato del sistema. (IUM_primoparziale.pdf, pag. 360.)"
+    },
+    {
+        "domanda": "La distanza dall'osservatore contribuisce a determinare l'angolo visuale di un oggetto.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Angolo visuale. Risposta: Vero. L'angolo visuale dipende sia dalla dimensione dell'oggetto sia dalla sua distanza. (IUM_primoparziale.pdf, pag. 190.)"
+    },
+    {
+        "domanda": "L'activity-centered design si concentra sul comportamento necessario per eseguire un compito.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Activity-centered design. Risposta: Vero. Il punto di riferimento dell'approccio è l'attività da svolgere. (IUM_primoparziale.pdf, pag. 52.)"
+    },
+    {
+        "domanda": "Un prototipo software può essere scritto in un linguaggio diverso da quello previsto per il prodotto finale.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Prototipazione. Risposta: Vero. La scelta del linguaggio dipende dallo scopo del prototipo, che può avere funzionalità limitate. (IUM_primoparziale.pdf, pag. 121.)"
+    },
+    {
+        "domanda": "Il tempo di risposta a uno stimolo coincide sempre con il solo tempo di movimento.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Movimento. Risposta: Falso. Il tempo di risposta comprende tempo di reazione e tempo di movimento. (IUM_primoparziale.pdf, pag. 259.)"
+    },
+    {
+        "domanda": "Un fallimento della memoria può essere alla base di un lapsus.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Lapsus. Risposta: Vero. Nel modello illustrato, l'obiettivo è corretto ma l'intenzione risulta errata per un problema di memoria. (IUM_primoparziale.pdf, pag. 353.)"
+    },
+    {
+        "domanda": "Il feedback aptico comprende sia il tatto sia la cinestesia.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Feedback aptico. Risposta: Vero. Il tatto informa sulle caratteristiche dell'ambiente; la cinestesia informa sulla posizione e sul movimento corporeo. (IUM_primoparziale.pdf, pp. 256-257.)"
+    },
+    {
+        "domanda": "Per rispettare la corrispondenza fra sistema e mondo reale è preferibile utilizzare il gergo interno degli sviluppatori.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Falso"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Corrispondenza col mondo reale. Risposta: Falso. Il sistema dovrebbe usare il linguaggio familiare all'utente, non termini tecnici incomprensibili. (IUM_primoparziale.pdf, pag. 142.)"
+    },
+    {
+        "domanda": "Migliorare l'usabilità di un negozio online può avere conseguenze sulle vendite.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Usabilità. Risposta: Vero. Se gli utenti trovano i prodotti e completano il pagamento più facilmente, si riducono gli ostacoli all'acquisto. (IUM_primoparziale.pdf, pp. 26, 29.)"
+    },
+    {
+        "domanda": "La sovracompensazione del sistema visivo può dare origine a illusioni ottiche.",
+        "opzioni": [
+            "Vero",
+            "Falso"
+        ],
+        "soluzioni": [
+            "Vero"
+        ],
+        "tipologia": "vero_falso",
+        "spiegazione": "Argomento: Illusioni ottiche. Risposta: Vero. Il cervello interpreta il segnale usando il contesto e può compensare eccessivamente alcune caratteristiche. (IUM_primoparziale.pdf, pag. 212.)"
+    }
+]

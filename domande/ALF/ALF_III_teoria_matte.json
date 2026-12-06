@@ -1,0 +1,3202 @@
+[
+    {
+        "domanda": "Nel tool calling, quale componente esegue effettivamente l'azione richiesta dal modello?",
+        "opzioni": [
+            "La funzione di loss del modello",
+            "La matrice di embedding",
+            "La softmax del layer di uscita",
+            "Il reward model del pretraining",
+            "Il software esterno che gestisce lo strumento e i suoi permessi",
+            "Il tokenizer del modello"
+        ],
+        "soluzioni": [
+            "Il software esterno che gestisce lo strumento e i suoi permessi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'LLM propone chiamate strutturate, ma l'esecuzione è affidata all'applicazione che gestisce gli strumenti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 17.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta una riga della matrice dei punteggi QKᵀ?",
+        "opzioni": [
+            "Le probabilità finali di tutte le parole del vocabolario",
+            "La compatibilità della query di un token con le key dei token considerati",
+            "I pesi appresi del layer MLP",
+            "I gradienti rispetto alla matrice dei value",
+            "Le coordinate dell'embedding di un solo token",
+            "I valori della loss su diversi documenti"
+        ],
+        "soluzioni": [
+            "La compatibilità della query di un token con le key dei token considerati"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Ogni riga riguarda il token che guarda e ogni colonna quello guardato. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Che cosa caratterizza un embedding contestuale prodotto da un transformer?",
+        "opzioni": [
+            "La rappresentazione di un token dipende anche dagli altri token disponibili nel contesto",
+            "La rappresentazione è sempre identica per tutte le occorrenze dello stesso token",
+            "La rappresentazione è determinata solo dall'ID",
+            "La rappresentazione non dipende dai parametri del modello",
+            "La rappresentazione è necessariamente one-hot",
+            "La rappresentazione coincide con il conteggio del token"
+        ],
+        "soluzioni": [
+            "La rappresentazione di un token dipende anche dagli altri token disponibili nel contesto"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le trasformazioni contestuali integrano informazioni della sequenza nella rappresentazione del token. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Come vengono combinate tipicamente le uscite delle teste nella multi-head attention?",
+        "opzioni": [
+            "Viene mantenuta soltanto la testa con loss minore",
+            "Vengono concatenate e sottoposte a una proiezione appresa",
+            "Vengono sostituite dalla query originale",
+            "Vengono convertite in ID e ordinate",
+            "Vengono usate come etichette del training",
+            "Vengono tutte scartate tranne la prima"
+        ],
+        "soluzioni": [
+            "Vengono concatenate e sottoposte a una proiezione appresa"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La concatenazione e la proiezione integrano le informazioni elaborate dalle diverse teste. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Quale informazione sfrutta principalmente GloVe?",
+        "opzioni": [
+            "Statistiche globali di co-occorrenza delle parole",
+            "Il numero di caratteri di ogni documento",
+            "Le etichette del test set",
+            "Le probabilità prodotte da un decoder GPT",
+            "I valori dei gradienti di una RNN già addestrata",
+            "Soltanto la posizione assoluta dei token"
+        ],
+        "soluzioni": [
+            "Statistiche globali di co-occorrenza delle parole"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "GloVe apprende rappresentazioni usando i conteggi e le relazioni di co-occorrenza nel corpus. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Quale andamento suggerisce overfitting durante il training?",
+        "opzioni": [
+            "La validation loss scende e il training migliora",
+            "Le due loss sono identiche e nulle",
+            "Entrambe le loss scendono regolarmente",
+            "La loss di training scende mentre quella di validazione risale",
+            "Il numero dei parametri non cambia",
+            "Il learning rate resta costante"
+        ],
+        "soluzioni": [
+            "La loss di training scende mentre quella di validazione risale"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il modello si adatta ai dati di training a scapito della generalizzazione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6.)"
+    },
+    {
+        "domanda": "Che cosa succede alla similarità coseno se un embedding non nullo viene moltiplicato per uno scalare positivo?",
+        "opzioni": [
+            "Diventa sempre zero",
+            "Rimane invariata rispetto a un altro vettore fissato",
+            "Dipende dal numero di documenti",
+            "Si moltiplica per lo stesso scalare",
+            "Diventa sempre uno",
+            "Diventa sempre negativa"
+        ],
+        "soluzioni": [
+            "Rimane invariata rispetto a un altro vettore fissato"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La scalatura positiva cambia la norma ma non la direzione, quindi il fattore si semplifica nel coseno. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Perché inizializzare tutti i pesi di neuroni nascosti identici a zero può essere problematico?",
+        "opzioni": [
+            "La softmax produce sempre probabilità non valide",
+            "I parametri diventano automaticamente non addestrabili",
+            "La loss iniziale è necessariamente negativa",
+            "Il modello non può contenere bias",
+            "I neuroni possono rimanere simmetrici e apprendere le stesse rappresentazioni",
+            "Le etichette vengono cancellate"
+        ],
+        "soluzioni": [
+            "I neuroni possono rimanere simmetrici e apprendere le stesse rappresentazioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un'inizializzazione appropriata rompe la simmetria fra neuroni e favorisce rappresentazioni differenti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Perché un LLM può produrre allucinazioni nonostante la fluidità linguistica?",
+        "opzioni": [
+            "La generazione greedy garantisce la correttezza",
+            "La softmax restituisce sempre fatti verificati",
+            "La loss di training misura direttamente la verità delle affermazioni",
+            "Il suo obiettivo predittivo non coincide con una verifica della verità",
+            "Il modello consulta necessariamente tutte le fonti originali",
+            "La tokenizzazione elimina automaticamente i fatti falsi"
+        ],
+        "soluzioni": [
+            "Il suo obiettivo predittivo non coincide con una verifica della verità"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La predizione di testo plausibile non garantisce accuratezza fattuale o presenza di fonti affidabili. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Che cosa succede alla distribuzione softmax se si aggiunge la stessa costante a tutti i logit?",
+        "opzioni": [
+            "Cambia l'ordinamento delle classi",
+            "La somma delle probabilità non è più uno",
+            "Si concentra necessariamente sulla prima classe",
+            "Tutte le probabilità aumentano",
+            "Diventa sempre uniforme",
+            "Rimane invariata"
+        ],
+        "soluzioni": [
+            "Rimane invariata"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il fattore esponenziale comune si semplifica fra numeratore e denominatore. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Qual è il compito della backpropagation?",
+        "opzioni": [
+            "Aggiornare direttamente tutti i parametri senza ottimizzatore",
+            "Selezionare i neuroni da eliminare definitivamente",
+            "Calcolare esclusivamente le predizioni di test",
+            "Calcolare le derivate della loss rispetto ai parametri",
+            "Scegliere automaticamente la dimensione del batch",
+            "Convertire le etichette in token"
+        ],
+        "soluzioni": [
+            "Calcolare le derivate della loss rispetto ai parametri"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il backward propaga le derivate attraverso il grafo di calcolo; l'aggiornamento spetta all'ottimizzatore. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta la finestra di contesto di un LLM?",
+        "opzioni": [
+            "Il numero di parametri della rete",
+            "Il numero di classi di un modello di sentiment",
+            "La quantità di token distinti del vocabolario",
+            "Il numero di documenti del pretraining",
+            "Il limite di token che può elaborare nel contesto previsto",
+            "La dimensione del batch di addestramento"
+        ],
+        "soluzioni": [
+            "Il limite di token che può elaborare nel contesto previsto"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La finestra di contesto limita la quantità di sequenza disponibile al modello. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Perché il confronto fra i metodi di sentiment dell'esercitazione 5 deve usare gli stessi esempi di test?",
+        "opzioni": [
+            "Per dimostrare che il metodo con più parametri è sempre migliore",
+            "Per rendere confrontabili le prestazioni sulle stesse difficoltà",
+            "Per rendere inutile il training dei classificatori",
+            "Per adattare ogni modello alle etichette di test",
+            "Per garantire che tutti i modelli commettano gli stessi errori",
+            "Per eliminare la necessità di metriche"
+        ],
+        "soluzioni": [
+            "Per rendere confrontabili le prestazioni sulle stesse difficoltà"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una valutazione comune evita che differenze nella composizione del test alterino il confronto. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 22; Esercitazione_5_new_ALF.ipynb, sez. 5.3.)"
+    },
+    {
+        "domanda": "Perché nella scaled dot-product attention si divide per la radice della dimensione delle key?",
+        "opzioni": [
+            "Per normalizzare le lunghezze dei documenti",
+            "Per limitare la crescita tipica dei prodotti scalari ed evitare saturazioni della softmax",
+            "Per ridurre il numero di token della sequenza",
+            "Per annullare i punteggi dei token passati",
+            "Per eliminare tutti i pesi apprendibili",
+            "Per trasformare i value in token discreti"
+        ],
+        "soluzioni": [
+            "Per limitare la crescita tipica dei prodotti scalari ed evitare saturazioni della softmax"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Lo scaling mantiene i punteggi su una scala più gestibile al crescere della dimensione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Quale rischio comporta un learning rate eccessivamente alto?",
+        "opzioni": [
+            "Superare il minimo e oscillare o divergere",
+            "Trasformare SGD in full batch",
+            "Ridurre automaticamente il numero di esempi",
+            "Garantire una convergenza più rapida",
+            "Impedire qualsiasi cambiamento dei parametri",
+            "Eliminare il rumore nei dati"
+        ],
+        "soluzioni": [
+            "Superare il minimo e oscillare o divergere"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Passi troppo lunghi possono attraversare ripetutamente la regione del minimo. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Quale informazione conserva la rappresentazione Bag of Words standard?",
+        "opzioni": [
+            "L'ordine esatto delle parole",
+            "Il conteggio delle occorrenze di ogni termine nel documento",
+            "La struttura sintattica completa",
+            "Il significato contestuale di ogni parola",
+            "La sequenza delle dipendenze grammaticali",
+            "Le relazioni semantiche tra sinonimi"
+        ],
+        "soluzioni": [
+            "Il conteggio delle occorrenze di ogni termine nel documento"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "BoW rappresenta i documenti tramite conteggi e trascura l'ordine. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 9, 10.)"
+    },
+    {
+        "domanda": "Perché salvare una copia dei migliori pesi durante l'early stopping?",
+        "opzioni": [
+            "Per eliminare l'ottimizzatore dal modello",
+            "Per scegliere i pesi con loss di test minima a ogni passo",
+            "Per poter ripristinare lo stato con migliore risultato di validazione",
+            "Per impedire ogni futuro aggiornamento dei gradienti",
+            "Per rendere inutili le epoche successive",
+            "Per mantenere soltanto le attivazioni del primo batch"
+        ],
+        "soluzioni": [
+            "Per poter ripristinare lo stato con migliore risultato di validazione"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le ultime epoche possono peggiorare la generalizzazione; si ripristinano quindi i parametri del checkpoint migliore. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 5.3.)"
+    },
+    {
+        "domanda": "Perché ReLU non introduce pesi o bias da apprendere?",
+        "opzioni": [
+            "Perché non può essere inserita in nn.Sequential",
+            "Perché condivide i parametri della loss",
+            "Perché contiene una matrice di pesi congelata",
+            "Perché ogni attivazione è disabilitata durante il training",
+            "Perché agisce soltanto sulle etichette",
+            "È una trasformazione elemento per elemento definita da una regola fissa"
+        ],
+        "soluzioni": [
+            "È una trasformazione elemento per elemento definita da una regola fissa"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "ReLU applica max(0,z) a ogni elemento e non richiede parametri propri. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 2.3 e 2.4.)"
+    },
+    {
+        "domanda": "Come si combinano le derivate lungo un percorso composto da più operazioni nella backpropagation?",
+        "opzioni": [
+            "Si conserva soltanto la derivata del primo nodo",
+            "Si ignora la derivata delle attivazioni",
+            "Si sostituiscono con la media dei parametri",
+            "Si sommano sempre senza moltiplicazioni",
+            "Si moltiplicano secondo la regola della catena",
+            "Si applica la softmax ai gradienti"
+        ],
+        "soluzioni": [
+            "Si moltiplicano secondo la regola della catena"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La regola della catena collega le derivate locali lungo il percorso fino alla loss. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Perché lo StandardScaler viene adattato soltanto sul training set nell'esercitazione 4?",
+        "opzioni": [
+            "Perché PyTorch non accetta dati di validazione scalati",
+            "Perché lo scaler usa le etichette di training",
+            "Perché le feature del test non devono essere trasformate",
+            "Per imporre al test statistiche diverse da quelle del training",
+            "Per aumentare il numero di target",
+            "Per evitare che validation e test influenzino la preparazione del modello"
+        ],
+        "soluzioni": [
+            "Per evitare che validation e test influenzino la preparazione del modello"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Si apprendono media e deviazione dal training e si applica la stessa trasformazione agli altri set. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6; Esercitazione_4_new_ALF.ipynb, sez. 1.2.)"
+    },
+    {
+        "domanda": "Su quale criterio si basa una fusione durante l'apprendimento del BPE?",
+        "opzioni": [
+            "La probabilità predetta dalla softmax",
+            "La similarità coseno fra parole intere",
+            "La frequenza delle coppie di simboli adiacenti",
+            "Il sentiment dei documenti",
+            "La lunghezza massima di ogni documento",
+            "La frequenza delle sole coppie non adiacenti"
+        ],
+        "soluzioni": [
+            "La frequenza delle coppie di simboli adiacenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "BPE fonde ripetutamente le coppie adiacenti più frequenti nel corpus. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Quale ruolo svolge l'attributo grad di un parametro PyTorch?",
+        "opzioni": [
+            "Conserva il gradiente accumulato rispetto al parametro",
+            "Contiene il target dell'ultimo esempio",
+            "Indica il numero del layer",
+            "Contiene sempre il learning rate",
+            "Conserva la previsione del modello",
+            "Conserva la loss di validazione migliore"
+        ],
+        "soluzioni": [
+            "Conserva il gradiente accumulato rispetto al parametro"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il backward accumula le derivate nei campi .grad dei tensori interessati. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 4.3.)"
+    },
+    {
+        "domanda": "Perché sul test set si usa transform anziché un nuovo fit del vectorizer?",
+        "opzioni": [
+            "Per aggiornare le feature ogni volta che arriva un nuovo documento",
+            "Per apprendere un vocabolario indipendente più adatto alle etichette del test",
+            "Per utilizzare direttamente i target veri come conteggi",
+            "Per riutilizzare il vocabolario di training ed evitare contaminazioni o colonne incompatibili",
+            "Per rendere tutte le righe del test identiche",
+            "Per impedire ogni confronto con il training"
+        ],
+        "soluzioni": [
+            "Per riutilizzare il vocabolario di training ed evitare contaminazioni o colonne incompatibili"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il classificatore si aspetta la stessa rappresentazione appresa in fase di training. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 20; Esercitazione_5_new_ALF.ipynb, sez. 1.1.)"
+    },
+    {
+        "domanda": "Nell'esperimento con reti piccole e grandi su pochi dati, quale confronto è più utile per diagnosticare overfitting?",
+        "opzioni": [
+            "Il solo tempo necessario per importare PyTorch",
+            "La dimensione del file del notebook",
+            "Le curve di loss di training e validation",
+            "Il solo numero di neuroni di ingresso",
+            "La sola accuracy ottenuta sul training",
+            "La sola loss del primo batch"
+        ],
+        "soluzioni": [
+            "Le curve di loss di training e validation"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una rete capiente può adattarsi molto ai pochi esempi; il divario tra training e validation evidenzia il problema. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 5.1.)"
+    },
+    {
+        "domanda": "Che cosa rappresentano le righe della matrice weight di nn.Linear nella convenzione PyTorch?",
+        "opzioni": [
+            "Le classi vere del training set",
+            "I pesi associati ai singoli neuroni di uscita",
+            "I bias dei layer precedenti",
+            "Le probabilità delle feature",
+            "Gli esempi del batch corrente",
+            "I gradienti di tutte le epoche"
+        ],
+        "soluzioni": [
+            "I pesi associati ai singoli neuroni di uscita"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La matrice ha forma (numero di uscite, numero di ingressi); ogni riga è un vettore di pesi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6; Esercitazione_4_new_ALF.ipynb, sez. 2.2.)"
+    },
+    {
+        "domanda": "Quale ruolo svolge il reward model nel RLHF classico?",
+        "opzioni": [
+            "Generare direttamente tutti i token al posto della policy",
+            "Fornire automaticamente fonti verificate per ogni frase",
+            "Calcolare il vocabolario del modello",
+            "Stimare quanto una risposta è preferibile secondo il feedback umano",
+            "Eliminare tutti i bias dagli embedding",
+            "Determinare la maschera causale"
+        ],
+        "soluzioni": [
+            "Stimare quanto una risposta è preferibile secondo il feedback umano"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il reward model è addestrato sulle preferenze e fornisce un segnale per ottimizzare la policy generativa. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Quale situazione rientra nel rischio relativo alla supply chain?",
+        "opzioni": [
+            "La validazione di un output strutturato",
+            "La scelta di una dimensione maggiore del batch",
+            "Il confronto fra due embedding normalizzati",
+            "L'aggiunta di documenti affidabili al contesto",
+            "L'utilizzo di dipendenze o pesi di un modello compromessi",
+            "Una risposta corretta generata con temperatura elevata"
+        ],
+        "soluzioni": [
+            "L'utilizzo di dipendenze o pesi di un modello compromessi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Componenti esterni alterati possono compromettere il sistema anche senza un attacco diretto al prompt. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 18, 19.)"
+    },
+    {
+        "domanda": "Nel layer denso di PyTorch, come viene usato il vettore dei bias per un batch di esempi?",
+        "opzioni": [
+            "Viene appreso un bias diverso per ogni riga del dataset",
+            "Lo stesso vettore viene aggiunto alle uscite di ogni esempio",
+            "Il bias viene ignorato se il batch contiene più esempi",
+            "Il vettore dei bias è usato come learning rate",
+            "Il bias viene aggiunto soltanto alla prima riga",
+            "Il bias viene sostituito dalle etichette"
+        ],
+        "soluzioni": [
+            "Lo stesso vettore viene aggiunto alle uscite di ogni esempio"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il broadcasting permette di condividere i parametri del layer fra tutti gli esempi del batch. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6; Esercitazione_4_new_ALF.ipynb, sez. 1.3 e 2.2.)"
+    },
+    {
+        "domanda": "Quale funzione svolge DataLoader con shuffle=True nel training?",
+        "opzioni": [
+            "Ricrea i pesi del modello a ogni batch",
+            "Modifica casualmente le etichette dei dati",
+            "Organizza i dati in batch e rimescola gli esempi a ogni nuova epoca",
+            "Seleziona automaticamente il numero di epoche",
+            "Mischia training e test in un unico insieme",
+            "Normalizza le attivazioni della rete"
+        ],
+        "soluzioni": [
+            "Organizza i dati in batch e rimescola gli esempi a ogni nuova epoca"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il rimescolamento cambia l'ordine degli esempi senza alterarne l'associazione con i target. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 4.6.)"
+    },
+    {
+        "domanda": "Perché il mini-batch è un compromesso fra SGD puro e full batch?",
+        "opzioni": [
+            "Richiede un modello diverso per ogni gruppo",
+            "Aggiorna i parametri esclusivamente a fine training",
+            "Rende la loss indipendente dai dati",
+            "Usa gruppi di esempi per bilanciare costo e stabilità del gradiente",
+            "Elimina il bisogno di epoche",
+            "Impedisce l'uso delle GPU"
+        ],
+        "soluzioni": [
+            "Usa gruppi di esempi per bilanciare costo e stabilità del gradiente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un gruppo permette operazioni parallele e riduce parte della variabilità rispetto al singolo esempio. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Su quali informazioni si basa la classificazione KNN con sentence embedding nell'esercitazione 5?",
+        "opzioni": [
+            "Sulle etichette delle frasi di training vicine nello spazio degli embedding",
+            "Sui token con ID più piccoli",
+            "Sulla frequenza delle sole parole sconosciute",
+            "Sul centroide globale di tutti i documenti",
+            "Sui gradienti del sentence encoder durante ogni predizione",
+            "Sulle etichette vere delle frasi di test"
+        ],
+        "soluzioni": [
+            "Sulle etichette delle frasi di training vicine nello spazio degli embedding"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "KNN utilizza la distanza coseno per individuare frasi vicine e aggregarne le etichette note. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 21; Esercitazione_5_new_ALF.ipynb, sez. 3.4.)"
+    },
+    {
+        "domanda": "Come una RNN rappresenta le informazioni dei token già elaborati?",
+        "opzioni": [
+            "Attraverso una tabella di attenzione necessariamente bidirezionale",
+            "Attraverso un insieme di centroidi fissi",
+            "Attraverso un vettore one-hot delle classi vere",
+            "Attraverso la selezione casuale di tutti i token futuri",
+            "Attraverso una matrice TF-IDF dell'intero vocabolario",
+            "Attraverso uno stato nascosto aggiornato a ogni passo"
+        ],
+        "soluzioni": [
+            "Attraverso uno stato nascosto aggiornato a ogni passo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Lo stato ricorrente riassume il passato e viene combinato con l'ingresso corrente. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Che cosa indica OOV nella tokenizzazione a parole?",
+        "opzioni": [
+            "Una sequenza con probabilità massima",
+            "Una parola con ID pari a zero",
+            "Un token con embedding contestuale",
+            "Una parola presente in tutti i documenti",
+            "Una parola non presente nel vocabolario",
+            "Un documento senza etichetta"
+        ],
+        "soluzioni": [
+            "Una parola non presente nel vocabolario"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Out of vocabulary indica un'unità sconosciuta al vocabolario adottato. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Che cosa si intende per agenzia eccessiva fra i rischi dei sistemi LLM?",
+        "opzioni": [
+            "Ridurre il learning rate durante il training",
+            "Usare un modello con un solo layer nascosto",
+            "Usare un vocabolario molto piccolo",
+            "Concedere all'agente capacità o permessi superiori a quelli necessari",
+            "Generare un output in formato JSON",
+            "Imporre un limite al numero di chiamate"
+        ],
+        "soluzioni": [
+            "Concedere all'agente capacità o permessi superiori a quelli necessari"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Permessi e autonomia eccessivi aumentano l'impatto potenziale di errori e attacchi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 18.)"
+    },
+    {
+        "domanda": "Quale strategia di decodifica seleziona sempre il token con probabilità massima?",
+        "opzioni": [
+            "Masked language modeling",
+            "Top-p sampling con campionamento",
+            "Campionamento uniforme sul vocabolario",
+            "Greedy decoding",
+            "Top-k sampling con più candidati",
+            "Negative sampling"
+        ],
+        "soluzioni": [
+            "Greedy decoding"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Greedy sceglie l'argmax invece di estrarre casualmente dalla distribuzione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Che cosa rappresentano i logit all'ultima posizione della sequenza in un modello causale?",
+        "opzioni": [
+            "I punteggi dei candidati al prossimo token del vocabolario",
+            "Le etichette vere di sentiment",
+            "La loss di tutti i token passati",
+            "I pesi di attenzione della prima testa",
+            "Le probabilità dei documenti di training",
+            "Le coordinate dell'ultimo embedding di parola senza proiezione"
+        ],
+        "soluzioni": [
+            "I punteggi dei candidati al prossimo token del vocabolario"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il modello produce punteggi sul vocabolario a ogni posizione; quelli dell'ultima posizione servono per la prossima predizione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 21; Esercitazione_5_new_ALF.ipynb, sez. 4.4.)"
+    },
+    {
+        "domanda": "Qual è lo scopo della PCA bidimensionale sugli embedding nel notebook?",
+        "opzioni": [
+            "Calcolare le etichette vere dei commenti",
+            "Imporre che tutte le classi siano perfettamente separabili",
+            "Visualizzare in un piano la struttura delle rappresentazioni",
+            "Produrre necessariamente gli embedding utilizzati da ogni classificatore",
+            "Aumentare il numero di feature degli embedding",
+            "Riaddestrare il tokenizer del modello"
+        ],
+        "soluzioni": [
+            "Visualizzare in un piano la struttura delle rappresentazioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "PCA riduce le dimensioni per la visualizzazione e non garantisce di preservare tutta l'informazione semantica. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 21; Esercitazione_5_new_ALF.ipynb, sez. 3.3.)"
+    },
+    {
+        "domanda": "Quale compito distingue CBOW da skip-gram?",
+        "opzioni": [
+            "Assegnare una classe di sentiment a ogni token",
+            "Ricostruire il vocabolario usando BPE",
+            "Predire esclusivamente la lunghezza della frase",
+            "Calcolare le distanze fra documenti senza addestramento",
+            "Predire la parola centrale a partire dalle parole di contesto",
+            "Predire ogni parola di contesto a partire dal centro"
+        ],
+        "soluzioni": [
+            "Predire la parola centrale a partire dalle parole di contesto"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "CBOW inverte la direzione del compito predittivo di skip-gram. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Perché il BPE deve conservare l'ordine delle fusioni apprese?",
+        "opzioni": [
+            "Per calcolare la loss di classificazione",
+            "Per ordinare gli embedding per similarità semantica",
+            "Per rendere le fusioni indipendenti dalla frequenza",
+            "Per trasformare ogni parola in un unico token",
+            "Per mantenere il numero di documenti costante",
+            "Per applicare coerentemente le regole di segmentazione ai nuovi testi"
+        ],
+        "soluzioni": [
+            "Per applicare coerentemente le regole di segmentazione ai nuovi testi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le fusioni precedenti creano nuovi simboli sui quali possono operare le fusioni successive. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Che cosa caratterizza un vettore sparso nella rappresentazione dei documenti?",
+        "opzioni": [
+            "Contiene pesi appresi dalla backpropagation",
+            "Contiene molti elementi nulli",
+            "Contiene esclusivamente valori negativi",
+            "Ha necessariamente una sola componente",
+            "Possiede una norma sempre uguale a uno",
+            "Rappresenta tutti i termini con valori identici"
+        ],
+        "soluzioni": [
+            "Contiene molti elementi nulli"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un documento contiene soltanto una frazione dei termini del vocabolario, lasciando molte colonne a zero. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Quale funzione svolge nn.Sequential nella costruzione di un MLP?",
+        "opzioni": [
+            "Concatena moduli in modo che l'uscita di uno alimenti il successivo",
+            "Addestra i layer in ordine casuale",
+            "Calcola automaticamente la loss senza target",
+            "Standardizza i dati di test",
+            "Sostituisce tutti i layer con un singolo neurone",
+            "Sceglie il learning rate tramite validazione"
+        ],
+        "soluzioni": [
+            "Concatena moduli in modo che l'uscita di uno alimenti il successivo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Sequential è una scorciatoia per definire una catena ordinata di moduli. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6; Esercitazione_4_new_ALF.ipynb, sez. 2.4.)"
+    },
+    {
+        "domanda": "Che cosa esprime la derivata parziale della loss rispetto a un peso?",
+        "opzioni": [
+            "Il valore finale della loss di test",
+            "La probabilità della classe predetta",
+            "La distanza tra training e validation set",
+            "La variazione locale della loss al variare di quel peso",
+            "La variazione del numero di neuroni",
+            "La media dei pesi del layer"
+        ],
+        "soluzioni": [
+            "La variazione locale della loss al variare di quel peso"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La derivata parziale misura la sensibilità della loss a un parametro, mantenendo fissi gli altri. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Che cosa fa il dropout standard in una rete neurale?",
+        "opzioni": [
+            "Disattiva casualmente attivazioni durante il training e non durante l'inferenza",
+            "Disattiva sempre gli stessi neuroni in training e test",
+            "Elimina permanentemente i pesi piccoli",
+            "Rimuove casualmente le classi dal dataset",
+            "Spegne neuroni soltanto nella valutazione",
+            "Modifica il learning rate in modo adattivo"
+        ],
+        "soluzioni": [
+            "Disattiva casualmente attivazioni durante il training e non durante l'inferenza"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il dropout riduce la dipendenza da specifiche unità; in modalità eval la disattivazione casuale è sospesa. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6.)"
+    },
+    {
+        "domanda": "Che cosa si intende per fragilità di un modello rispetto al prompt?",
+        "opzioni": [
+            "Gli embedding non possono essere normalizzati",
+            "Piccole modifiche dell'input possono produrre cambiamenti rilevanti nella risposta",
+            "Il modello non accetta mai input testuali",
+            "I gradienti esplodono durante l'inferenza",
+            "Il modello non possiede un tokenizer",
+            "Il modello genera sempre lo stesso output per ogni richiesta"
+        ],
+        "soluzioni": [
+            "Piccole modifiche dell'input possono produrre cambiamenti rilevanti nella risposta"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La sensibilità alla formulazione è un problema di robustezza, distinto dall'accuratezza media. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 17.)"
+    },
+    {
+        "domanda": "Che cosa distingue un agente basato su LLM da un semplice modello che genera testo?",
+        "opzioni": [
+            "Aggiorna i propri pesi dopo ogni chiamata a uno strumento",
+            "Non ha bisogno di un obiettivo o di istruzioni",
+            "Possiede necessariamente più parametri di qualsiasi LLM",
+            "Può scegliere azioni e usare strumenti in un ciclo guidato dai risultati",
+            "Non può commettere errori fattuali",
+            "Non riceve mai dati esterni"
+        ],
+        "soluzioni": [
+            "Può scegliere azioni e usare strumenti in un ciclo guidato dai risultati"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un agente integra il modello in un sistema capace di interagire con strumenti e osservare gli esiti delle azioni. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 17.)"
+    },
+    {
+        "domanda": "Perché Word2Vec può essere addestrato senza etichette manuali?",
+        "opzioni": [
+            "Il testo stesso fornisce coppie di parole centrali e di contesto",
+            "I vettori sono assegnati esclusivamente tramite dizionario",
+            "Il contesto è sempre prodotto da un annotatore",
+            "Il modello usa direttamente le classi del test",
+            "Il modello non possiede parametri apprendibili",
+            "La rete non utilizza alcun obiettivo di apprendimento"
+        ],
+        "soluzioni": [
+            "Il testo stesso fornisce coppie di parole centrali e di contesto"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le coppie possono essere estratte automaticamente dalle sequenze del corpus. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta MCP nel contesto degli agenti?",
+        "opzioni": [
+            "Un filtro che garantisce l'assenza di prompt injection",
+            "Una tecnica di normalizzazione delle attivazioni",
+            "Una funzione di loss per il pretraining",
+            "Un protocollo per esporre strumenti e risorse a sistemi compatibili",
+            "Un modello di linguaggio decoder-only",
+            "Un algoritmo per calcolare embedding contestuali"
+        ],
+        "soluzioni": [
+            "Un protocollo per esporre strumenti e risorse a sistemi compatibili"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Model Context Protocol standardizza l'accesso a strumenti e risorse, ma non costituisce da solo una garanzia di sicurezza. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 17.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta TF nella definizione utilizzata dalla dispensa?",
+        "opzioni": [
+            "La lunghezza dell'embedding del termine",
+            "Il numero di termini distinti nel corpus",
+            "La probabilità che il termine sia il prossimo token",
+            "Il logaritmo della frequenza nel corpus",
+            "Il numero di documenti che contengono il termine",
+            "Il numero di occorrenze del termine nel documento considerato"
+        ],
+        "soluzioni": [
+            "Il numero di occorrenze del termine nel documento considerato"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La term frequency è qui definita come conteggio locale nel documento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Quale condizione richiede la parità demografica?",
+        "opzioni": [
+            "Uguale probabilità di esiti positivi soltanto nei soggetti non idonei",
+            "Uguale numero assoluto di persone in tutti i gruppi",
+            "Identico valore di ogni parametro appreso",
+            "Uguale tasso di veri positivi fra i soli soggetti idonei",
+            "Identica distribuzione di tutte le feature",
+            "Uguale tasso di esiti positivi fra gruppi"
+        ],
+        "soluzioni": [
+            "Uguale tasso di esiti positivi fra gruppi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La parità demografica confronta le frequenze delle decisioni positive nei gruppi, indipendentemente dal target vero. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 19.)"
+    },
+    {
+        "domanda": "Quale compromesso caratterizza la tokenizzazione a caratteri rispetto a quella a parole?",
+        "opzioni": [
+            "Eliminazione completa dell'ambiguità semantica",
+            "Impossibilità di rappresentare parole rare",
+            "Produzione automatica di embedding contestuali",
+            "Vocabolario più piccolo ma sequenze generalmente più lunghe",
+            "Necessità di conoscere tutte le parole intere",
+            "Vocabolario più grande e sequenze sempre più corte"
+        ],
+        "soluzioni": [
+            "Vocabolario più piccolo ma sequenze generalmente più lunghe"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "I caratteri sono unità riutilizzabili, ma occorrono più unità per rappresentare lo stesso testo. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Quale proprietà caratterizza la softmax applicata ai logit di un esempio?",
+        "opzioni": [
+            "Il logit minore ottiene la probabilità maggiore",
+            "Ogni logit viene trasformato indipendentemente dagli altri",
+            "La funzione restituisce direttamente un indice intero",
+            "La funzione annulla tutti i logit negativi",
+            "Le probabilità risultanti sommano a uno",
+            "Le probabilità sono indipendenti dalle differenze tra logit"
+        ],
+        "soluzioni": [
+            "Le probabilità risultanti sommano a uno"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La normalizzazione usa come denominatore la somma delle esponenziali di tutti i logit. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Qual è il compito di un language model autoregressivo?",
+        "opzioni": [
+            "Predire i token utilizzando obbligatoriamente quelli futuri",
+            "Calcolare soltanto il vocabolario dei documenti",
+            "Stimare la probabilità del prossimo token dato il contesto precedente",
+            "Raggruppare frasi senza alcuna predizione",
+            "Determinare il significato di ogni parola tramite regole fisse",
+            "Assegnare necessariamente una sola classe a un documento"
+        ],
+        "soluzioni": [
+            "Stimare la probabilità del prossimo token dato il contesto precedente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le probabilità condizionate permettono di rappresentare e generare sequenze. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 11, 12.)"
+    },
+    {
+        "domanda": "Quale distinzione concettuale esiste fra jailbreak e prompt injection?",
+        "opzioni": [
+            "I due fenomeni sono sempre identici e non possono essere distinti",
+            "Il jailbreak è una funzione di loss, la prompt injection uno scheduler",
+            "La prompt injection avviene soltanto durante il pretraining",
+            "La prompt injection è un metodo di regolarizzazione",
+            "Il jailbreak modifica sempre i pesi, la prompt injection solo i bias",
+            "Il jailbreak mira ad aggirare restrizioni, la prompt injection ad alterare le istruzioni seguite"
+        ],
+        "soluzioni": [
+            "Il jailbreak mira ad aggirare restrizioni, la prompt injection ad alterare le istruzioni seguite"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "I fenomeni possono sovrapporsi, ma descrivono obiettivi differenti dell'attacco. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 18.)"
+    },
+    {
+        "domanda": "Quale ingresso richiede nn.BCEWithLogitsLoss per la predizione binaria?",
+        "opzioni": [
+            "La distanza dal target medio",
+            "Un indice intero della classe predetta",
+            "Il gradiente della loss precedente",
+            "La probabilità dopo due sigmoidi consecutive",
+            "Il logit grezzo prima della sigmoide",
+            "La classe discreta dopo il confronto con la soglia"
+        ],
+        "soluzioni": [
+            "Il logit grezzo prima della sigmoide"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "BCEWithLogitsLoss combina internamente sigmoide e binary cross-entropy in modo stabile. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 3, 7; Esercitazione_4_new_ALF.ipynb, sez. 3 e 4.2.)"
+    },
+    {
+        "domanda": "Che cosa controlla la finestra di contesto nello skip-gram?",
+        "opzioni": [
+            "Quali token vicini possono formare coppie con il token centrale",
+            "Il numero di aggiornamenti dell'ottimizzatore",
+            "Il numero di documenti del corpus",
+            "La dimensione di ogni ID",
+            "Il numero di layer nascosti della rete",
+            "La soglia di classificazione binaria"
+        ],
+        "soluzioni": [
+            "Quali token vicini possono formare coppie con il token centrale"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La finestra definisce l'intorno posizionale utilizzato per generare esempi di apprendimento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Perché il pretraining autoregressivo viene chiamato self-supervised learning?",
+        "opzioni": [
+            "I target sono forniti obbligatoriamente da valutatori umani",
+            "Il modello non usa alcun target",
+            "I target dei token successivi sono ricavati automaticamente dal testo",
+            "L'obiettivo è esclusivamente il clustering di documenti",
+            "Il modello predice soltanto le etichette manuali",
+            "I pesi non vengono aggiornati"
+        ],
+        "soluzioni": [
+            "I target dei token successivi sono ricavati automaticamente dal testo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le sequenze testuali forniscono da sole gli esempi contesto e token da predire. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "A che cosa serve detach() su un tensore?",
+        "opzioni": [
+            "A impostare il modello in modalità training",
+            "A convertire qualsiasi tensore in uno scalare",
+            "A eseguire un aggiornamento dell'ottimizzatore",
+            "A cancellare definitivamente i valori del tensore",
+            "A calcolare la softmax sui valori",
+            "A ottenere un tensore scollegato dal grafo dei gradienti"
+        ],
+        "soluzioni": [
+            "A ottenere un tensore scollegato dal grafo dei gradienti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Detach separa il risultato dal tracciamento di autograd, senza rappresentare un passo di ottimizzazione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 4.3–4.4.)"
+    },
+    {
+        "domanda": "Quale condizione esprime il criterio delle pari opportunità?",
+        "opzioni": [
+            "Uguale tasso di falsi positivi come unico requisito",
+            "Uguale lunghezza degli embedding",
+            "Uguale numero di parametri per ogni gruppo",
+            "Uguale tasso complessivo di esiti positivi fra i gruppi",
+            "Uguale numero di persone realmente idonee in ogni gruppo",
+            "Uguale tasso di veri positivi fra i gruppi"
+        ],
+        "soluzioni": [
+            "Uguale tasso di veri positivi fra i gruppi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il criterio confronta la probabilità di esito positivo fra le persone realmente idonee nei diversi gruppi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 19.)"
+    },
+    {
+        "domanda": "Quale limite va ricordato nell'uso di chain-of-thought?",
+        "opzioni": [
+            "Il metodo equivale al masked language modeling",
+            "Il metodo non può produrre alcuna spiegazione",
+            "Passaggi di ragionamento plausibili non garantiscono correttezza o fedeltà al processo interno",
+            "Il metodo modifica necessariamente i pesi del modello",
+            "Il metodo elimina sempre la necessità di fonti",
+            "Il metodo rende impossibile risolvere problemi in più passi"
+        ],
+        "soluzioni": [
+            "Passaggi di ragionamento plausibili non garantiscono correttezza o fedeltà al processo interno"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "I passaggi intermedi possono essere utili, ma vanno verificati come qualsiasi altro output. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Perché eliminare dal dataset un attributo sensibile non garantisce l'assenza di discriminazione?",
+        "opzioni": [
+            "Il modello utilizza esclusivamente il bias del neurone",
+            "Le etichette diventano sempre indipendenti dai dati storici",
+            "L'eliminazione rende necessariamente casuali tutte le predizioni",
+            "Altre feature possono rappresentare indirettamente l'attributo eliminato",
+            "La discriminazione dipende soltanto dal numero di layer",
+            "Le feature rimanenti non possono essere correlate"
+        ],
+        "soluzioni": [
+            "Altre feature possono rappresentare indirettamente l'attributo eliminato"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le variabili proxy possono trasmettere indirettamente l'informazione sensibile e mantenere disparità. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 19.)"
+    },
+    {
+        "domanda": "Quale informazione determina la cross-entropy di un singolo esempio con target one-hot?",
+        "opzioni": [
+            "Il numero di feature dell'esempio",
+            "Il numero di pesi del modello",
+            "Il logit massimo anche se la classe è errata",
+            "La differenza tra i due logit più grandi",
+            "La probabilità assegnata alla classe vera",
+            "La probabilità media delle sole classi errate"
+        ],
+        "soluzioni": [
+            "La probabilità assegnata alla classe vera"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Con etichetta one-hot sopravvive solo il termine −ln della probabilità della classe corretta. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Quale caratteristica distingue Adam da un semplice aggiornamento SGD con learning rate fisso?",
+        "opzioni": [
+            "Utilizza stime dei gradienti e dei loro quadrati per passi adattivi",
+            "Sostituisce la backpropagation con la softmax",
+            "Usa soltanto il gradiente del primo esempio",
+            "Modifica direttamente le etichette del training",
+            "Mantiene ogni parametro sempre invariato",
+            "Richiede esclusivamente batch completi"
+        ],
+        "soluzioni": [
+            "Utilizza stime dei gradienti e dei loro quadrati per passi adattivi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Adam sfrutta stime dei momenti dei gradienti per adattare gli aggiornamenti dei parametri. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Come vengono trattate le parole nuove dopo l'apprendimento delle fusioni BPE?",
+        "opzioni": [
+            "Si assegna sempre un unico ID sconosciuto",
+            "Si eliminano i caratteri mai visti senza eccezioni",
+            "Si ricercano sinonimi tramite k-NN",
+            "Si riaddestra obbligatoriamente il tokenizer per ogni parola",
+            "Si applicano le fusioni apprese ai simboli elementari della parola",
+            "Si sceglie una segmentazione usando le etichette vere"
+        ],
+        "soluzioni": [
+            "Si applicano le fusioni apprese ai simboli elementari della parola"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La procedura riutilizza le regole di fusione apprese senza dover conoscere la parola intera. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Qual è il compito di fit_transform sul training in CountVectorizer?",
+        "opzioni": [
+            "Apprendere un modello di sentiment dalle etichette",
+            "Applicare una softmax alle feature",
+            "Apprendere il vocabolario e costruire la matrice dei conteggi",
+            "Calcolare direttamente l'accuracy dei documenti",
+            "Modificare i pesi di un LLM preaddestrato",
+            "Calcolare embedding contestuali per ogni token"
+        ],
+        "soluzioni": [
+            "Apprendere il vocabolario e costruire la matrice dei conteggi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Fit determina le colonne del vocabolario, transform rappresenta ciascun documento con quelle colonne. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 20; Esercitazione_5_new_ALF.ipynb, sez. 1.1.)"
+    },
+    {
+        "domanda": "Perché i punteggi delle posizioni vietate vengono impostati a meno infinito prima della softmax?",
+        "opzioni": [
+            "Per ottenere peso di attenzione nullo su quelle posizioni",
+            "Per azzerare tutti i value della sequenza",
+            "Per permettere la consultazione dei token futuri",
+            "Per modificare il vocabolario a ogni query",
+            "Per assegnare loro la probabilità maggiore",
+            "Per trasformare la loss in una misura di distanza"
+        ],
+        "soluzioni": [
+            "Per ottenere peso di attenzione nullo su quelle posizioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'esponenziale di meno infinito è zero, quindi le posizioni vietate non contribuiscono alla combinazione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Quale ruolo svolge la Query nella metafora dell'archivio della self-attention?",
+        "opzioni": [
+            "Rappresenta il conteggio delle occorrenze nel corpus",
+            "Rappresenta la probabilità finale dopo il decoder",
+            "Rappresenta il contenuto trasferito dal token selezionato",
+            "Rappresenta l'informazione cercata dal token che presta attenzione",
+            "Rappresenta la classe vera del token successivo",
+            "Rappresenta la maschera delle posizioni vietate"
+        ],
+        "soluzioni": [
+            "Rappresenta l'informazione cercata dal token che presta attenzione"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La query viene confrontata con le key per determinare la rilevanza degli altri token. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Quale operazione produce il vettore in uscita dalla self-attention dopo aver ottenuto i pesi normalizzati?",
+        "opzioni": [
+            "Una media dei target veri",
+            "Una somma pesata dei value",
+            "Un aggiornamento dei pesi con gradient descent",
+            "La selezione della sola query massima",
+            "Una concatenazione di tutti gli ID",
+            "Una somma non pesata delle key"
+        ],
+        "soluzioni": [
+            "Una somma pesata dei value"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "I punteggi stabiliscono quanto deve contribuire ciascun value alla nuova rappresentazione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Quale differenza distingue LayerNorm e BatchNorm nella rappresentazione esempi × feature?",
+        "opzioni": [
+            "Entrambe normalizzano esclusivamente i gradienti",
+            "Entrambe sono equivalenti al dropout",
+            "LayerNorm normalizza le feature del singolo esempio, BatchNorm per feature attraverso il batch",
+            "LayerNorm richiede sempre più esempi di BatchNorm",
+            "LayerNorm normalizza soltanto le etichette, BatchNorm soltanto i pesi",
+            "BatchNorm opera per esempio e LayerNorm per colonna"
+        ],
+        "soluzioni": [
+            "LayerNorm normalizza le feature del singolo esempio, BatchNorm per feature attraverso il batch"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La LayerNorm usa statistiche interne all'esempio o token; BatchNorm usa statistiche associate alle feature del batch. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6.)"
+    },
+    {
+        "domanda": "Che cosa distingue un embedding denso da un vettore one-hot?",
+        "opzioni": [
+            "L'embedding contiene coordinate apprese che possono esprimere similarità",
+            "L'embedding è sempre lungo quanto l'intero corpus",
+            "L'embedding contiene esclusivamente conteggi di parole",
+            "L'embedding contiene necessariamente un solo elemento non nullo",
+            "L'embedding è una lista di definizioni testuali",
+            "L'embedding coincide con l'ID del token"
+        ],
+        "soluzioni": [
+            "L'embedding contiene coordinate apprese che possono esprimere similarità"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le coordinate dense sono apprese e permettono confronti geometrici fra token. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 10, 11.)"
+    },
+    {
+        "domanda": "Quale architettura e compito di pretraining caratterizzano BERT nella dispensa?",
+        "opzioni": [
+            "Decoder-only e apprendimento di centroidi",
+            "RNN e predizione del sentiment tramite regole",
+            "Encoder-decoder e regressione lineare",
+            "Encoder-only e masked language modeling",
+            "Decoder-only e generazione causale",
+            "MLP e clustering non supervisionato"
+        ],
+        "soluzioni": [
+            "Encoder-only e masked language modeling"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "BERT usa contesto bidirezionale e apprende a ricostruire token mascherati. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Perché una LSTM non elimina la natura sequenziale delle RNN?",
+        "opzioni": [
+            "Lo stato di ciascun passo dipende ancora dallo stato precedente",
+            "Il modello non riceve mai token in ingresso",
+            "La LSTM utilizza soltanto Bag of Words",
+            "Le porte devono essere rimosse prima dell'inferenza",
+            "I pesi non sono condivisi fra passi",
+            "La memoria è calcolata indipendentemente per tutte le posizioni"
+        ],
+        "soluzioni": [
+            "Lo stato di ciascun passo dipende ancora dallo stato precedente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le porte migliorano la gestione della memoria, ma rimane la dipendenza temporale della ricorrenza. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Che cosa avviene durante la generazione autoregressiva?",
+        "opzioni": [
+            "Il modello aggiorna i propri pesi dopo ogni token",
+            "La sequenza futura viene fornita come target in inferenza",
+            "Ogni token scelto viene aggiunto al contesto per la predizione successiva",
+            "Il tokenizer decide tutte le parole della risposta",
+            "Si calcola soltanto una rappresentazione fissa del prompt",
+            "Tutti i token vengono generati indipendentemente dal contesto precedente"
+        ],
+        "soluzioni": [
+            "Ogni token scelto viene aggiunto al contesto per la predizione successiva"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La generazione procede passo per passo, riutilizzando i token già prodotti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale principio caratterizza la self-consistency nel ragionamento con LLM?",
+        "opzioni": [
+            "Usare unicamente il token con ID maggiore",
+            "Addestrare un nuovo tokenizer per ogni problema",
+            "Scegliere la soluzione con il prompt più corto",
+            "Ripetere sempre lo stesso percorso greedy senza variazioni",
+            "Campionare più soluzioni e scegliere una risposta concorde",
+            "Modificare i pesi dopo ogni risposta"
+        ],
+        "soluzioni": [
+            "Campionare più soluzioni e scegliere una risposta concorde"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La concordanza fra diverse soluzioni campionate può migliorare la robustezza, senza garantire correttezza. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Come tratta CountVectorizer standard i termini del test che non appartengono al vocabolario appreso?",
+        "opzioni": [
+            "Non crea nuove feature per quei termini",
+            "Genera un embedding contestuale per ogni termine ignoto",
+            "Aumenta la dimensione dei pesi del classificatore",
+            "Crea automaticamente una nuova colonna per ciascun termine",
+            "Sostituisce ciascun termine con il suo sinonimo",
+            "Ricalcola l'IDF usando il test"
+        ],
+        "soluzioni": [
+            "Non crea nuove feature per quei termini"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La trasformazione usa soltanto il vocabolario già stabilito dal fit. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 20; Esercitazione_5_new_ALF.ipynb, sez. 1.1.)"
+    },
+    {
+        "domanda": "Che cosa distingue RAG dal normale fine-tuning?",
+        "opzioni": [
+            "RAG sostituisce il tokenizer con un modello di regressione",
+            "RAG modifica necessariamente tutti i parametri a ogni ricerca",
+            "Il fine-tuning aggiunge soltanto documenti al prompt",
+            "RAG aggiunge documenti recuperati al contesto senza richiedere un aggiornamento dei pesi",
+            "RAG elimina definitivamente il bisogno di verificare le fonti",
+            "Il fine-tuning non modifica mai i parametri"
+        ],
+        "soluzioni": [
+            "RAG aggiunge documenti recuperati al contesto senza richiedere un aggiornamento dei pesi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Retrieval-Augmented Generation recupera informazioni esterne per condizionare la generazione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Quale vantaggio offre un sentence embedding rispetto a una rappresentazione basata soltanto su conteggi di parole?",
+        "opzioni": [
+            "Richiede che tutte le frasi abbiano identica lunghezza testuale",
+            "Elimina ogni possibilità di errore sul sentiment",
+            "Richiede un nuovo vocabolario per ciascuna frase",
+            "Ignora sempre il significato delle parole",
+            "Mantiene necessariamente un vettore one-hot per ogni parola",
+            "Può rappresentare frasi semanticamente simili anche con lessico differente"
+        ],
+        "soluzioni": [
+            "Può rappresentare frasi semanticamente simili anche con lessico differente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un encoder preaddestrato produce vettori densi che possono catturare similarità semantiche oltre le corrispondenze lessicali. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 20, 21; Esercitazione_5_new_ALF.ipynb, sez. 3.2.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta una riga della matrice di embedding iniziale E?",
+        "opzioni": [
+            "La distribuzione di probabilità per tutti i documenti",
+            "La matrice di attenzione di un layer",
+            "Il gradiente di un'intera epoca",
+            "Il vettore appreso associato a un token del vocabolario",
+            "La sequenza dei token di una frase",
+            "Il conteggio globale delle classi"
+        ],
+        "soluzioni": [
+            "Il vettore appreso associato a un token del vocabolario"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La tabella di embedding associa ciascun ID a un vettore di dimensione fissata. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 10, 11.)"
+    },
+    {
+        "domanda": "Da dove provengono Query, Key e Value nella self-attention di un transformer?",
+        "opzioni": [
+            "Da tre vocabolari sempre indipendenti",
+            "Da proiezioni lineari apprese delle rappresentazioni dei token",
+            "Dai gradienti accumulati nel backward precedente",
+            "Dalle predizioni del test set",
+            "Da etichette manuali assegnate a ogni parola",
+            "Da conteggi TF-IDF fissi e non modificabili"
+        ],
+        "soluzioni": [
+            "Da proiezioni lineari apprese delle rappresentazioni dei token"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le matrici W_Q, W_K e W_V trasformano le rappresentazioni in vettori con ruoli differenti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta una codifica one-hot di un token?",
+        "opzioni": [
+            "Un vettore di gradienti rispetto alla loss",
+            "Un vettore denso di significati appresi",
+            "Un vettore con un solo uno nella posizione del token e zero altrove",
+            "Una sequenza delle posizioni del token nel testo",
+            "Una distribuzione di probabilità predetta dal modello",
+            "Una lista delle frequenze del token in ogni documento"
+        ],
+        "soluzioni": [
+            "Un vettore con un solo uno nella posizione del token e zero altrove"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La posizione non nulla identifica il token nel vocabolario, senza descriverne il significato. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Quale limite condividono gli embedding statici Word2Vec, GloVe e fastText?",
+        "opzioni": [
+            "Non possiedono coordinate numeriche",
+            "Producono un vettore diverso per ogni posizione della frase",
+            "Una stessa parola ha una rappresentazione fissa rispetto ai diversi contesti d'uso",
+            "Richiedono sempre annotazioni manuali di sentiment",
+            "Non possono rappresentare alcuna somiglianza tra parole",
+            "Conservano perfettamente la sintassi di ogni frase"
+        ],
+        "soluzioni": [
+            "Una stessa parola ha una rappresentazione fissa rispetto ai diversi contesti d'uso"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Gli embedding statici non disambiguano automaticamente i diversi significati di una parola in base alla frase. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Perché si usa lo smoothing nei modelli n-gram?",
+        "opzioni": [
+            "Per ottenere sempre una perplexity pari a uno",
+            "Per applicare dropout ai token durante l'inferenza",
+            "Per eliminare tutti i token rari",
+            "Per usare obbligatoriamente il contesto futuro",
+            "Per trasformare la distribuzione in una one-hot",
+            "Per evitare probabilità nulle per combinazioni non osservate"
+        ],
+        "soluzioni": [
+            "Per evitare probabilità nulle per combinazioni non osservate"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Lo smoothing riserva probabilità anche a eventi non incontrati nel corpus di training. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Che cosa cambia chiamando model.eval() in PyTorch?",
+        "opzioni": [
+            "Viene eseguita automaticamente la predizione sul test",
+            "Tutti i gradienti vengono automaticamente azzerati",
+            "Tutti i parametri vengono congelati definitivamente",
+            "Autograd viene sempre disabilitato",
+            "Il comportamento di moduli come Dropout e BatchNorm passa alla modalità valutazione",
+            "Il modello viene riaddestrato sul validation set"
+        ],
+        "soluzioni": [
+            "Il comportamento di moduli come Dropout e BatchNorm passa alla modalità valutazione"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Eval cambia la modalità dei moduli ma non sostituisce no_grad né esegue da sola una valutazione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 4.6 e 5.2.)"
+    },
+    {
+        "domanda": "Quale compito di apprendimento caratterizza Word2Vec skip-gram?",
+        "opzioni": [
+            "Ricostruire il documento soltanto da TF-IDF",
+            "Predire parole del contesto a partire dalla parola centrale",
+            "Raggruppare parole mediante k-means",
+            "Generare etichette di sentiment tramite regole",
+            "Tradurre direttamente una frase completa",
+            "Predire la parola centrale a partire dal contesto"
+        ],
+        "soluzioni": [
+            "Predire parole del contesto a partire dalla parola centrale"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Skip-gram usa il token centrale come ingresso e i suoi vicini come target. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Quale effetto ha una chiamata a loss.backward() senza optimizer.step()?",
+        "opzioni": [
+            "Attiva automaticamente la modalità eval",
+            "Carica il checkpoint migliore",
+            "Modifica le etichette vere",
+            "Aggiorna i pesi senza calcolare gradienti",
+            "Cancella tutti i gradienti precedenti",
+            "Calcola e accumula i gradienti senza aggiornare automaticamente i pesi"
+        ],
+        "soluzioni": [
+            "Calcola e accumula i gradienti senza aggiornare automaticamente i pesi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Backward determina le derivate, mentre step esegue la modifica dei parametri. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 4.3–4.5.)"
+    },
+    {
+        "domanda": "Perché la saturazione della sigmoide può ostacolare l'apprendimento in reti profonde?",
+        "opzioni": [
+            "La sigmoide non è derivabile in nessun punto",
+            "La sigmoide impone pesi interi",
+            "Nelle regioni estreme la sua derivata è molto piccola",
+            "La funzione aumenta il numero di layer",
+            "La sua derivata è sempre maggiore di uno",
+            "La funzione restituisce sempre valori negativi"
+        ],
+        "soluzioni": [
+            "Nelle regioni estreme la sua derivata è molto piccola"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La backpropagation moltiplica le derivate locali, quindi valori piccoli ripetuti favoriscono il vanishing gradient. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Quale intervento è particolarmente adatto a limitare gradienti eccessivamente grandi?",
+        "opzioni": [
+            "Rimozione del vocabolario",
+            "Tokenizzazione BPE",
+            "Gradient clipping",
+            "Early stopping sul test set",
+            "Softmax sui target veri",
+            "Aumento indiscriminato del learning rate"
+        ],
+        "soluzioni": [
+            "Gradient clipping"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il clipping limita la grandezza dei gradienti e aiuta a contrastare l'exploding gradient. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Perché LayerNorm è adatta alle sequenze dei transformer?",
+        "opzioni": [
+            "Calcola la distribuzione sul vocabolario",
+            "Elimina tutte le connessioni residuali",
+            "Rende superflua la self-attention",
+            "Non dipende dalle statistiche degli altri esempi del batch",
+            "Impone che tutti i token abbiano lo stesso embedding",
+            "Converte i token in one-hot"
+        ],
+        "soluzioni": [
+            "Non dipende dalle statistiche degli altri esempi del batch"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La normalizzazione è effettuata sulle caratteristiche della singola rappresentazione, non sui diversi esempi del batch. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6.)"
+    },
+    {
+        "domanda": "Perché occorre controllare che le forme di predizioni e target siano compatibili in MSELoss?",
+        "opzioni": [
+            "La loss può essere calcolata soltanto su scalari singoli",
+            "PyTorch elimina sempre gli esempi in eccesso",
+            "Il modello deve avere lo stesso numero di layer degli esempi",
+            "MSELoss converte automaticamente ogni target in one-hot",
+            "La forma determina automaticamente il learning rate",
+            "Il broadcasting può produrre confronti non desiderati fra esempi differenti"
+        ],
+        "soluzioni": [
+            "Il broadcasting può produrre confronti non desiderati fra esempi differenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una colonna e un vettore possono essere espansi in una matrice invece di essere confrontati elemento per elemento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 1.4 e 4.2.)"
+    },
+    {
+        "domanda": "Che cosa indica requires_grad=True nella creazione di un tensore PyTorch?",
+        "opzioni": [
+            "Che il tensore non può essere modificato in nessun caso",
+            "Che il tensore contiene esclusivamente target interi",
+            "Che l'ottimizzatore aggiornerà il tensore senza backward",
+            "Che il tensore deve essere normalizzato",
+            "Che il tensore è necessariamente un batch",
+            "Che si vuole tracciare il calcolo per derivare rispetto al tensore"
+        ],
+        "soluzioni": [
+            "Che si vuole tracciare il calcolo per derivare rispetto al tensore"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Autograd registra le operazioni necessarie per calcolare i gradienti relativi al tensore. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 4.3.)"
+    },
+    {
+        "domanda": "Quale caratteristica distingue SGD puro dal full-batch gradient descent?",
+        "opzioni": [
+            "Non calcola gradienti",
+            "Usa necessariamente una loss diversa",
+            "Utilizza un singolo esempio per aggiornamento",
+            "Esegue un unico aggiornamento per l'intero addestramento",
+            "Aggiorna solo i bias",
+            "Utilizza sempre tutto il training set"
+        ],
+        "soluzioni": [
+            "Utilizza un singolo esempio per aggiornamento"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Lo SGD puro produce stime del gradiente più rumorose usando un esempio alla volta. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Quali posizioni può osservare un token nella self-attention causale standard?",
+        "opzioni": [
+            "Soltanto la prima posizione della sequenza",
+            "La propria posizione e le posizioni precedenti",
+            "Tutte le posizioni senza restrizioni",
+            "Soltanto la propria posizione in ogni layer",
+            "Soltanto le posizioni successive",
+            "Tutte le posizioni tranne la propria e la precedente"
+        ],
+        "soluzioni": [
+            "La propria posizione e le posizioni precedenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La maschera standard è triangolare e vieta le posizioni future. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Perché diversi criteri di fairness possono entrare in conflitto?",
+        "opzioni": [
+            "La parità demografica garantisce automaticamente le pari opportunità",
+            "La fairness dipende soltanto dal numero di neuroni",
+            "Tutti i criteri di fairness sono matematicamente identici",
+            "Le metriche di equità non usano mai gli esiti reali",
+            "Con tassi di base differenti, uguagliare un criterio non garantisce gli altri",
+            "La calibrazione equivale sempre alla parità demografica"
+        ],
+        "soluzioni": [
+            "Con tassi di base differenti, uguagliare un criterio non garantisce gli altri"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La scelta della metrica richiede di considerare il contesto e il tipo di disparità da mitigare. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 19, 20.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta il vocabolario di un tokenizer?",
+        "opzioni": [
+            "L'insieme dei soli sinonimi",
+            "Tutte le occorrenze dei token con ripetizioni",
+            "Il numero di documenti di training",
+            "La matrice delle probabilità di attenzione",
+            "L'insieme dei tipi di token distinti",
+            "La sequenza ordinata dei token dell'ultimo testo"
+        ],
+        "soluzioni": [
+            "L'insieme dei tipi di token distinti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il vocabolario raccoglie le unità distinguibili; le occorrenze possono essere molte di più. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8.)"
+    },
+    {
+        "domanda": "Che cosa misura la perplexity di un language model?",
+        "opzioni": [
+            "Quanto risultano prevedibili i token veri secondo il modello",
+            "Quanto sono veritiere le affermazioni generate",
+            "La lunghezza massima del prompt",
+            "Il numero di parametri del modello",
+            "Il numero di head di attenzione",
+            "La percentuale di documenti contenenti un termine"
+        ],
+        "soluzioni": [
+            "Quanto risultano prevedibili i token veri secondo il modello"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La perplexity è l'esponenziale della cross-entropy media sui token corretti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Qual è l'obiettivo fondamentale del pretraining di un LLM causale?",
+        "opzioni": [
+            "Predire i token successivi riducendo la cross-entropy",
+            "Ottimizzare il numero dei cluster dei documenti",
+            "Imparare soltanto risposte a domande etichettate",
+            "Scegliere esclusivamente i token più frequenti",
+            "Verificare automaticamente la verità di ogni affermazione",
+            "Aggiornare i pesi durante ogni conversazione"
+        ],
+        "soluzioni": [
+            "Predire i token successivi riducendo la cross-entropy"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La loss misura le probabilità assegnate ai token corretti nei dati di addestramento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale differenza distingue data poisoning e prompt injection?",
+        "opzioni": [
+            "Il poisoning altera dati o componenti di apprendimento, la prompt injection agisce sul contesto durante l'uso",
+            "Entrambi sono sinonimi di allucinazione",
+            "Il poisoning è una tecnica di normalizzazione",
+            "La prompt injection richiede sempre un nuovo addestramento",
+            "Il poisoning modifica soltanto la temperatura in inferenza",
+            "Entrambi richiedono sempre la modifica del prompt dell'utente"
+        ],
+        "soluzioni": [
+            "Il poisoning altera dati o componenti di apprendimento, la prompt injection agisce sul contesto durante l'uso"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il poisoning compromette l'apprendimento o componenti del sistema, mentre l'injection influenza le istruzioni seguite in inferenza. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 18, 19.)"
+    },
+    {
+        "domanda": "Quale sequenza descrive il passaggio dal testo a una rappresentazione utilizzabile da un modello?",
+        "opzioni": [
+            "Testo, token, ID, vettori, modello",
+            "Testo, softmax, etichette, token, modello",
+            "Testo, loss, token, gradienti, ID",
+            "Testo, embedding, etichette, token, loss",
+            "Testo, classi, centroidi, ID, modello",
+            "Testo, predizione, token, vocabolario, ID"
+        ],
+        "soluzioni": [
+            "Testo, token, ID, vettori, modello"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La tokenizzazione individua unità testuali, gli ID le identificano e i vettori le rappresentano numericamente. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8.)"
+    },
+    {
+        "domanda": "Qual è il ruolo dell'IDF nel TF-IDF?",
+        "opzioni": [
+            "Registrare la posizione dei token nella frase",
+            "Rendere uguali i pesi di tutti i termini",
+            "Ridurre il peso dei termini diffusi in molti documenti",
+            "Trasformare ogni parola in un embedding contestuale",
+            "Aumentare sempre il peso delle parole più comuni",
+            "Misurare la probabilità della classe positiva"
+        ],
+        "soluzioni": [
+            "Ridurre il peso dei termini diffusi in molti documenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "IDF privilegia termini più rari nel corpus, potenzialmente più informativi per distinguere documenti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Perché il tokenizer e il modello linguistico caricati nel notebook devono essere compatibili?",
+        "opzioni": [
+            "Perché la loss usa esclusivamente le stringhe originali",
+            "Perché tutti i tokenizer hanno obbligatoriamente gli stessi ID",
+            "Gli ID devono corrispondere al vocabolario e alla tabella di embedding del modello",
+            "Perché ogni modello accetta soltanto un token per parola",
+            "Perché il tokenizer deve eseguire il backward del modello",
+            "Perché il modello non possiede una propria tabella di embedding"
+        ],
+        "soluzioni": [
+            "Gli ID devono corrispondere al vocabolario e alla tabella di embedding del modello"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "ID prodotti da un vocabolario diverso potrebbero riferirsi a token differenti o non validi per il modello. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 21; Esercitazione_5_new_ALF.ipynb, sez. 4.1–4.2.)"
+    },
+    {
+        "domanda": "Quale comportamento ha la cross-entropy se il modello assegna una probabilità molto bassa alla classe vera?",
+        "opzioni": [
+            "La penalità coincide con la probabilità predetta",
+            "La penalità diventa negativa",
+            "La penalità resta costante",
+            "La penalità diventa elevata",
+            "La penalità dipende solo dalla classe più probabile",
+            "La penalità si avvicina a zero"
+        ],
+        "soluzioni": [
+            "La penalità diventa elevata"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La funzione −ln(p) cresce quando la probabilità corretta diminuisce. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Che cosa significa calibrazione rispetto a diversi gruppi?",
+        "opzioni": [
+            "Tutti i gruppi devono avere lo stesso tasso di base",
+            "A parità di punteggio predetto, la frequenza reale dell’esito deve corrispondere al punteggio nei diversi gruppi",
+            "La loss deve essere nulla per ogni esempio",
+            "I gruppi devono essere rappresentati da embedding identici",
+            "Tutti i gruppi devono ricevere necessariamente lo stesso numero di decisioni positive",
+            "Il modello deve ignorare completamente le probabilità"
+        ],
+        "soluzioni": [
+            "A parità di punteggio predetto, la frequenza reale dell’esito deve corrispondere al punteggio nei diversi gruppi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La calibrazione collega il punteggio stimato alla frequenza empirica dell'esito per i gruppi considerati. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 19.)"
+    },
+    {
+        "domanda": "Perché una singola analogia vettoriale non basta per misurare con precisione il bias degli embedding?",
+        "opzioni": [
+            "Tutte le analogie riflettono esclusivamente errori di tokenizzazione",
+            "Il risultato può dipendere dalla procedura di ricerca e va integrato con valutazioni più sistematiche",
+            "Il bias è misurabile soltanto attraverso la loss di pretraining",
+            "La similarità coseno non può essere calcolata sui vettori densi",
+            "Le analogie sono indipendenti dagli embedding",
+            "Una singola analogia elimina automaticamente gli stereotipi"
+        ],
+        "soluzioni": [
+            "Il risultato può dipendere dalla procedura di ricerca e va integrato con valutazioni più sistematiche"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il facsimile cita anche test statistici come WEAT e osserva che l'esclusione delle parole dell'analogia può alterare i risultati. (Vedi anche prova_3_alf.pdf, quesito 10.) (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 19.)"
+    },
+    {
+        "domanda": "Quale combinazione di ottimizzatore, scheduler e normalizzazione è tipica per i transformer secondo il facsimile?",
+        "opzioni": [
+            "AdamW, dropout come scheduler, nessuna normalizzazione",
+            "SGD puro, learning rate costante pari a uno, BatchNorm",
+            "AdamW, warmup seguito da decadimento a coseno, LayerNorm",
+            "SGD full batch, learning rate crescente indefinitamente, BatchNorm",
+            "Gradient descent senza momentum, learning rate nullo, LayerNorm",
+            "Adam, nessun warmup, softmax al posto della normalizzazione interna"
+        ],
+        "soluzioni": [
+            "AdamW, warmup seguito da decadimento a coseno, LayerNorm"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il facsimile indica AdamW, warmup e decadimento a coseno, insieme alla normalizzazione indipendente dal batch. Vedi anche prova_3_alf.pdf, quesito 3. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 5, 6.)"
+    },
+    {
+        "domanda": "Che cosa controlla la patience nell'early stopping?",
+        "opzioni": [
+            "Quanti token si generano nel prompt",
+            "Quante epoche senza miglioramento si tollerano prima di fermarsi",
+            "Quanti esempi devono essere presenti nel test",
+            "Quante feature si eliminano a ogni batch",
+            "Quanti neuroni vengono spenti in inferenza",
+            "Quanti pesi devono essere inizializzati a zero"
+        ],
+        "soluzioni": [
+            "Quante epoche senza miglioramento si tollerano prima di fermarsi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La patience evita di fermare il training al primo mancato miglioramento temporaneo. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6.)"
+    },
+    {
+        "domanda": "Quale misura contrasta il rischio di consumo illimitato di risorse da parte di un agente?",
+        "opzioni": [
+            "Imporre limiti di budget, tempo e numero di iterazioni",
+            "Disabilitare ogni controllo umano",
+            "Usare esclusivamente embeddings statici",
+            "Aumentare indefinitamente la finestra di contesto",
+            "Rimuovere ogni limite alle chiamate agli strumenti",
+            "Affidarsi alla sola probabilità del token più probabile"
+        ],
+        "soluzioni": [
+            "Imporre limiti di budget, tempo e numero di iterazioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Limiti esterni impediscono che un processo autonomo consumi risorse senza vincoli. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 18.)"
+    },
+    {
+        "domanda": "Perché i valori di TfidfVectorizer possono differire da quelli della formula TF-IDF riportata nelle slide?",
+        "opzioni": [
+            "La configurazione standard include smoothing dell'IDF e normalizzazione",
+            "Il vectorizer usa direttamente Word2Vec",
+            "La formula delle slide richiede embedding densi",
+            "Il vectorizer ignora sempre la frequenza dei documenti",
+            "La formula delle slide considera solo bigrammi",
+            "Il vectorizer usa le etichette per calcolare IDF"
+        ],
+        "soluzioni": [
+            "La configurazione standard include smoothing dell'IDF e normalizzazione"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La dispensa distingue la definizione didattica senza smoothing dalla variante predefinita di scikit-learn. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Quale ruolo svolge la funzione di attivazione nei layer nascosti di un MLP?",
+        "opzioni": [
+            "Calcola la loss di ogni esempio",
+            "Determina il numero di esempi del batch",
+            "Sostituisce i bias del layer",
+            "Introduce non linearità nella trasformazione degli ingressi",
+            "Normalizza necessariamente le uscite a somma uno",
+            "Aggiorna i pesi dopo il backward"
+        ],
+        "soluzioni": [
+            "Introduce non linearità nella trasformazione degli ingressi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Senza non linearità, la composizione di layer affini rimane affine. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "Nella pipeline TF-IDF e regressione logistica, cosa riceve il classificatore?",
+        "opzioni": [
+            "Le sole etichette vere",
+            "Una lista di soli token sconosciuti",
+            "I gradienti di un LLM preaddestrato",
+            "Le query e key di un transformer",
+            "Le stringhe originali senza trasformazione",
+            "Vettori numerici prodotti dal vectorizer"
+        ],
+        "soluzioni": [
+            "Vettori numerici prodotti dal vectorizer"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il vectorizer trasforma il testo in feature numeriche utilizzabili dal modello supervisionato. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 20; Esercitazione_5_new_ALF.ipynb, sez. 2.2.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta il bias b nella formula di un neurone?",
+        "opzioni": [
+            "Il numero di ingressi",
+            "La probabilità della classe vera",
+            "Il rumore irriducibile del dataset",
+            "Un termine costante aggiunto alla somma pesata",
+            "La derivata della loss",
+            "La media dei gradienti"
+        ],
+        "soluzioni": [
+            "Un termine costante aggiunto alla somma pesata"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il bias è un parametro appreso che permette di spostare la risposta del neurone. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "Perché due frasi con le stesse parole in ordine differente possono avere identica rappresentazione BoW?",
+        "opzioni": [
+            "Le frasi hanno necessariamente lo stesso significato",
+            "Il tokenizer elimina sempre tutti i verbi",
+            "Il modello usa una maschera causale",
+            "La rappresentazione contiene esclusivamente embedding contestuali",
+            "BoW assegna lo stesso ID a tutti i token",
+            "La rappresentazione si basa sui conteggi e non sulle posizioni"
+        ],
+        "soluzioni": [
+            "La rappresentazione si basa sui conteggi e non sulle posizioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'ordine non è parte della BoW standard anche quando cambia il significato della frase. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Che cosa caratterizza AdamW rispetto ad Adam con penalizzazione L2 incorporata nel gradiente?",
+        "opzioni": [
+            "Applica dropout durante la predizione",
+            "Non utilizza informazioni sui gradienti precedenti",
+            "Normalizza le attivazioni per batch",
+            "Elimina il weight decay in ogni caso",
+            "Il learning rate deve essere sempre uguale a uno",
+            "Il weight decay è disaccoppiato dall'aggiornamento adattivo"
+        ],
+        "soluzioni": [
+            "Il weight decay è disaccoppiato dall'aggiornamento adattivo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "AdamW separa l'operazione di decadimento dei pesi dall'adattamento basato sui gradienti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Qual è l'obiettivo del supervised fine-tuning di un modello base?",
+        "opzioni": [
+            "Impedire ogni aggiornamento dei pesi",
+            "Sostituire il modello con un motore di ricerca",
+            "Aumentare soltanto la finestra di contesto",
+            "Apprendere da coppie di istruzioni e risposte desiderate",
+            "Calcolare centroidi delle preferenze umane",
+            "Predire token esclusivamente da corpus non strutturati senza istruzioni"
+        ],
+        "soluzioni": [
+            "Apprendere da coppie di istruzioni e risposte desiderate"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "SFT adatta il modello al comportamento desiderato attraverso esempi supervisionati. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta la shape di un tensore?",
+        "opzioni": [
+            "La quantità di gradienti accumulati",
+            "La classe vera associata al tensore",
+            "Il tipo di funzione di attivazione",
+            "Il valore medio dei suoi elementi",
+            "La dimensione lungo ciascun asse del tensore",
+            "Il learning rate del modello"
+        ],
+        "soluzioni": [
+            "La dimensione lungo ciascun asse del tensore"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La shape descrive l'organizzazione dei dati, per esempio righe e colonne di una matrice. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6; Esercitazione_4_new_ALF.ipynb, sez. 1.3.)"
+    },
+    {
+        "domanda": "Che cosa si intende per warmup del learning rate?",
+        "opzioni": [
+            "Una fase in cui il learning rate resta sempre massimo",
+            "Un procedimento che azzera i gradienti esplosi",
+            "Un aumento del dropout durante l'inferenza",
+            "Una fase iniziale in cui il learning rate cresce gradualmente",
+            "Una normalizzazione iniziale dei target",
+            "Una fase finale in cui si riaddestrano i pesi sul test"
+        ],
+        "soluzioni": [
+            "Una fase iniziale in cui il learning rate cresce gradualmente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il warmup evita di iniziare subito con passi troppo grandi; può essere seguito da un decadimento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Che cosa si intende per full-batch gradient descent?",
+        "opzioni": [
+            "Calcolare il gradiente sul solo validation set",
+            "Usare esclusivamente gli esempi errati",
+            "Aggiornare i pesi dopo ogni singolo esempio",
+            "Calcolare il gradiente usando l'intero training set per ogni aggiornamento",
+            "Aggiornare tutti i modelli di un ensemble",
+            "Eseguire più forward senza mai calcolare la loss"
+        ],
+        "soluzioni": [
+            "Calcolare il gradiente usando l'intero training set per ogni aggiornamento"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il full batch utilizza tutti gli esempi di training per stimare il gradiente di un passo. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Quale limite emerge aumentando l'ordine di un modello n-gram statistico?",
+        "opzioni": [
+            "Il vocabolario si riduce sempre a un solo token",
+            "L'ordine dei token diventa irrilevante",
+            "La distribuzione diventa necessariamente uniforme",
+            "Il modello smette di utilizzare frequenze",
+            "Il numero di contesti possibili cresce e molti risultano scarsamente osservati",
+            "Tutte le probabilità condizionate diventano identiche"
+        ],
+        "soluzioni": [
+            "Il numero di contesti possibili cresce e molti risultano scarsamente osservati"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Contesti più lunghi richiedono molte osservazioni e possono aggravare la sparsità dei conteggi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Per quale motivo gli n-gram di parole possono essere utili rispetto alla sola BoW di unigrammi?",
+        "opzioni": [
+            "Ricostruiscono sempre tutta la sintassi della frase",
+            "Producono automaticamente embedding contestuali",
+            "Eliminano qualsiasi crescita del vocabolario",
+            "Rendono identiche tutte le frasi con le stesse parole",
+            "Non richiedono alcuna tokenizzazione",
+            "Conservano alcune combinazioni e informazioni di ordine locale"
+        ],
+        "soluzioni": [
+            "Conservano alcune combinazioni e informazioni di ordine locale"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le sequenze di parole adiacenti rappresentano espressioni come «non buono» che gli unigrammi trattano separatamente. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "In un transformer encoder-decoder, che cosa permette la cross-attention?",
+        "opzioni": [
+            "Al decoder di consultare le rappresentazioni prodotte dall'encoder",
+            "Alla loss di aggiornare gli ID dei token",
+            "Al tokenizer di riaddestrare il vocabolario",
+            "Al decoder di eliminare tutte le query",
+            "All'encoder di usare sempre i token futuri del decoder",
+            "Al modello di generare senza contesto"
+        ],
+        "soluzioni": [
+            "Al decoder di consultare le rappresentazioni prodotte dall'encoder"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La cross-attention collega la sequenza da generare alle rappresentazioni della sequenza sorgente. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale proprietà confronta principalmente la similarità coseno tra embedding non nulli?",
+        "opzioni": [
+            "La direzione dei vettori",
+            "Il numero dei token originali",
+            "La sola differenza tra le norme",
+            "Il numero di documenti del corpus",
+            "La frequenza assoluta delle parole",
+            "La somma delle coordinate di un solo vettore"
+        ],
+        "soluzioni": [
+            "La direzione dei vettori"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il coseno è una misura angolare, normalizzata rispetto alle lunghezze dei due vettori. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Perché due ID numericamente vicini non indicano necessariamente token semanticamente simili?",
+        "opzioni": [
+            "Gli ID rappresentano direttamente frequenze relative",
+            "Gli ID sono coordinate di embedding normalizzati",
+            "Gli ID sono indici arbitrari del vocabolario",
+            "Gli ID sono le probabilità dei token",
+            "Gli ID sono ordinati per significato",
+            "Gli ID rappresentano distanze euclidee"
+        ],
+        "soluzioni": [
+            "Gli ID sono indici arbitrari del vocabolario"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La vicinanza semantica si studia negli embedding, non attraverso il valore numerico degli identificatori. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Perché GridSearchCV seleziona k sul training set nell'esercitazione 5?",
+        "opzioni": [
+            "Per scegliere il modello che memorizza meglio ogni esempio",
+            "Per sostituire i target con centroidi",
+            "Per stimare la generalizzazione dei valori candidati senza usare il test per il tuning",
+            "Per aumentare il vocabolario includendo parole del test",
+            "Per aggiornare gli embedding usando le etichette di test",
+            "Per eliminare la necessità di una valutazione finale"
+        ],
+        "soluzioni": [
+            "Per stimare la generalizzazione dei valori candidati senza usare il test per il tuning"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La cross-validation confronta gli iperparametri sui dati di addestramento, lasciando il test alla valutazione finale. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 21; Esercitazione_5_new_ALF.ipynb, sez. 3.4.)"
+    },
+    {
+        "domanda": "Perché l'attenzione standard diventa costosa quando aumenta la lunghezza della sequenza?",
+        "opzioni": [
+            "Ogni token richiede un nuovo modello addestrato da zero",
+            "Il numero di parametri di ciascun layer cresce necessariamente con ogni token",
+            "Deve considerare un numero quadratico di coppie di posizioni",
+            "I gradienti non possono più essere calcolati",
+            "Il vocabolario aumenta obbligatoriamente con la lunghezza",
+            "Il tokenizer esegue una ricerca in tutti i documenti del corpus"
+        ],
+        "soluzioni": [
+            "Deve considerare un numero quadratico di coppie di posizioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La matrice dei punteggi contiene interazioni tra le posizioni della sequenza. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale differenza distingue DPO dal percorso classico RLHF con reward model?",
+        "opzioni": [
+            "Modifica soltanto la temperatura in inferenza",
+            "È un metodo di retrieval semantico",
+            "Richiede obbligatoriamente un tokenizer a caratteri",
+            "Ottimizza direttamente sulle preferenze",
+            "Non utilizza mai esempi di preferenza",
+            "Addestra esclusivamente un classificatore di sentiment"
+        ],
+        "soluzioni": [
+            "Ottimizza direttamente sulle preferenze"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "DPO è presentato come alternativa che usa direttamente le preferenze per l'ottimizzazione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Quale difficoltà del linguaggio è illustrata dalla parola «banca», utilizzabile in contesti differenti?",
+        "opzioni": [
+            "La perdita di dati per dropout",
+            "L'ambiguità semantica",
+            "La normalizzazione per batch",
+            "L'incompatibilità dei tipi numerici",
+            "Il vanishing gradient",
+            "Il consumo quadratico della self-attention"
+        ],
+        "soluzioni": [
+            "L'ambiguità semantica"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una stessa forma lessicale può avere significati diversi in base al contesto. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8.)"
+    },
+    {
+        "domanda": "Quale ruolo svolge la Key nella self-attention?",
+        "opzioni": [
+            "È la loss relativa al token vero",
+            "È direttamente il contenuto che viene aggregato in uscita",
+            "È il vettore delle probabilità finali sulle classi",
+            "È un identificatore necessariamente univoco e fisso del vocabolario",
+            "Rappresenta ciò rispetto a cui viene valutata la compatibilità della query",
+            "È il gradiente della query"
+        ],
+        "soluzioni": [
+            "Rappresenta ciò rispetto a cui viene valutata la compatibilità della query"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le key sono confrontate con le query per costruire i punteggi di attenzione. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Che cosa indica automation bias nell'interazione con un sistema di IA?",
+        "opzioni": [
+            "Il termine costante di un neurone artificiale",
+            "La variabilità delle predizioni fra training set",
+            "La preferenza del tokenizer per parole frequenti",
+            "L'obbligo di automatizzare ogni decisione",
+            "La penalizzazione L2 dei parametri",
+            "La tendenza a fidarsi eccessivamente di una raccomandazione automatica"
+        ],
+        "soluzioni": [
+            "La tendenza a fidarsi eccessivamente di una raccomandazione automatica"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un utente può accettare un risultato automatico anche quando esistono elementi che lo contraddicono. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 17, 18.)"
+    },
+    {
+        "domanda": "Perché RAG non garantisce l'eliminazione delle allucinazioni?",
+        "opzioni": [
+            "Il retrieval elimina tutti i parametri del modello",
+            "Il recupero impedisce ogni accesso ai documenti",
+            "La generazione usa sempre una temperatura nulla",
+            "La ricerca semantica verifica automaticamente ogni fatto",
+            "I documenti recuperati possono essere errati, incompleti o utilizzati male",
+            "RAG rende il contesto necessariamente vuoto"
+        ],
+        "soluzioni": [
+            "I documenti recuperati possono essere errati, incompleti o utilizzati male"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il retrieval fornisce evidenza aggiuntiva ma non assicura la correttezza dell'evidenza o della risposta. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Quale ruolo svolge il Value nella self-attention?",
+        "opzioni": [
+            "Definisce direttamente il learning rate",
+            "Rappresenta la loss del modello",
+            "Definisce soltanto la compatibilità tra query e key",
+            "Normalizza i punteggi tramite logaritmi",
+            "Contiene gli indici dei token futuri vietati",
+            "Fornisce il contenuto da aggregare secondo i pesi di attenzione"
+        ],
+        "soluzioni": [
+            "Fornisce il contenuto da aggregare secondo i pesi di attenzione"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'uscita dell'attenzione è una combinazione pesata dei value. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Qual è lo scopo di torch.no_grad() durante la validazione?",
+        "opzioni": [
+            "Aggiornare solo i bias",
+            "Disattivare automaticamente il dropout anche in modalità train",
+            "Cambiare il numero di esempi di validation",
+            "Azzerare i pesi del modello",
+            "Evitare il tracciamento delle operazioni per il backward",
+            "Sostituire la loss con l'accuracy"
+        ],
+        "soluzioni": [
+            "Evitare il tracciamento delle operazioni per il backward"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Durante la valutazione non servono le derivate; no_grad evita la costruzione del grafo per il backward. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 4.6.)"
+    },
+    {
+        "domanda": "Perché optimizer.zero_grad() precede il backward nel normale ciclo di addestramento?",
+        "opzioni": [
+            "Per impedire il calcolo di nuovi gradienti",
+            "Per aggiornare il learning rate",
+            "Per convertire i target in probabilità",
+            "Per evitare l'accumulo involontario dei gradienti di batch precedenti",
+            "Per azzerare tutti i pesi della rete",
+            "Per eliminare la loss appena calcolata"
+        ],
+        "soluzioni": [
+            "Per evitare l'accumulo involontario dei gradienti di batch precedenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "PyTorch accumula i gradienti per default; azzerarli permette di usare quelli del batch corrente. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 4.5.)"
+    },
+    {
+        "domanda": "Quale limite delle RNN viene affrontato dalle celle LSTM?",
+        "opzioni": [
+            "L'impossibilità di condividere parametri",
+            "La difficoltà di conservare informazione utile attraverso sequenze lunghe",
+            "L'impossibilità di usare funzioni di loss",
+            "La necessità di un vocabolario a caratteri",
+            "La mancanza di qualunque stato nascosto",
+            "L'assenza di una rappresentazione numerica degli input"
+        ],
+        "soluzioni": [
+            "La difficoltà di conservare informazione utile attraverso sequenze lunghe"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le porte apprese regolano la memoria e aiutano a gestire dipendenze temporali più lunghe. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Che cosa descrive la legge di Zipf richiamata nella dispensa?",
+        "opzioni": [
+            "Tutti i token hanno frequenza uniforme",
+            "I token più rari hanno sempre lo stesso significato",
+            "Ogni documento contiene gli stessi termini",
+            "La frequenza delle parole dipende soltanto dalla loro posizione",
+            "Le parole più lunghe sono sempre più frequenti",
+            "Poche parole sono molto frequenti, molte sono rare"
+        ],
+        "soluzioni": [
+            "Poche parole sono molto frequenti, molte sono rare"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La distribuzione delle frequenze linguistiche è fortemente sbilanciata. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8.)"
+    },
+    {
+        "domanda": "Quale limite hanno le regole manuali basate su liste di parole nel classificare il sentiment?",
+        "opzioni": [
+            "Richiedono necessariamente una matrice di attenzione causale",
+            "Necessitano sempre di addestramento tramite backpropagation",
+            "Possono non riconoscere sinonimi, negazioni e ironia in contesti non previsti",
+            "Non possono mai produrre una classe discreta",
+            "Apprendono automaticamente rappresentazioni contestuali profonde",
+            "Riconoscono tutti i termini sconosciuti grazie al pretraining"
+        ],
+        "soluzioni": [
+            "Possono non riconoscere sinonimi, negazioni e ironia in contesti non previsti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le regole dipendono da espressioni previste esplicitamente e possono essere fragili rispetto a formulazioni nuove. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 20; Esercitazione_5_new_ALF.ipynb, sez. 2.4 e 5.3.)"
+    },
+    {
+        "domanda": "Quale ruolo hanno le etichette note nell'esperimento di clustering di frasi con KMeans?",
+        "opzioni": [
+            "Impediscono la formazione di cluster non perfetti",
+            "Sono target obbligatori durante il fit",
+            "Sono usate per calcolare la cross-entropy del clustering",
+            "Determinano direttamente i centroidi a ogni iterazione",
+            "Possono servire a interpretare e confrontare i cluster, ma non per costruirli",
+            "Vengono inserite nel tokenizer come token obbligatori"
+        ],
+        "soluzioni": [
+            "Possono servire a interpretare e confrontare i cluster, ma non per costruirli"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "KMeans è non supervisionato e raggruppa i vettori sulla base delle loro distanze. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 21; Esercitazione_5_new_ALF.ipynb, sez. 3.6.)"
+    },
+    {
+        "domanda": "Che cosa restituisce argmax quando è applicato ai logit di un singolo esempio?",
+        "opzioni": [
+            "La somma dei logit positivi",
+            "L'indice del valore massimo",
+            "L'indice della classe vera indipendentemente dai logit",
+            "La probabilità normalizzata massima",
+            "Il valore del logit massimo",
+            "La derivata del logit massimo"
+        ],
+        "soluzioni": [
+            "L'indice del valore massimo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Argmax individua la posizione del punteggio maggiore, che coincide con la classe favorita dalla softmax. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 3.)"
+    },
+    {
+        "domanda": "Quale obiettivo ha il negative sampling in Word2Vec?",
+        "opzioni": [
+            "Eliminare le parole con sentiment negativo",
+            "Calcolare la perplexity del modello",
+            "Rimuovere tutti i termini poco frequenti dal corpus",
+            "Rendere più efficiente l'apprendimento usando coppie vere e campioni negativi",
+            "Imporre embedding con coordinate tutte negative",
+            "Impedire che due parole risultino simili"
+        ],
+        "soluzioni": [
+            "Rendere più efficiente l'apprendimento usando coppie vere e campioni negativi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il modello distingue associazioni di contesto osservate da esempi negativi campionati. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Quale rischio OWASP è illustrato dall'esecuzione di output del modello senza opportuni controlli?",
+        "opzioni": [
+            "Parità demografica",
+            "Masked language modeling",
+            "Sparsità del vocabolario",
+            "Early stopping",
+            "Gestione impropria dell'output",
+            "Vanishing gradient"
+        ],
+        "soluzioni": [
+            "Gestione impropria dell'output"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Gli output devono essere trattati come dati da validare prima di utilizzarli in operazioni esterne. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 18.)"
+    },
+    {
+        "domanda": "Qual è il ruolo delle connessioni residuali nei blocchi transformer?",
+        "opzioni": [
+            "Rimuovere i token con bassa probabilità",
+            "Rendere ogni head identica alle altre",
+            "Eliminare l'input del sottoblocco",
+            "Sostituire tutti i layer non lineari",
+            "Calcolare la frequenza dei termini",
+            "Fornire un percorso diretto per informazioni e gradienti"
+        ],
+        "soluzioni": [
+            "Fornire un percorso diretto per informazioni e gradienti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La somma dell'input all'output del sottoblocco facilita il passaggio dell'informazione e dei gradienti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Quale fenomeno descrive il vanishing gradient?",
+        "opzioni": [
+            "Crescita del numero di token nel contesto",
+            "Gradienti sempre crescenti fino alla divergenza",
+            "Eliminazione dei parametri tramite pruning",
+            "Annullamento delle probabilità delle classi future",
+            "Aumento della loss dovuto solo a label errate",
+            "Gradienti molto piccoli che rendono difficile l'apprendimento dei primi layer"
+        ],
+        "soluzioni": [
+            "Gradienti molto piccoli che rendono difficile l'apprendimento dei primi layer"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La moltiplicazione ripetuta di derivate piccole può attenuare fortemente il segnale di apprendimento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Su quale informazione si basa tipicamente l'early stopping?",
+        "opzioni": [
+            "Il mancato miglioramento della metrica di validazione per un certo periodo",
+            "La norma del primo embedding",
+            "Il numero di token nel vocabolario",
+            "La loss di test usata a ogni aggiornamento",
+            "La dimensione della matrice dei pesi",
+            "La prima predizione corretta del training"
+        ],
+        "soluzioni": [
+            "Il mancato miglioramento della metrica di validazione per un certo periodo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La validazione consente di scegliere quando fermarsi senza usare il test per il tuning. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6.)"
+    },
+    {
+        "domanda": "Quale formato del target è usato nel notebook per CrossEntropyLoss nella classificazione a tre classi?",
+        "opzioni": [
+            "Un vettore di indici di classe di tipo long",
+            "Un vettore di gradienti",
+            "Una colonna di logit non etichettati",
+            "Una matrice di pesi del layer",
+            "Una colonna di probabilità float prodotte dal modello",
+            "Un vettore di distanze tra esempi"
+        ],
+        "soluzioni": [
+            "Un vettore di indici di classe di tipo long"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Nel caso standard del notebook il target contiene gli indici interi delle classi corrette. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 1.4 e 4.2.)"
+    },
+    {
+        "domanda": "Perché nel gradient descent si sottrae il gradiente?",
+        "opzioni": [
+            "Il gradiente indica la direzione locale di crescita della loss",
+            "Il gradiente rappresenta sempre un numero negativo",
+            "La sottrazione annulla necessariamente la loss",
+            "La sottrazione evita il forward pass",
+            "Il gradiente indica la direzione di discesa della loss",
+            "I parametri devono diminuire a ogni aggiornamento"
+        ],
+        "soluzioni": [
+            "Il gradiente indica la direzione locale di crescita della loss"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Muoversi in direzione opposta al gradiente mira a ridurre localmente la funzione obiettivo. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "A che cosa serve apply_chat_template nell'esercitazione 5?",
+        "opzioni": [
+            "Calcolare l'accuracy senza produrre risposte",
+            "Convertire ogni commento in un vettore TF-IDF",
+            "Aggiornare la matrice degli embedding",
+            "Scegliere automaticamente la temperatura ottimale",
+            "Formattare i messaggi con ruoli e marcatori previsti dal modello",
+            "Addestrare il modello sulle etichette del test"
+        ],
+        "soluzioni": [
+            "Formattare i messaggi con ruoli e marcatori previsti dal modello"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il template costruisce la sequenza nel formato di conversazione atteso dal modello. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 21, 22; Esercitazione_5_new_ALF.ipynb, sez. 5.1.)"
+    },
+    {
+        "domanda": "Perché si applica una maschera causale durante il training di GPT?",
+        "opzioni": [
+            "Per impedire che una posizione utilizzi i token passati",
+            "Per rimuovere le posizioni dal vocabolario",
+            "Per azzerare le probabilità dei token rari",
+            "Per rendere tutti i token indipendenti",
+            "Per impedire che una posizione utilizzi token futuri rispetto a essa",
+            "Per limitare il gradiente dei pesi del decoder"
+        ],
+        "soluzioni": [
+            "Per impedire che una posizione utilizzi token futuri rispetto a essa"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La maschera evita che il modello possa vedere in anticipo il token che deve imparare a predire. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Quale operazione concettuale esegue nn.Embedding quando riceve un ID valido?",
+        "opzioni": [
+            "Restituisce il conteggio delle occorrenze dell'ID",
+            "Calcola il TF-IDF di tutto il corpus",
+            "Genera direttamente il token successivo",
+            "Calcola il gradiente di un classificatore",
+            "Applica la softmax ai pesi di attenzione",
+            "Seleziona il vettore corrispondente dalla tabella degli embedding"
+        ],
+        "soluzioni": [
+            "Seleziona il vettore corrispondente dalla tabella degli embedding"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un embedding lookup recupera la riga della matrice associata all'identificatore. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Che cosa distingue la loss dalla predizione durante il forward pass?",
+        "opzioni": [
+            "La loss sostituisce le feature di ingresso",
+            "La loss è il vettore dei pesi del modello",
+            "La loss è sempre l'accuracy",
+            "La predizione è necessariamente un gradiente",
+            "La predizione viene prodotta dall'ottimizzatore",
+            "La loss misura l'errore confrontando predizione e target"
+        ],
+        "soluzioni": [
+            "La loss misura l'errore confrontando predizione e target"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La predizione viene prodotta dal modello; la funzione di perdita la confronta con la risposta attesa. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Se un parametro influenza la loss attraverso più rami del grafo, come si combinano i contributi dei rami?",
+        "opzioni": [
+            "Si sommano i contributi delle diverse vie",
+            "Si sceglie sempre il contributo maggiore",
+            "Si moltiplicano fra loro tutti i contributi dei rami",
+            "Si annullano automaticamente i contributi",
+            "Si applica una sigmoide ai contributi",
+            "Si considera soltanto il primo ramo"
+        ],
+        "soluzioni": [
+            "Si sommano i contributi delle diverse vie"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il gradiente totale tiene conto di tutti i percorsi attraverso cui il parametro influenza la loss. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Perché non basta ripetere l'addestramento sullo stesso piccolo batch per valutare la generalizzazione?",
+        "opzioni": [
+            "La loss di training coincide necessariamente con quella di test",
+            "Il numero di feature diminuisce automaticamente",
+            "Il modello non può ridurre la loss di un batch già visto",
+            "Il modello può imparare quel batch senza apprendere il problema generale",
+            "Il backward è definito soltanto su batch differenti",
+            "Il dropout è attivo soltanto su batch nuovi"
+        ],
+        "soluzioni": [
+            "Il modello può imparare quel batch senza apprendere il problema generale"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una loss bassa su dati ripetuti non garantisce prestazioni sui casi non osservati. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 4.5.)"
+    },
+    {
+        "domanda": "Quale vantaggio offre la self-attention rispetto alla ricorrenza nell'elaborazione di una sequenza già nota?",
+        "opzioni": [
+            "Elimina l'esigenza di rappresentazioni vettoriali",
+            "Rende sempre lineare il costo rispetto alla lunghezza",
+            "Genera tutti i token futuri in un unico passo autoregressivo",
+            "Impedisce qualsiasi dipendenza tra token",
+            "Elimina la funzione di perdita",
+            "Permette di calcolare in parallelo molte relazioni fra token"
+        ],
+        "soluzioni": [
+            "Permette di calcolare in parallelo molte relazioni fra token"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le interazioni fra posizioni si calcolano mediante operazioni matriciali senza la ricorrenza passo per passo. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 12, 15.)"
+    },
+    {
+        "domanda": "Perché i transformer includono informazioni posizionali?",
+        "opzioni": [
+            "Per calcolare le etichette di sentiment",
+            "Per sostituire la self-attention con una RNN",
+            "Per eliminare il costo quadratico dell'attenzione",
+            "Per impedire l'apprendimento degli embedding",
+            "Per imporre che ogni token sia rappresentato da un solo carattere",
+            "Per rappresentare l'ordine dei token oltre al loro contenuto"
+        ],
+        "soluzioni": [
+            "Per rappresentare l'ordine dei token oltre al loro contenuto"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le informazioni posizionali permettono di distinguere sequenze che contengono gli stessi token in ordini diversi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Che cosa caratterizza una prompt injection?",
+        "opzioni": [
+            "Una normale richiesta aggiorna i parametri della rete",
+            "Un attacco modifica necessariamente i pesi prima del pretraining",
+            "Il modello apprende un nuovo embedding per ogni parola",
+            "La loss cresce durante il backward",
+            "Un input tenta di alterare le istruzioni seguite dal modello rispetto al compito legittimo",
+            "Il tokenizer usa token mai visti"
+        ],
+        "soluzioni": [
+            "Un input tenta di alterare le istruzioni seguite dal modello rispetto al compito legittimo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La prompt injection agisce sul contesto del modello per indurlo a seguire istruzioni non autorizzate. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 18.)"
+    },
+    {
+        "domanda": "Un agente legge un documento esterno che contiene istruzioni ingannevoli. Quale rischio è illustrato?",
+        "opzioni": [
+            "Overfitting del reward model",
+            "Exploding gradient",
+            "Prompt injection indiretta",
+            "Tokenizzazione subword",
+            "Data poisoning del training set",
+            "Errore di calibrazione del classificatore"
+        ],
+        "soluzioni": [
+            "Prompt injection indiretta"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'istruzione proviene da un contenuto consultato come dato, non direttamente dalla richiesta dell'utente. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 18.)"
+    },
+    {
+        "domanda": "Quale vantaggio offre la multi-head attention rispetto a una singola testa?",
+        "opzioni": [
+            "Può apprendere diverse relazioni tra token in parallelo",
+            "Sostituisce tutti i layer feed-forward",
+            "Elimina l'uso delle proiezioni Q, K e V",
+            "Garantisce che ogni testa corrisponda a una precisa regola grammaticale",
+            "Assegna necessariamente una testa a ogni parola del vocabolario",
+            "Rende superflua la maschera causale nei decoder"
+        ],
+        "soluzioni": [
+            "Può apprendere diverse relazioni tra token in parallelo"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le teste usano proiezioni differenti e possono catturare schemi relazionali diversi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Perché più layer lineari senza attivazioni non risolvono il problema XOR?",
+        "opzioni": [
+            "La rete contiene troppi parametri per XOR",
+            "La loss diventa necessariamente infinita",
+            "La loro composizione rimane una trasformazione affine",
+            "Le attivazioni lineari impediscono ogni derivazione",
+            "I dati XOR richiedono necessariamente una RNN",
+            "I bias diventano automaticamente nulli"
+        ],
+        "soluzioni": [
+            "La loro composizione rimane una trasformazione affine"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "XOR richiede una separazione non lineare nello spazio originale. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "Quale criterio distingue top-k sampling da top-p sampling?",
+        "opzioni": [
+            "Top-k usa la soglia cumulata, top-p un numero fisso di candidati",
+            "Top-k limita il numero di candidati, top-p usa una soglia di probabilità cumulata",
+            "Entrambi aggiornano i pesi del modello",
+            "Top-p elimina sempre i candidati con probabilità maggiore",
+            "Entrambi scelgono sempre il token più probabile",
+            "Top-k modifica permanentemente il vocabolario"
+        ],
+        "soluzioni": [
+            "Top-k limita il numero di candidati, top-p usa una soglia di probabilità cumulata"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Top-p può mantenere un numero variabile di token; top-k mantiene i candidati più probabili fino al limite fissato. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Perché un reward elevato non è necessariamente sinonimo di risposta vera?",
+        "opzioni": [
+            "La policy non può produrre affermazioni false dopo RLHF",
+            "Il reward rappresenta sempre la perplexity del testo",
+            "I giudizi umani verificano automaticamente tutte le fonti",
+            "La ricompensa elimina la necessità di valutazione",
+            "La ricompensa può favorire risposte convincenti o compiacenti anziché corrette",
+            "Il reward è uguale alla probabilità del token corretto"
+        ],
+        "soluzioni": [
+            "La ricompensa può favorire risposte convincenti o compiacenti anziché corrette"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'obiettivo ottimizzato può divergere dall'accuratezza fattuale e incentivare comportamenti indesiderati. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 16.)"
+    },
+    {
+        "domanda": "Come viene valutata la difesa da prompt injection nel notebook dell'esercitazione 5?",
+        "opzioni": [
+            "Tramite il numero di parametri dell'LLM",
+            "Esclusivamente sui commenti positivi di training",
+            "Su più attacchi differenti e anche su commenti normali",
+            "Esclusivamente sulla loss del pretraining",
+            "Su un solo attacco riuscito prima della difesa",
+            "Solo sulla capacità di generare risposte più lunghe"
+        ],
+        "soluzioni": [
+            "Su più attacchi differenti e anche su commenti normali"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una difesa va valutata sia per la resistenza a diversi attacchi sia per l'utilità sul compito legittimo. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 22; Esercitazione_5_new_ALF.ipynb, sez. 5.4.)"
+    },
+    {
+        "domanda": "Quale condizione rende appropriato confrontare direttamente la perplexity di due modelli?",
+        "opzioni": [
+            "Usare necessariamente architetture identiche",
+            "Valutarli sugli stessi dati con tokenizzazione comparabile",
+            "Ignorare il tipo di tokenizzazione",
+            "Utilizzare corpora di test completamente differenti",
+            "Misurare esclusivamente le risposte corrette in un quiz",
+            "Confrontare soltanto la dimensione degli embedding"
+        ],
+        "soluzioni": [
+            "Valutarli sugli stessi dati con tokenizzazione comparabile"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La perplexity dipende dai token e dai dati valutati, quindi confronti incompatibili possono essere fuorvianti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Su quale insieme di punteggi viene normalmente applicata la softmax per una singola query?",
+        "opzioni": [
+            "Sulle etichette vere della sequenza",
+            "Sulle feature dell'intero training set",
+            "Sui logit finali di ogni altro documento",
+            "Sulle sole coordinate del value della query",
+            "Sui gradienti di tutti i parametri della rete",
+            "Sui punteggi relativi alle key accessibili a quella query"
+        ],
+        "soluzioni": [
+            "Sui punteggi relativi alle key accessibili a quella query"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La normalizzazione per riga produce i pesi con cui la query aggrega i value accessibili. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta un'epoca di addestramento?",
+        "opzioni": [
+            "La durata della fase di inferenza",
+            "Un passaggio attraverso il training set",
+            "L'esecuzione di una singola attivazione",
+            "Un singolo aggiornamento dell'ottimizzatore in ogni caso",
+            "Il numero di layer della rete",
+            "Un passaggio sul solo test set"
+        ],
+        "soluzioni": [
+            "Un passaggio attraverso il training set"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un'epoca comprende normalmente più aggiornamenti se il training è suddiviso in mini-batch. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Quale caratteristica distingue fastText dagli embedding tradizionali di parole intere?",
+        "opzioni": [
+            "Rappresenta le parole attraverso componenti legate a n-gram di caratteri",
+            "Rappresenta ogni parola con il solo ID intero",
+            "Rimuove tutte le parole rare",
+            "Applica una maschera causale ai token",
+            "Usa soltanto frequenze di documenti",
+            "Non utilizza rappresentazioni vettoriali"
+        ],
+        "soluzioni": [
+            "Rappresenta le parole attraverso componenti legate a n-gram di caratteri"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le componenti subword aiutano a rappresentare parole rare o non osservate per intero. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Quale differenza distingue il sottoblocco di self-attention dall'MLP nel transformer?",
+        "opzioni": [
+            "Entrambi operano soltanto sulle etichette vere",
+            "L'MLP calcola esclusivamente la loss finale",
+            "Entrambi sono equivalenti alla tokenizzazione",
+            "L'attention non possiede parametri apprendibili",
+            "L'attention scambia informazioni tra token, l'MLP elabora ciascuna posizione separatamente",
+            "L'MLP scambia informazioni tra token, l'attention opera solo sulle singole coordinate"
+        ],
+        "soluzioni": [
+            "L'attention scambia informazioni tra token, l'MLP elabora ciascuna posizione separatamente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "I due sottoblocchi alternano aggregazione contestuale e trasformazione delle rappresentazioni individuali. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14.)"
+    },
+    {
+        "domanda": "Che cosa mostra il test controfattuale sul bias nell'esercitazione 5?",
+        "opzioni": [
+            "Il modello viene riaddestrato su ogni frase di controllo",
+            "Una variazione di un attributo non pertinente al sentiment può cambiare la probabilità predetta",
+            "Il tokenizer elimina tutti gli attributi sensibili",
+            "Ogni frase neutra riceve necessariamente la stessa probabilità",
+            "L'origine di una persona determina oggettivamente il sentiment della frase",
+            "La variazione delle predizioni dimostra che il test è sempre sbagliato"
+        ],
+        "soluzioni": [
+            "Una variazione di un attributo non pertinente al sentiment può cambiare la probabilità predetta"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il notebook confronta frasi identiche salvo un attributo per rilevare associazioni apprese, non per giudicare i gruppi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 22; Esercitazione_5_new_ALF.ipynb, sez. 5.5.)"
+    },
+    {
+        "domanda": "Quale proprietà rimane invariata modificando la temperatura positiva a logit fissati, anche quando i logit sono differenti?",
+        "opzioni": [
+            "L'ordinamento dei token per probabilità",
+            "La diversità potenziale del campionamento",
+            "La concentrazione della distribuzione",
+            "La probabilità del token più favorito in generale",
+            "L'entropia della distribuzione in generale",
+            "Il rapporto tra le probabilità dei token in generale"
+        ],
+        "soluzioni": [
+            "L'ordinamento dei token per probabilità"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La divisione per una temperatura positiva conserva l'ordine dei logit pur modificando le probabilità. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Come va interpretato un coefficiente positivo di una parola nella regressione logistica di sentiment?",
+        "opzioni": [
+            "La parola è sempre positiva in qualsiasi contesto",
+            "La feature associata alla parola favorisce la classe positiva a parità delle altre feature",
+            "La parola viene rimossa dal vocabolario",
+            "La parola ha necessariamente IDF massima",
+            "Il modello assegna sempre la classe positiva alle frasi che la contengono",
+            "La parola compare soltanto nei commenti positivi"
+        ],
+        "soluzioni": [
+            "La feature associata alla parola favorisce la classe positiva a parità delle altre feature"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il coefficiente indica un contributo al logit, non una proprietà semantica assoluta della parola. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 20; Esercitazione_5_new_ALF.ipynb, sez. 2.3.)"
+    },
+    {
+        "domanda": "Che cosa rappresenta df nella formula IDF?",
+        "opzioni": [
+            "Il numero di documenti che non contengono il termine",
+            "Il numero di parole del singolo documento",
+            "Il numero di documenti che contengono il termine almeno una volta",
+            "Il numero di feature dell'embedding",
+            "Il numero complessivo di ripetizioni del termine",
+            "La frequenza del termine nel solo documento corrente"
+        ],
+        "soluzioni": [
+            "Il numero di documenti che contengono il termine almeno una volta"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La document frequency conta documenti distinti, non occorrenze ripetute. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Qual è il vantaggio principale della tokenizzazione subword?",
+        "opzioni": [
+            "Rende tutti i testi della stessa lunghezza",
+            "Riutilizza frammenti di parola limitando il problema delle parole sconosciute",
+            "Conserva sempre una parola intera per token",
+            "Garantisce che ogni token abbia un significato autonomo",
+            "Assegna un token unico a ogni possibile frase",
+            "Elimina la necessità di un vocabolario"
+        ],
+        "soluzioni": [
+            "Riutilizza frammenti di parola limitando il problema delle parole sconosciute"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "I frammenti permettono di rappresentare anche parole non incontrate interamente durante l'apprendimento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 9.)"
+    },
+    {
+        "domanda": "Perché non si applica softmax prima di nn.CrossEntropyLoss nel caso standard?",
+        "opzioni": [
+            "La softmax va applicata direttamente ai target",
+            "La loss richiede probabilità già elevate al quadrato",
+            "La loss è destinata soltanto alla regressione",
+            "La softmax rende impossibile ogni backward",
+            "La loss richiede soltanto l'indice della classe predetta come ingresso",
+            "La loss riceve i logit e incorpora internamente la trasformazione necessaria"
+        ],
+        "soluzioni": [
+            "La loss riceve i logit e incorpora internamente la trasformazione necessaria"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "CrossEntropyLoss combina la normalizzazione logaritmica dei logit con la perdita relativa alla classe vera. (Fonte: ALF_terzo_parziale_dispensa.pdf, pp. 3, 7; Esercitazione_4_new_ALF.ipynb, sez. 3 e 4.2.)"
+    },
+    {
+        "domanda": "Nella BCE con target uguale a zero, quale probabilità è premiata dalla loss?",
+        "opzioni": [
+            "La probabilità massima fra esempi diversi",
+            "La probabilità media del batch",
+            "La probabilità della classe più frequente nel training",
+            "La probabilità della classe positiva",
+            "La probabilità della classe negativa",
+            "La probabilità del primo neurone nascosto"
+        ],
+        "soluzioni": [
+            "La probabilità della classe negativa"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Per y=0 la BCE diventa −ln(1−p), dove p è la probabilità della classe positiva. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Quale idea caratterizza l'ottimizzazione con momentum?",
+        "opzioni": [
+            "Azzerare i parametri a ogni passo",
+            "Aumentare la dimensione dei layer nel tempo",
+            "Spegnere casualmente le attivazioni",
+            "Sostituire il gradiente con la loss",
+            "Conservare memoria delle direzioni dei gradienti precedenti",
+            "Normalizzare ogni logit come probabilità"
+        ],
+        "soluzioni": [
+            "Conservare memoria delle direzioni dei gradienti precedenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La velocità accumulata può attenuare oscillazioni e favorire direzioni di discesa persistenti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Che cosa afferma l'ipotesi distribuzionale alla base degli embedding?",
+        "opzioni": [
+            "Gli embedding devono essere assegnati manualmente",
+            "Parole usate in contesti simili tendono ad avere significati simili",
+            "Il significato dipende soltanto dalla prima lettera",
+            "Tutti i token frequenti hanno la stessa rappresentazione",
+            "Parole con lunghezza uguale sono sinonimi",
+            "Parole con ID consecutivi hanno sempre significato simile"
+        ],
+        "soluzioni": [
+            "Parole usate in contesti simili tendono ad avere significati simili"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le regolarità di utilizzo nei contesti forniscono un segnale per apprendere rappresentazioni semantiche. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Quale compito svolge optimizer.step() nel training loop?",
+        "opzioni": [
+            "Eseguire la valutazione sul test set",
+            "Convertire i dati NumPy in tensori",
+            "Aggiornare i parametri utilizzando i gradienti disponibili",
+            "Impostare tutti i gradienti a zero",
+            "Applicare la softmax alle etichette",
+            "Calcolare da solo il forward e la loss"
+        ],
+        "soluzioni": [
+            "Aggiornare i parametri utilizzando i gradienti disponibili"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'ottimizzatore usa i gradienti e le proprie regole di aggiornamento per modificare i parametri. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; Esercitazione_4_new_ALF.ipynb, sez. 4.4–4.5.)"
+    },
+    {
+        "domanda": "Come si comporta l'IDF senza smoothing quando un termine compare in tutti i documenti?",
+        "opzioni": [
+            "Dipende dall'ordine delle parole",
+            "Assume valore zero",
+            "Diventa negativo",
+            "Coincide con TF",
+            "Assume il massimo valore possibile",
+            "Cresce con il numero di ripetizioni nel documento"
+        ],
+        "soluzioni": [
+            "Assume valore zero"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Nella formula ln(N/df), quando df=N il rapporto è uno e il logaritmo è zero. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Quale contesto utilizza un modello bigramma per predire il prossimo token?",
+        "opzioni": [
+            "Soltanto il token precedente",
+            "L'intero documento futuro",
+            "Nessun token di contesto",
+            "Soltanto il token successivo",
+            "Tutti i token precedenti senza limite",
+            "I due token precedenti"
+        ],
+        "soluzioni": [
+            "Soltanto il token precedente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un bigramma approssima la dipendenza dal passato usando un solo token precedente. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Che cosa caratterizza la ricerca semantica basata su sentence embedding?",
+        "opzioni": [
+            "Recupera testi vicini alla query nello spazio delle rappresentazioni anche senza parole identiche",
+            "Richiede le etichette vere dei risultati",
+            "Usa soltanto l'ordine alfabetico degli ID",
+            "Recupera sempre soltanto il documento più lungo",
+            "Modifica i pesi del modello per ciascun documento",
+            "Richiede la presenza esatta di tutte le parole della query"
+        ],
+        "soluzioni": [
+            "Recupera testi vicini alla query nello spazio delle rappresentazioni anche senza parole identiche"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La ricerca semantica confronta vettori della query e dei documenti, non soltanto corrispondenze letterali. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 21; Esercitazione_5_new_ALF.ipynb, sez. 3.5.)"
+    },
+    {
+        "domanda": "Una perplexity bassa garantisce che un testo generato sia fattualmente corretto?",
+        "opzioni": [
+            "No, perché misura esclusivamente la lunghezza del testo",
+            "No, misura la prevedibilità linguistica e non la verità delle affermazioni",
+            "Sì, perché esclude le allucinazioni",
+            "No, perché misura il numero di parametri",
+            "Sì, ma soltanto se si usa una RNN",
+            "Sì, perché equivale alla verifica delle fonti"
+        ],
+        "soluzioni": [
+            "No, misura la prevedibilità linguistica e non la verità delle affermazioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un modello può assegnare alta probabilità a una sequenza plausibile che contiene fatti falsi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Quale interpretazione ha una similarità coseno pari a zero fra due vettori non nulli?",
+        "opzioni": [
+            "I vettori hanno necessariamente norma nulla",
+            "I vettori sono opposti",
+            "I vettori hanno la stessa direzione e verso",
+            "I due embedding sono identici",
+            "I due token sono certamente sinonimi",
+            "I vettori sono ortogonali"
+        ],
+        "soluzioni": [
+            "I vettori sono ortogonali"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il prodotto scalare è nullo e l'angolo tra i vettori è retto. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Che cosa distingue i logit dalle probabilità prodotte dalla softmax?",
+        "opzioni": [
+            "I logit coincidono con le etichette vere",
+            "I logit sono punteggi non necessariamente normalizzati",
+            "I logit sommano sempre a uno",
+            "I logit sono gradienti della cross-entropy",
+            "I logit sono sempre compresi tra zero e uno",
+            "I logit sono necessariamente positivi"
+        ],
+        "soluzioni": [
+            "I logit sono punteggi non necessariamente normalizzati"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "I logit sono i punteggi grezzi, prima della conversione in probabilità. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Che cosa distingue un foundation model da un modello progettato soltanto per un singolo compito?",
+        "opzioni": [
+            "Può funzionare soltanto con un vocabolario a caratteri",
+            "È necessariamente un modello linguistico decoder-only",
+            "Non contiene parametri appresi",
+            "È preaddestrato su grandi quantità di dati e adattabile a compiti differenti",
+            "Non può essere usato per classificare",
+            "Deve essere riaddestrato da zero per ogni predizione"
+        ],
+        "soluzioni": [
+            "È preaddestrato su grandi quantità di dati e adattabile a compiti differenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un foundation model fornisce una base riutilizzabile per più applicazioni e non è necessariamente solo linguistico. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale effetto cerca di ottenere la penalizzazione L2 dei pesi?",
+        "opzioni": [
+            "Spegnere casualmente gli esempi del test",
+            "Scoraggiare valori dei pesi eccessivamente grandi",
+            "Eliminare definitivamente tutti i neuroni piccoli",
+            "Imporre una loss di training nulla",
+            "Sostituire la cross-entropy con la softmax",
+            "Aumentare il numero di classi"
+        ],
+        "soluzioni": [
+            "Scoraggiare valori dei pesi eccessivamente grandi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il termine di penalizzazione cresce con il quadrato dei pesi e favorisce soluzioni regolarizzate. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 6.)"
+    },
+    {
+        "domanda": "Che cosa si intende per corpus nel NLP?",
+        "opzioni": [
+            "La finestra di contesto massima",
+            "Un insieme di documenti",
+            "La matrice dei pesi di un encoder",
+            "Il vettore di un singolo token",
+            "L'insieme dei soli token distinti",
+            "La sequenza delle classi predette"
+        ],
+        "soluzioni": [
+            "Un insieme di documenti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un corpus è una raccolta di testi da analizzare o usare per l'apprendimento. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8.)"
+    },
+    {
+        "domanda": "Che cosa mostra l'analogia stereotipata di Word2Vec citata nel facsimile?",
+        "opzioni": [
+            "Gli embedding diventano imparziali aumentando la dimensione",
+            "Gli embedding possiedono opinioni personali sulle professioni",
+            "Le analogie sono sempre misure esatte e complete del bias",
+            "Gli embedding possono assorbire associazioni sociali stereotipate presenti nei testi di addestramento",
+            "La discriminazione esiste soltanto nei modelli di traduzione",
+            "Gli embedding statici non apprendono dai testi"
+        ],
+        "soluzioni": [
+            "Gli embedding possono assorbire associazioni sociali stereotipate presenti nei testi di addestramento"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La geometria degli embedding riflette regolarità del corpus, incluse associazioni distorte. Vedi anche prova_3_alf.pdf, quesito 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 19.)"
+    },
+    {
+        "domanda": "Perché è utile separare i permessi di lettura e scrittura di un agente?",
+        "opzioni": [
+            "La separazione elimina tutte le allucinazioni",
+            "I permessi di scrittura rendono sempre più accurate le predizioni",
+            "Un compito di consultazione non richiede necessariamente la possibilità di modificare risorse",
+            "Ogni strumento deve poter modificare ciò che legge",
+            "La separazione impedisce al modello di leggere informazioni",
+            "La separazione serve soltanto a cambiare il formato dei token"
+        ],
+        "soluzioni": [
+            "Un compito di consultazione non richiede necessariamente la possibilità di modificare risorse"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La distinzione permette di ridurre i privilegi senza impedire l'accesso alle informazioni necessarie. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 17.)"
+    },
+    {
+        "domanda": "Qual è la conseguenza tipica di un learning rate molto piccolo?",
+        "opzioni": [
+            "La rete perde i layer nascosti",
+            "Il gradiente viene calcolato sul test",
+            "La loss di training cresce sempre",
+            "L'apprendimento può procedere molto lentamente",
+            "Il batch diventa automaticamente più grande",
+            "I pesi cambiano necessariamente segno a ogni passo"
+        ],
+        "soluzioni": [
+            "L'apprendimento può procedere molto lentamente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il learning rate scala il gradiente, quindi un valore molto piccolo produce aggiornamenti ridotti. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Che cosa caratterizza un circuito di retroazione in un sistema decisionale discriminatorio?",
+        "opzioni": [
+            "La rete utilizza esclusivamente una connessione residuale",
+            "I dati futuri sono necessariamente privi di distorsioni",
+            "I gradienti vengono azzerati fra batch",
+            "Le decisioni del sistema influenzano i dati futuri che verranno usati per nuove decisioni",
+            "Le predizioni vengono sempre confrontate con un test indipendente",
+            "Il modello non interagisce mai con l'ambiente"
+        ],
+        "soluzioni": [
+            "Le decisioni del sistema influenzano i dati futuri che verranno usati per nuove decisioni"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Un sistema può rafforzare una distorsione preesistente producendo dati che confermano le sue stesse decisioni. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 19.)"
+    },
+    {
+        "domanda": "Perché istruzioni più dettagliate nel system prompt non costituiscono una difesa completa contro la prompt injection?",
+        "opzioni": [
+            "Istruzioni e dati possono essere elaborati come testo nello stesso contesto",
+            "Il system prompt è sempre ignorato dal modello",
+            "L'attacco richiede necessariamente accesso ai gradienti",
+            "Il modello non possiede un contesto di input",
+            "La maschera causale impedisce ogni difesa",
+            "Il tokenizer rimuove tutte le istruzioni"
+        ],
+        "soluzioni": [
+            "Istruzioni e dati possono essere elaborati come testo nello stesso contesto"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Non esiste una separazione infallibile fra istruzioni e dati nel solo modello linguistico; servono controlli esterni. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 18.)"
+    },
+    {
+        "domanda": "Che cosa distingue few-shot prompting e fine-tuning?",
+        "opzioni": [
+            "Il few-shot modifica i pesi, il fine-tuning soltanto il prompt",
+            "Il few-shot sostituisce il modello con un classificatore k-NN",
+            "Il few-shot aggiunge esempi al contesto, il fine-tuning modifica i parametri",
+            "Entrambi modificano esclusivamente il vocabolario",
+            "Entrambi richiedono sempre la backpropagation",
+            "Il fine-tuning non usa dati di addestramento"
+        ],
+        "soluzioni": [
+            "Il few-shot aggiunge esempi al contesto, il fine-tuning modifica i parametri"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Gli esempi nel prompt influenzano le predizioni senza costituire un aggiornamento dei pesi. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale architettura caratterizza GPT?",
+        "opzioni": [
+            "Encoder-only con attenzione bidirezionale non mascherata",
+            "RNN con celle LSTM",
+            "Bag of Words con regressione logistica",
+            "Encoder-decoder con un encoder separato obbligatorio",
+            "Decoder-only con attenzione causale",
+            "Clustering gerarchico con embedding statici"
+        ],
+        "soluzioni": [
+            "Decoder-only con attenzione causale"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "GPT è un modello autoregressivo che utilizza un decoder con maschera causale. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale compito svolge un learning rate scheduler?",
+        "opzioni": [
+            "Sceglie la classe vera di ciascun esempio",
+            "Modifica il vocabolario del modello",
+            "Normalizza direttamente le attivazioni",
+            "Modifica il learning rate durante l'addestramento",
+            "Calcola il gradiente rispetto all'input",
+            "Sostituisce i parametri con valori casuali"
+        ],
+        "soluzioni": [
+            "Modifica il learning rate durante l'addestramento"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Lo scheduler regola nel tempo l'ampiezza dei passi dell'ottimizzatore. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Quale distinzione è corretta fra nn.Module e nn.Sequential?",
+        "opzioni": [
+            "Sequential è utilizzabile soltanto per regressione",
+            "Sequential non può contenere attivazioni",
+            "Sequential è un ottimizzatore mentre Module è una loss",
+            "Module esegue sempre il backward durante il forward",
+            "nn.Module permette modelli personalizzati, Sequential è comodo per moduli in fila",
+            "Module non può contenere parametri apprendibili"
+        ],
+        "soluzioni": [
+            "nn.Module permette modelli personalizzati, Sequential è comodo per moduli in fila"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Una sottoclasse di nn.Module può definire un forward personalizzato; Sequential rappresenta una catena semplice. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 7; Esercitazione_4_new_ALF.ipynb, sez. 2.4–2.5.)"
+    },
+    {
+        "domanda": "Quale effetto produce in generale una temperatura più alta nella softmax di generazione?",
+        "opzioni": [
+            "Rende la distribuzione meno concentrata e favorisce varietà nel campionamento",
+            "Garantisce una risposta fattualmente corretta",
+            "Attiva l'attenzione bidirezionale",
+            "Rende la distribuzione più concentrata sul token favorito",
+            "Modifica i pesi di pretraining",
+            "Aumenta la dimensione del vocabolario"
+        ],
+        "soluzioni": [
+            "Rende la distribuzione meno concentrata e favorisce varietà nel campionamento"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Dividere i logit per una temperatura maggiore riduce le differenze relative prima della softmax. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 15.)"
+    },
+    {
+        "domanda": "Quale proprietà dei parametri è tipica di una RNN standard lungo una sequenza?",
+        "opzioni": [
+            "I pesi sono sostituiti dai token precedenti",
+            "I pesi della trasformazione ricorrente sono condivisi fra i passi",
+            "I pesi vengono azzerati dopo ogni token",
+            "I pesi sono scelti usando il target futuro in inferenza",
+            "Ogni token richiede una rete addestrata indipendentemente",
+            "Ogni passo aumenta la dimensione dei parametri"
+        ],
+        "soluzioni": [
+            "I pesi della trasformazione ricorrente sono condivisi fra i passi"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La stessa funzione ricorrente viene applicata ripetutamente alle diverse posizioni. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Quale limite ha la rappresentazione di una frase mediante semplice media degli embedding di parola?",
+        "opzioni": [
+            "Restituisce necessariamente un vettore di lunghezza variabile",
+            "Rende tutti gli embedding uguali",
+            "Richiede il target di ogni parola",
+            "Non può essere calcolata per frasi con più parole",
+            "Produce sempre un vettore sparso one-hot",
+            "Perde l'ordine delle parole"
+        ],
+        "soluzioni": [
+            "Perde l'ordine delle parole"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La media aggrega i vettori indipendentemente dalla loro posizione nella sequenza. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Perché è opportuno ripetere le eval dopo modifiche al modello, al prompt o agli strumenti?",
+        "opzioni": [
+            "Le eval modificano automaticamente i pesi del modello",
+            "La validazione diventa inutile dopo la prima misurazione",
+            "Le modifiche possono introdurre regressioni nel comportamento del sistema",
+            "Ogni modifica impone di eliminare le risposte attese",
+            "I test precedenti dimostrano sempre la correttezza delle nuove versioni",
+            "Le eval servono soltanto durante il pretraining"
+        ],
+        "soluzioni": [
+            "Le modifiche possono introdurre regressioni nel comportamento del sistema"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Test ripetibili consentono di confrontare le prestazioni e identificare nuovi errori. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 17.)"
+    },
+    {
+        "domanda": "Perché si utilizzano sigmoidi indipendenti nella classificazione multietichetta?",
+        "opzioni": [
+            "Le probabilità devono sommare a uno",
+            "Ogni esempio appartiene a una sola classe",
+            "Più etichette possono essere vere contemporaneamente",
+            "La rete non deve avere layer nascosti",
+            "Il target è necessariamente continuo",
+            "Le sigmoidi eliminano la necessità della loss"
+        ],
+        "soluzioni": [
+            "Più etichette possono essere vere contemporaneamente"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Le etichette non sono mutuamente esclusive, quindi non devono competere nella stessa softmax. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "Quale uscita è normalmente indicata per una regressione con target numerico senza vincoli?",
+        "opzioni": [
+            "Una sigmoide con BCE",
+            "Un indice di classe con cross-entropy",
+            "Una distribuzione sul vocabolario con perplexity",
+            "Una distribuzione softmax con cross-entropy",
+            "Un valore lineare con MSE",
+            "Un vettore one-hot con BCE"
+        ],
+        "soluzioni": [
+            "Un valore lineare con MSE"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "L'uscita lineare non impone i limiti di una probabilità e MSE misura lo scarto quadratico. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "Quale principio limita i rischi associati agli strumenti di un agente?",
+        "opzioni": [
+            "Usare esclusivamente prompt più lunghi",
+            "Consentire azioni irreversibili senza controlli",
+            "Rimuovere i limiti di durata e budget",
+            "Usare temperature basse come unico controllo",
+            "Concedere accesso in scrittura a tutte le risorse disponibili",
+            "Concedere soltanto i permessi strettamente necessari al compito"
+        ],
+        "soluzioni": [
+            "Concedere soltanto i permessi strettamente necessari al compito"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Il principio del minimo privilegio riduce le conseguenze potenziali di un errore o di un'istruzione ingannevole. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 17.)"
+    },
+    {
+        "domanda": "Perché una similarità coseno elevata non dimostra che due parole siano sinonimi perfetti?",
+        "opzioni": [
+            "Gli embedding contengono solo ID",
+            "La similarità è una misura della loss di training",
+            "La similarità coseno non usa mai i vettori",
+            "Il coseno confronta esclusivamente la frequenza delle parole",
+            "Gli embedding rappresentano associazioni distribuzionali, non identità di significato garantite",
+            "Le parole sinonime hanno sempre vettori ortogonali"
+        ],
+        "soluzioni": [
+            "Gli embedding rappresentano associazioni distribuzionali, non identità di significato garantite"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Parole semanticamente associate possono essere vicine anche se non sono intercambiabili. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11.)"
+    },
+    {
+        "domanda": "Quale ruolo svolge toarray() su una matrice sparsa di documenti?",
+        "opzioni": [
+            "Riduce il numero di feature tramite PCA",
+            "Normalizza i documenti secondo IDF",
+            "Produce una rappresentazione densa con anche gli elementi nulli espliciti",
+            "Ordina i token per similarità semantica",
+            "Addestra la regressione logistica",
+            "Elimina tutte le colonne con valori nulli"
+        ],
+        "soluzioni": [
+            "Produce una rappresentazione densa con anche gli elementi nulli espliciti"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La conversione a matrice densa facilita l'ispezione di esempi piccoli, ma può richiedere molta memoria. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 20; Esercitazione_5_new_ALF.ipynb, sez. 1.1.)"
+    },
+    {
+        "domanda": "Quale combinazione è adatta alla classificazione multiclasse con classi mutuamente esclusive?",
+        "opzioni": [
+            "Sigmoidi indipendenti e perplexity",
+            "Softmax e cross-entropy",
+            "ReLU e MSE",
+            "Sigmoidi indipendenti e MSE",
+            "Softmax e distanza coseno",
+            "Uscita lineare scalare e BCE"
+        ],
+        "soluzioni": [
+            "Softmax e cross-entropy"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "La softmax distribuisce la probabilità fra classi alternative; la cross-entropy confronta l'uscita con la classe vera. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    }
+]

@@ -1,0 +1,1922 @@
+[
+    {
+        "domanda": "Una testa di attenzione ha già calcolato i pesi softmax [0.5, 0.25, 0.25]. I value scalari sono [2, 4, 0]. Quanto vale il nuovo valore di output? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "2.00",
+            "3.00",
+            "1.00",
+            "4.00",
+            "6.00",
+            "1.50"
+        ],
+        "soluzioni": [
+            "2.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: output = Σ αᵢvᵢ, cioè somma pesata dei value. 0.5·(2) + 0.25·(4) + 0.25·(0) = 2.0000. Non si applica una seconda softmax: i pesi sono già normalizzati. Risultato: 2.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (2, 3, 1) e b = (1, 2, 3). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.89",
+            "0.59",
+            "0.69",
+            "0.79",
+            "0.99",
+            "0.21"
+        ],
+        "soluzioni": [
+            "0.79"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (2·1) + (3·2) + (1·3) = 11. Le norme sono radici delle somme dei quadrati: ||a|| = 3.7417, ||b|| = 3.7417. Quindi 11/(3.7417·3.7417) = 0.7857. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.79. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 10 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 10 × 10 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "90",
+            "100",
+            "10",
+            "55",
+            "45",
+            "56"
+        ],
+        "soluzioni": [
+            "55"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 10·11/2 = 55. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 55. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "La classe vera è C. La softmax restituisce A=0.57, B=0.38, C=0.05. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.05",
+            "0.56",
+            "1.30",
+            "0.95",
+            "0.97",
+            "3.00"
+        ],
+        "soluzioni": [
+            "3.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.05) = 2.9957. Risultato: 3.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (3))² + 0.5. Partendo da w = 0, si eseguono 2 passi di gradient descent con learning rate η = 0.2. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "6.00",
+            "0.00",
+            "-1.20",
+            "0.60",
+            "1.92",
+            "3.00"
+        ],
+        "soluzioni": [
+            "1.92"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(0.000 − (3)) = -6.000; w = 0.000 − 0.2·(-6.000) = 1.200; passo 2: gradiente = 2·(1.200 − (3)) = -3.600; w = 1.200 − 0.2·(-3.600) = 1.920. Risultato: 1.92. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (1, 2, 2) e b = (2, 1, 2). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.69",
+            "0.79",
+            "0.11",
+            "0.99",
+            "0.59",
+            "0.89"
+        ],
+        "soluzioni": [
+            "0.89"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (1·2) + (2·1) + (2·2) = 8. Le norme sono radici delle somme dei quadrati: ||a|| = 3.0000, ||b|| = 3.0000. Quindi 8/(3.0000·3.0000) = 0.8889. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.89. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "Il training set contiene 150 esempi. Con batch size 32, 2 epoche e nessun ultimo batch scartato, quanti aggiornamenti dei pesi vengono effettuati se si usa un passo per batch? (Risultato intero.)",
+        "opzioni": [
+            "12",
+            "64",
+            "5",
+            "10",
+            "300",
+            "8"
+        ],
+        "soluzioni": [
+            "10"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: aggiornamenti = epoche·ceil(N/B). ceil arrotonda all’intero superiore, perché anche un batch incompleto viene usato. ceil(150/32) = 5; 2·5 = 10. Risultato: 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "La classe vera è A. La softmax restituisce A=0.15, B=0.51, C=0.34. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.08",
+            "1.90",
+            "0.67",
+            "0.85",
+            "0.15",
+            "0.82"
+        ],
+        "soluzioni": [
+            "1.90"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.15) = 1.8971. Risultato: 1.90. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (2))² + 0.5. Partendo da w = 0, si esegue un passo di gradient descent con learning rate η = 0.1. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "4.00",
+            "2.00",
+            "0.40",
+            "0.00",
+            "0.20",
+            "-0.40"
+        ],
+        "soluzioni": [
+            "0.40"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(0.000 − (2)) = -4.000; w = 0.000 − 0.1·(-4.000) = 0.400. Risultato: 0.40. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "La classe vera è B. La softmax restituisce A=0.528, B=0.12, C=0.352. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.92",
+            "0.64",
+            "1.04",
+            "0.12",
+            "0.88",
+            "2.12"
+        ],
+        "soluzioni": [
+            "2.12"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.12) = 2.1203. Risultato: 2.12. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 2 (fino a 2 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «il sole tramonta sul mare»? (Risultato intero.)",
+        "opzioni": [
+            "14",
+            "20",
+            "12",
+            "7",
+            "5",
+            "16"
+        ],
+        "soluzioni": [
+            "14"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=5, r=2. Somma dei contributi: 2 + 3 + 4 + 3 + 2 = 14. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 14. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "In un corpus di 10 documenti, «gatto» compare in 10 documenti e 3 volte nel documento d. Calcolare TF-IDF(gatto, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.26",
+            "0.13",
+            "0.00",
+            "3.00",
+            "0.52",
+            "0.39"
+        ],
+        "soluzioni": [
+            "0.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (3), df = documenti che contengono il termine (10), N = documenti totali (10), IDF = ln(N/df). IDF = ln(10/10) = 0.0000; TF-IDF = 3·0.0000 = 0.0000. Risultato: 0.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Un language model assegna ai token corretti successivi le probabilità [0.8, 0.4, 0.5]. Calcolare la perplexity su questi token. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.92",
+            "0.59",
+            "6.25",
+            "0.61",
+            "1.84",
+            "0.57"
+        ],
+        "soluzioni": [
+            "1.84"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: PP = exp(−Σ ln(pᵢ)/N), dove N=3 è il numero di token valutati. Loss media = −(ln(0.8) + ln(0.4) + ln(0.5))/3 = 0.6109. Poi exp(0.6109) = 1.8420. Risultato: 1.84. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (1, 0, 1) e b = (0, 1, 1). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.35",
+            "0.50",
+            "1.00",
+            "0.60",
+            "-0.50",
+            "0.40"
+        ],
+        "soluzioni": [
+            "0.50"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (1·0) + (0·1) + (1·1) = 1. Le norme sono radici delle somme dei quadrati: ||a|| = 1.4142, ||b|| = 1.4142. Quindi 1/(1.4142·1.4142) = 0.5000. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.50. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "La classe vera è C. La softmax restituisce A=0.42, B=0.28, C=0.3. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.30",
+            "0.52",
+            "1.27",
+            "0.70",
+            "0.87",
+            "1.20"
+        ],
+        "soluzioni": [
+            "1.20"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.3) = 1.2040. Risultato: 1.20. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 5 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 5 × 5 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "15",
+            "20",
+            "16",
+            "25",
+            "10",
+            "5"
+        ],
+        "soluzioni": [
+            "15"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 5·6/2 = 15. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 15. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (1, 2, 3) e b = (3, 2, 1). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.81",
+            "0.29",
+            "0.61",
+            "0.71",
+            "0.91",
+            "0.51"
+        ],
+        "soluzioni": [
+            "0.71"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (1·3) + (2·2) + (3·1) = 10. Le norme sono radici delle somme dei quadrati: ||a|| = 3.7417, ||b|| = 3.7417. Quindi 10/(3.7417·3.7417) = 0.7143. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.71. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "Una rete restituisce i logit A=0, B=2, C=1. Quanto vale la probabilità della classe C dopo softmax? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.24",
+            "0.67",
+            "0.09",
+            "0.14",
+            "0.76",
+            "0.73"
+        ],
+        "soluzioni": [
+            "0.24"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: pₖ = e^(zₖ)/Σⱼe^(zⱼ). Esponenziali: 1.0000, 7.3891, 2.7183; somma = 11.1073. Per C: 2.7183/11.1073 = 0.2447. Risultato: 0.24. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (1, 2) e b = (2, 1). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.89",
+            "0.20",
+            "0.70",
+            "0.60",
+            "0.80",
+            "0.90"
+        ],
+        "soluzioni": [
+            "0.80"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (1·2) + (2·1) = 4. Le norme sono radici delle somme dei quadrati: ||a|| = 2.2361, ||b|| = 2.2361. Quindi 4/(2.2361·2.2361) = 0.8000. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.80. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "Una tabella di embedding ha vocabolario di 2000 token e dimensione 64. Quanti parametri contiene la sola tabella (senza bias)? (Risultato intero.)",
+        "opzioni": [
+            "2064",
+            "128064",
+            "64",
+            "128000",
+            "2000",
+            "130000"
+        ],
+        "soluzioni": [
+            "128000"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P = V·d, dove V è il numero di righe (token) e d il numero di componenti per vettore. Ogni token possiede un vettore distinto nella tabella: 2000·64 = 128000. Non si aggiunge un bias. Risultato: 128000. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "In un corpus di 12 documenti, «sole» compare in 3 documenti e 1 volte nel documento d. Calcolare TF-IDF(sole, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "2.39",
+            "4.00",
+            "-1.39",
+            "1.00",
+            "1.39",
+            "0.60"
+        ],
+        "soluzioni": [
+            "1.39"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (1), df = documenti che contengono il termine (3), N = documenti totali (12), IDF = ln(N/df). IDF = ln(12/3) = 1.3863; TF-IDF = 1·1.3863 = 1.3863. Risultato: 1.39. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "La classe vera è B. La softmax restituisce A=0.45, B=0.25, C=0.3. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.20",
+            "0.80",
+            "1.39",
+            "0.25",
+            "0.60",
+            "0.75"
+        ],
+        "soluzioni": [
+            "1.39"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.25) = 1.3863. Risultato: 1.39. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (2))² + 0.5. Partendo da w = -1, si eseguono 3 passi di gradient descent con learning rate η = 0.1. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-1.00",
+            "-1.60",
+            "-0.70",
+            "0.46",
+            "5.00",
+            "2.00"
+        ],
+        "soluzioni": [
+            "0.46"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(-1.000 − (2)) = -6.000; w = -1.000 − 0.1·(-6.000) = -0.400; passo 2: gradiente = 2·(-0.400 − (2)) = -4.800; w = -0.400 − 0.1·(-4.800) = 0.080; passo 3: gradiente = 2·(0.080 − (2)) = -3.840; w = 0.080 − 0.1·(-3.840) = 0.464. Risultato: 0.46. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (4))² + 0.5. Partendo da w = 0, si eseguono 2 passi di gradient descent con learning rate η = 0.1. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.00",
+            "4.00",
+            "8.00",
+            "1.44",
+            "-0.80",
+            "0.40"
+        ],
+        "soluzioni": [
+            "1.44"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(0.000 − (4)) = -8.000; w = 0.000 − 0.1·(-8.000) = 0.800; passo 2: gradiente = 2·(0.800 − (4)) = -6.400; w = 0.800 − 0.1·(-6.400) = 1.440. Risultato: 1.44. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Un MLP fully connected con bias ha architettura 6 → 3 → 3 → 2. Quanti parametri addestrabili contengono i layer lineari? (Risultato intero.)",
+        "opzioni": [
+            "41",
+            "14",
+            "47",
+            "8",
+            "21",
+            "33"
+        ],
+        "soluzioni": [
+            "41"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P_layer = m·n+n = (m+1)n, perché ogni neurone di uscita ha m pesi e un bias. (6+1)·3 + (3+1)·3 + (3+1)·2 = 21 + 12 + 8 = 41. Le attivazioni standard non aggiungono parametri. Risultato: 41. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "La classe vera è C. La softmax restituisce A=0.33, B=0.22, C=0.45. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.51",
+            "0.80",
+            "0.45",
+            "0.35",
+            "1.11",
+            "0.55"
+        ],
+        "soluzioni": [
+            "0.80"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.45) = 0.7985. Risultato: 0.80. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (-2))² + 0.5. Partendo da w = 1, si esegue un passo di gradient descent con learning rate η = 0.1. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.00",
+            "0.70",
+            "-2.00",
+            "-5.00",
+            "0.40",
+            "1.60"
+        ],
+        "soluzioni": [
+            "0.40"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(1.000 − (-2)) = 6.000; w = 1.000 − 0.1·(6.000) = 0.400. Risultato: 0.40. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Il training set contiene 100 esempi. Con batch size 32, 5 epoche e nessun ultimo batch scartato, quanti aggiornamenti dei pesi vengono effettuati se si usa un passo per batch? (Risultato intero.)",
+        "opzioni": [
+            "160",
+            "15",
+            "4",
+            "20",
+            "25",
+            "500"
+        ],
+        "soluzioni": [
+            "20"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: aggiornamenti = epoche·ceil(N/B). ceil arrotonda all’intero superiore, perché anche un batch incompleto viene usato. ceil(100/32) = 4; 5·4 = 20. Risultato: 20. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (4))² + 0.5. Partendo da w = 6, si esegue un passo di gradient descent con learning rate η = 0.25. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "7.00",
+            "5.00",
+            "2.00",
+            "6.00",
+            "4.00",
+            "5.50"
+        ],
+        "soluzioni": [
+            "5.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(6.000 − (4)) = 4.000; w = 6.000 − 0.25·(4.000) = 5.000. Risultato: 5.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Una rete restituisce i logit A=1, B=1, C=1. Quanto vale la probabilità della classe B dopo softmax? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.46",
+            "0.33",
+            "0.67",
+            "0.73",
+            "0.50",
+            "0.23"
+        ],
+        "soluzioni": [
+            "0.33"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: pₖ = e^(zₖ)/Σⱼe^(zⱼ). Esponenziali: 2.7183, 2.7183, 2.7183; somma = 8.1548. Per B: 2.7183/8.1548 = 0.3333. Risultato: 0.33. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Corpus: d1 «io leggo libri» · d2 «tu leggi libri» · d3 «io scrivo testi». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "6",
+            "10",
+            "9",
+            "3",
+            "8",
+            "7"
+        ],
+        "soluzioni": [
+            "7"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: io, leggo, libri, tu, leggi, scrivo, testi. I token totali sono 9, i distinti 7. Risultato: 7. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Per una regressione, i target veri sono [3, 5] e le previsioni [2, 7]. Calcolare il MSE. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "2.50",
+            "1.58",
+            "0.50",
+            "0.25",
+            "1.50",
+            "5.00"
+        ],
+        "soluzioni": [
+            "2.50"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: MSE = Σ(ŷᵢ−yᵢ)²/N. Errori: [-1, 2]; quadrati: [1, 4]. Somma = 5; dividi per N=2: 5/2 = 2.5000. Risultato: 2.50. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Classificazione binaria: il modello assegna probabilità p=0.2 alla classe 1, mentre y=0. Calcolare la binary cross-entropy. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.04",
+            "0.22",
+            "0.20",
+            "0.10",
+            "1.61",
+            "0.80"
+        ],
+        "soluzioni": [
+            "0.22"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: BCE = −[y ln(p)+(1−y)ln(1−p)]. Con y=0, rimane −ln(1−p) = −ln(0.8) = 0.2231. Risultato: 0.22. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Per una regressione, i target veri sono [2, 4, 6] e le previsioni [1, 5, 8]. Calcolare il MSE. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.41",
+            "0.67",
+            "0.44",
+            "6.00",
+            "1.33",
+            "2.00"
+        ],
+        "soluzioni": [
+            "2.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: MSE = Σ(ŷᵢ−yᵢ)²/N. Errori: [-1, 1, 2]; quadrati: [1, 1, 4]. Somma = 6; dividi per N=3: 6/3 = 2.0000. Risultato: 2.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "La classe vera è B. La softmax restituisce A=0.27, B=0.55, C=0.18. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.26",
+            "0.55",
+            "0.60",
+            "1.71",
+            "0.45",
+            "1.31"
+        ],
+        "soluzioni": [
+            "0.60"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.55) = 0.5978. Risultato: 0.60. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "In un corpus di 30 documenti, «modello» compare in 2 documenti e 2 volte nel documento d. Calcolare TF-IDF(modello, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "4.71",
+            "5.42",
+            "2.71",
+            "30.00",
+            "-5.42",
+            "2.35"
+        ],
+        "soluzioni": [
+            "5.42"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (2), df = documenti che contengono il termine (2), N = documenti totali (30), IDF = ln(N/df). IDF = ln(30/2) = 2.7081; TF-IDF = 2·2.7081 = 5.4161. Risultato: 5.42. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Classificazione binaria: il modello assegna probabilità p=0.7 alla classe 1, mentre y=1. Calcolare la binary cross-entropy. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.09",
+            "0.15",
+            "0.36",
+            "1.20",
+            "0.30",
+            "0.70"
+        ],
+        "soluzioni": [
+            "0.36"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: BCE = −[y ln(p)+(1−y)ln(1−p)]. Con y=1, rimane −ln(p) = −ln(0.7) = 0.3567. Risultato: 0.36. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "In un corpus di 20 documenti, «rete» compare in 4 documenti e 3 volte nel documento d. Calcolare TF-IDF(rete, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "4.83",
+            "4.61",
+            "15.00",
+            "-4.83",
+            "1.61",
+            "2.10"
+        ],
+        "soluzioni": [
+            "4.83"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (3), df = documenti che contengono il termine (4), N = documenti totali (20), IDF = ln(N/df). IDF = ln(20/4) = 1.6094; TF-IDF = 3·1.6094 = 4.8283. Risultato: 4.83. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 2 (fino a 2 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «la luna illumina il cielo sereno»? (Risultato intero.)",
+        "opzioni": [
+            "9",
+            "18",
+            "16",
+            "20",
+            "24",
+            "6"
+        ],
+        "soluzioni": [
+            "18"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=6, r=2. Somma dei contributi: 2 + 3 + 4 + 4 + 3 + 2 = 18. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 18. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "Un neurone lineare ha loss L=(wx+b−y)². Dati x=2, w=1, b=0, y=4, η=0.1, quanto vale w dopo un passo di gradient descent? Considerare il bias fisso. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "9.00",
+            "1.40",
+            "1.80",
+            "0.00",
+            "1.00",
+            "0.20"
+        ],
+        "soluzioni": [
+            "1.80"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: r = wx+b−y; ∂L/∂w = 2rx per la regola della catena; w_nuovo = w−η·∂L/∂w. r=1·2+(0)−(4)=-2; gradiente=2·(-2)·2=-8; aggiornamento=1−0.1·(-8)=1.8000. Risultato: 1.80. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Un MLP fully connected con bias ha architettura 4 → 3 → 2. Quanti parametri addestrabili contengono i layer lineari? (Risultato intero.)",
+        "opzioni": [
+            "9",
+            "27",
+            "15",
+            "18",
+            "5",
+            "23"
+        ],
+        "soluzioni": [
+            "23"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P_layer = m·n+n = (m+1)n, perché ogni neurone di uscita ha m pesi e un bias. (4+1)·3 + (3+1)·2 = 15 + 8 = 23. Le attivazioni standard non aggiungono parametri. Risultato: 23. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "Una testa di attenzione ha già calcolato i pesi softmax [0.25, 0.25, 0.5]. I value scalari sono [-2, 4, 1]. Quanto vale il nuovo valore di output? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.13",
+            "0.25",
+            "3.00",
+            "4.00",
+            "1.00",
+            "2.00"
+        ],
+        "soluzioni": [
+            "1.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: output = Σ αᵢvᵢ, cioè somma pesata dei value. 0.25·(-2) + 0.25·(4) + 0.5·(1) = 1.0000. Non si applica una seconda softmax: i pesi sono già normalizzati. Risultato: 1.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Un neurone lineare ha loss L=(wx+b−y)². Dati x=1, w=-2, b=1, y=0, η=0.2, quanto vale w dopo un passo di gradient descent? Considerare il bias fisso. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.00",
+            "-1.60",
+            "-1.80",
+            "1.00",
+            "-2.00",
+            "-2.40"
+        ],
+        "soluzioni": [
+            "-1.60"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: r = wx+b−y; ∂L/∂w = 2rx per la regola della catena; w_nuovo = w−η·∂L/∂w. r=-2·1+(1)−(0)=-1; gradiente=2·(-1)·1=-2; aggiornamento=-2−0.2·(-2)=-1.6000. Risultato: -1.60. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 20 token e nessun padding. Quanti pesi di attenzione sono nulli per la maschera causale nella matrice 20 × 20 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "191",
+            "20",
+            "380",
+            "400",
+            "210",
+            "190"
+        ],
+        "soluzioni": [
+            "190"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 20·21/2 = 210. Formula per quelli mascherati: n² − n(n+1)/2 = 400 − 210 = 190. Risultato: 190. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (2, -1, 2) e b = (1, 2, 2). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.56",
+            "0.67",
+            "0.44",
+            "0.54",
+            "0.24",
+            "0.34"
+        ],
+        "soluzioni": [
+            "0.44"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (2·1) + (-1·2) + (2·2) = 4. Le norme sono radici delle somme dei quadrati: ||a|| = 3.0000, ||b|| = 3.0000. Quindi 4/(3.0000·3.0000) = 0.4444. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.44. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (2))² + 0.5. Partendo da w = 5, si esegue un passo di gradient descent con learning rate η = 0.1. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "5.60",
+            "4.70",
+            "4.40",
+            "-1.00",
+            "2.00",
+            "5.00"
+        ],
+        "soluzioni": [
+            "4.40"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(5.000 − (2)) = 6.000; w = 5.000 − 0.1·(6.000) = 4.400. Risultato: 4.40. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 3 (fino a 3 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «oggi piove»? (Risultato intero.)",
+        "opzioni": [
+            "6",
+            "0",
+            "2",
+            "4",
+            "12",
+            "1"
+        ],
+        "soluzioni": [
+            "2"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=2, r=3. Somma dei contributi: 1 + 1 = 2. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 2. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "In un corpus di 24 documenti, «rete» compare in 6 documenti e 2 volte nel documento d. Calcolare TF-IDF(rete, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-2.77",
+            "2.77",
+            "3.39",
+            "1.39",
+            "1.20",
+            "8.00"
+        ],
+        "soluzioni": [
+            "2.77"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (2), df = documenti che contengono il termine (6), N = documenti totali (24), IDF = ln(N/df). IDF = ln(24/6) = 1.3863; TF-IDF = 2·1.3863 = 2.7726. Risultato: 2.77. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "In un corpus di 16 documenti, «sole» compare in 8 documenti e 1 volte nel documento d. Calcolare TF-IDF(sole, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.00",
+            "1.69",
+            "0.30",
+            "-0.69",
+            "2.00",
+            "0.69"
+        ],
+        "soluzioni": [
+            "0.69"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (1), df = documenti che contengono il termine (8), N = documenti totali (16), IDF = ln(N/df). IDF = ln(16/8) = 0.6931; TF-IDF = 1·0.6931 = 0.6931. Risultato: 0.69. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Un language model assegna ai token corretti successivi le probabilità [0.5, 0.25]. Calcolare la perplexity su questi token. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.04",
+            "3.00",
+            "8.00",
+            "2.83",
+            "0.38",
+            "1.33"
+        ],
+        "soluzioni": [
+            "2.83"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: PP = exp(−Σ ln(pᵢ)/N), dove N=2 è il numero di token valutati. Loss media = −(ln(0.5) + ln(0.25))/2 = 1.0397. Poi exp(1.0397) = 2.8284. Risultato: 2.83. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Corpus: d1 «un cane felice» · d2 «un gatto felice» · d3 «un cane stanco». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "4",
+            "7",
+            "5",
+            "6",
+            "3",
+            "9"
+        ],
+        "soluzioni": [
+            "5"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: un, cane, felice, gatto, stanco. I token totali sono 9, i distinti 5. Risultato: 5. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (3))² + 0.5. Partendo da w = 1, si esegue un passo di gradient descent con learning rate η = 0.2. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.80",
+            "5.00",
+            "3.00",
+            "1.00",
+            "0.20",
+            "1.40"
+        ],
+        "soluzioni": [
+            "1.80"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(1.000 − (3)) = -4.000; w = 1.000 − 0.2·(-4.000) = 1.800. Risultato: 1.80. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Corpus: d1 «il sole splende» · d2 «il sole tramonta» · d3 «la luna splende». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "7",
+            "5",
+            "6",
+            "9",
+            "8",
+            "3"
+        ],
+        "soluzioni": [
+            "6"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: il, sole, splende, tramonta, la, luna. I token totali sono 9, i distinti 6. Risultato: 6. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Una rete restituisce i logit A=2, B=1, C=0. Quanto vale la probabilità della classe A dopo softmax? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.24",
+            "0.09",
+            "0.33",
+            "0.57",
+            "0.88",
+            "0.67"
+        ],
+        "soluzioni": [
+            "0.67"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: pₖ = e^(zₖ)/Σⱼe^(zⱼ). Esponenziali: 7.3891, 2.7183, 1.0000; somma = 11.1073. Per A: 7.3891/11.1073 = 0.6652. Risultato: 0.67. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "Corpus: d1 «il cane corre» · d2 «il gatto corre» · d3 «il cane dorme». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "7",
+            "6",
+            "4",
+            "5",
+            "9",
+            "3"
+        ],
+        "soluzioni": [
+            "5"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: il, cane, corre, gatto, dorme. I token totali sono 9, i distinti 5. Risultato: 5. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Classificazione binaria: il modello assegna probabilità p=0.15 alla classe 1, mentre y=1. Calcolare la binary cross-entropy. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.16",
+            "0.82",
+            "1.90",
+            "0.15",
+            "0.72",
+            "0.85"
+        ],
+        "soluzioni": [
+            "1.90"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: BCE = −[y ln(p)+(1−y)ln(1−p)]. Con y=1, rimane −ln(p) = −ln(0.15) = 1.8971. Risultato: 1.90. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 7 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 7 × 7 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "29",
+            "28",
+            "21",
+            "49",
+            "7",
+            "42"
+        ],
+        "soluzioni": [
+            "28"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 7·8/2 = 28. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 28. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Una testa di attenzione ha già calcolato i pesi softmax [0.2, 0.3, 0.5]. I value scalari sono [1, 3, 5]. Quanto vale il nuovo valore di output? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.00",
+            "5.00",
+            "9.00",
+            "3.60",
+            "3.00",
+            "2.40"
+        ],
+        "soluzioni": [
+            "3.60"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: output = Σ αᵢvᵢ, cioè somma pesata dei value. 0.2·(1) + 0.3·(3) + 0.5·(5) = 3.6000. Non si applica una seconda softmax: i pesi sono già normalizzati. Risultato: 3.60. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 1 (fino a 1 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «il cane corre nel parco verde»? (Risultato intero.)",
+        "opzioni": [
+            "10",
+            "11",
+            "12",
+            "8",
+            "6",
+            "5"
+        ],
+        "soluzioni": [
+            "10"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=6, r=1. Somma dei contributi: 1 + 2 + 2 + 2 + 2 + 1 = 10. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 1 (fino a 1 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «il treno parte presto domani mattina»? (Risultato intero.)",
+        "opzioni": [
+            "8",
+            "6",
+            "12",
+            "5",
+            "10",
+            "11"
+        ],
+        "soluzioni": [
+            "10"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=6, r=1. Somma dei contributi: 1 + 2 + 2 + 2 + 2 + 1 = 10. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (1, 1) e b = (3, 3). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-1.00",
+            "0.00",
+            "0.90",
+            "1.00",
+            "0.80",
+            "0.70"
+        ],
+        "soluzioni": [
+            "1.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (1·3) + (1·3) = 6. Le norme sono radici delle somme dei quadrati: ||a|| = 1.4142, ||b|| = 4.2426. Quindi 6/(1.4142·4.2426) = 1.0000. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 1.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "La classe vera è C. La softmax restituisce A=0.21, B=0.14, C=0.65. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.35",
+            "1.56",
+            "0.65",
+            "0.19",
+            "1.97",
+            "0.43"
+        ],
+        "soluzioni": [
+            "0.43"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.65) = 0.4308. Risultato: 0.43. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 1 (fino a 1 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «oggi il sole splende»? (Risultato intero.)",
+        "opzioni": [
+            "7",
+            "4",
+            "9",
+            "8",
+            "6",
+            "3"
+        ],
+        "soluzioni": [
+            "6"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=4, r=1. Somma dei contributi: 1 + 2 + 2 + 1 = 6. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 6. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "Il training set contiene 120 esempi. Con batch size 16, 3 epoche e nessun ultimo batch scartato, quanti aggiornamenti dei pesi vengono effettuati se si usa un passo per batch? (Risultato intero.)",
+        "opzioni": [
+            "24",
+            "21",
+            "48",
+            "360",
+            "8",
+            "27"
+        ],
+        "soluzioni": [
+            "24"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: aggiornamenti = epoche·ceil(N/B). ceil arrotonda all’intero superiore, perché anche un batch incompleto viene usato. ceil(120/16) = 8; 3·8 = 24. Risultato: 24. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Un language model assegna ai token corretti successivi le probabilità [0.25, 0.25, 0.25]. Calcolare la perplexity su questi token. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.33",
+            "64.00",
+            "4.00",
+            "1.39",
+            "4.13",
+            "0.25"
+        ],
+        "soluzioni": [
+            "4.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: PP = exp(−Σ ln(pᵢ)/N), dove N=3 è il numero di token valutati. Loss media = −(ln(0.25) + ln(0.25) + ln(0.25))/3 = 1.3863. Poi exp(1.3863) = 4.0000. Risultato: 4.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 1 (fino a 1 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «la rete neurale apprende dai dati»? (Risultato intero.)",
+        "opzioni": [
+            "6",
+            "5",
+            "12",
+            "8",
+            "11",
+            "10"
+        ],
+        "soluzioni": [
+            "10"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=6, r=1. Somma dei contributi: 1 + 2 + 2 + 2 + 2 + 1 = 10. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 1 (fino a 1 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «la pizza era molto buona»? (Risultato intero.)",
+        "opzioni": [
+            "5",
+            "4",
+            "9",
+            "8",
+            "10",
+            "6"
+        ],
+        "soluzioni": [
+            "8"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=5, r=1. Somma dei contributi: 1 + 2 + 2 + 2 + 1 = 8. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 8. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 8 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 8 × 8 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "64",
+            "8",
+            "37",
+            "36",
+            "28",
+            "56"
+        ],
+        "soluzioni": [
+            "36"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 8·9/2 = 36. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 36. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Corpus: d1 «la rete apprende» · d2 «la rete predice» · d3 «il modello apprende». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "6",
+            "5",
+            "7",
+            "8",
+            "3",
+            "9"
+        ],
+        "soluzioni": [
+            "6"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: la, rete, apprende, predice, il, modello. I token totali sono 9, i distinti 6. Risultato: 6. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Una rete restituisce i logit A=-1, B=0, C=1. Quanto vale la probabilità della classe C dopo softmax? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.73",
+            "0.33",
+            "0.24",
+            "0.09",
+            "0.67",
+            "0.57"
+        ],
+        "soluzioni": [
+            "0.67"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: pₖ = e^(zₖ)/Σⱼe^(zⱼ). Esponenziali: 0.3679, 1.0000, 2.7183; somma = 4.0862. Per C: 2.7183/4.0862 = 0.6652. Risultato: 0.67. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3.)"
+    },
+    {
+        "domanda": "La classe vera è B. La softmax restituisce A=0.36, B=0.4, C=0.24. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.60",
+            "0.51",
+            "0.92",
+            "1.02",
+            "0.40",
+            "1.43"
+        ],
+        "soluzioni": [
+            "0.92"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.4) = 0.9163. Risultato: 0.92. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (2, 1, 0) e b = (1, 0, 2). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.45",
+            "0.30",
+            "0.60",
+            "0.20",
+            "0.40",
+            "0.50"
+        ],
+        "soluzioni": [
+            "0.40"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (2·1) + (1·0) + (0·2) = 2. Le norme sono radici delle somme dei quadrati: ||a|| = 2.2361, ||b|| = 2.2361. Quindi 2/(2.2361·2.2361) = 0.4000. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.40. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 6 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 6 × 6 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "6",
+            "30",
+            "21",
+            "22",
+            "15",
+            "36"
+        ],
+        "soluzioni": [
+            "21"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 6·7/2 = 21. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 21. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "In un corpus di 10 documenti, «modello» compare in 5 documenti e 2 volte nel documento d. Calcolare TF-IDF(modello, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "4.00",
+            "0.60",
+            "0.69",
+            "2.69",
+            "-1.39",
+            "1.39"
+        ],
+        "soluzioni": [
+            "1.39"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (2), df = documenti che contengono il termine (5), N = documenti totali (10), IDF = ln(N/df). IDF = ln(10/5) = 0.6931; TF-IDF = 2·0.6931 = 1.3863. Risultato: 1.39. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (1, -1) e b = (2, 2). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.00",
+            "-0.10",
+            "-0.20",
+            "0.10",
+            "0.00",
+            "0.13"
+        ],
+        "soluzioni": [
+            "0.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (1·2) + (-1·2) = 0. Le norme sono radici delle somme dei quadrati: ||a|| = 1.4142, ||b|| = 2.8284. Quindi 0/(1.4142·2.8284) = 0.0000. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 12 token e nessun padding. Quanti pesi di attenzione sono nulli per la maschera causale nella matrice 12 × 12 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "67",
+            "132",
+            "12",
+            "78",
+            "144",
+            "66"
+        ],
+        "soluzioni": [
+            "66"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 12·13/2 = 78. Formula per quelli mascherati: n² − n(n+1)/2 = 144 − 78 = 66. Risultato: 66. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 4 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 4 × 4 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "12",
+            "4",
+            "11",
+            "16",
+            "10",
+            "6"
+        ],
+        "soluzioni": [
+            "10"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 4·5/2 = 10. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 2 (fino a 2 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «la rete trasforma il testo in numeri»? (Risultato intero.)",
+        "opzioni": [
+            "11",
+            "7",
+            "24",
+            "28",
+            "22",
+            "20"
+        ],
+        "soluzioni": [
+            "22"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=7, r=2. Somma dei contributi: 2 + 3 + 4 + 4 + 4 + 3 + 2 = 22. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 22. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 3 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 3 × 3 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "9",
+            "3",
+            "7",
+            "8",
+            "10",
+            "6"
+        ],
+        "soluzioni": [
+            "6"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 3·4/2 = 6. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 6. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Un MLP fully connected con bias ha architettura 5 → 4 → 1. Quanti parametri addestrabili contengono i layer lineari? (Risultato intero.)",
+        "opzioni": [
+            "10",
+            "30",
+            "5",
+            "34",
+            "29",
+            "24"
+        ],
+        "soluzioni": [
+            "29"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P_layer = m·n+n = (m+1)n, perché ogni neurone di uscita ha m pesi e un bias. (5+1)·4 + (4+1)·1 = 24 + 5 = 29. Le attivazioni standard non aggiungono parametri. Risultato: 29. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    },
+    {
+        "domanda": "In un corpus di 8 documenti, «gatto» compare in 2 documenti e 3 volte nel documento d. Calcolare TF-IDF(gatto, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "4.16",
+            "1.81",
+            "4.39",
+            "12.00",
+            "1.39",
+            "-4.16"
+        ],
+        "soluzioni": [
+            "4.16"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (3), df = documenti che contengono il termine (2), N = documenti totali (8), IDF = ln(N/df). IDF = ln(8/2) = 1.3863; TF-IDF = 3·1.3863 = 4.1589. Risultato: 4.16. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (-3))² + 0.5. Partendo da w = -1, si esegue un passo di gradient descent con learning rate η = 0.2. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-1.00",
+            "-1.80",
+            "-0.20",
+            "-1.40",
+            "-3.00",
+            "-5.00"
+        ],
+        "soluzioni": [
+            "-1.80"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(-1.000 − (-3)) = 4.000; w = -1.000 − 0.2·(4.000) = -1.800. Risultato: -1.80. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (1))² + 0.5. Partendo da w = -2, si esegue un passo di gradient descent con learning rate η = 0.05. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-1.85",
+            "-2.30",
+            "1.00",
+            "-2.00",
+            "-1.70",
+            "4.00"
+        ],
+        "soluzioni": [
+            "-1.70"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(-2.000 − (1)) = -6.000; w = -2.000 − 0.05·(-6.000) = -1.700. Risultato: -1.70. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Una tabella di embedding ha vocabolario di 150 token e dimensione 8. Quanti parametri contiene la sola tabella (senza bias)? (Risultato intero.)",
+        "opzioni": [
+            "150",
+            "1208",
+            "1350",
+            "1200",
+            "158",
+            "8"
+        ],
+        "soluzioni": [
+            "1200"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P = V·d, dove V è il numero di righe (token) e d il numero di componenti per vettore. Ogni token possiede un vettore distinto nella tabella: 150·8 = 1200. Non si aggiunge un bias. Risultato: 1200. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "In un corpus di 6 documenti, «rete» compare in 2 documenti e 2 volte nel documento d. Calcolare TF-IDF(rete, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-2.20",
+            "3.10",
+            "1.10",
+            "6.00",
+            "0.95",
+            "2.20"
+        ],
+        "soluzioni": [
+            "2.20"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (2), df = documenti che contengono il termine (2), N = documenti totali (6), IDF = ln(N/df). IDF = ln(6/2) = 1.0986; TF-IDF = 2·1.0986 = 2.1972. Risultato: 2.20. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (3, 4) e b = (4, 3). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.86",
+            "0.56",
+            "0.96",
+            "0.04",
+            "0.66",
+            "0.76"
+        ],
+        "soluzioni": [
+            "0.96"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (3·4) + (4·3) = 24. Le norme sono radici delle somme dei quadrati: ||a|| = 5.0000, ||b|| = 5.0000. Quindi 24/(5.0000·5.0000) = 0.9600. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.96. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "Per una regressione, i target veri sono [4, 8, 2] e le previsioni [5, 4, 2]. Calcolare il MSE. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-1.00",
+            "17.00",
+            "1.00",
+            "5.67",
+            "2.38",
+            "1.67"
+        ],
+        "soluzioni": [
+            "5.67"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: MSE = Σ(ŷᵢ−yᵢ)²/N. Errori: [1, -4, 0]; quadrati: [1, 16, 0]. Somma = 17; dividi per N=3: 17/3 = 5.6667. Risultato: 5.67. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Classificazione binaria: il modello assegna probabilità p=0.8 alla classe 1, mentre y=0. Calcolare la binary cross-entropy. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.20",
+            "0.22",
+            "0.64",
+            "1.61",
+            "0.80",
+            "0.70"
+        ],
+        "soluzioni": [
+            "1.61"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: BCE = −[y ln(p)+(1−y)ln(1−p)]. Con y=0, rimane −ln(1−p) = −ln(0.2) = 1.6094. Risultato: 1.61. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 9 token e nessun padding. Quanti pesi di attenzione sono non nulli dopo softmax (logit finiti) nella matrice 9 × 9 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "45",
+            "36",
+            "46",
+            "81",
+            "72",
+            "9"
+        ],
+        "soluzioni": [
+            "45"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 9·10/2 = 45. Questi pesi sono positivi dopo softmax; i pesi relativi ai token futuri sono zero. Risultato: 45. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "In un corpus di 18 documenti, «sole» compare in 6 documenti e 3 volte nel documento d. Calcolare TF-IDF(sole, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.10",
+            "9.00",
+            "-3.30",
+            "3.30",
+            "4.10",
+            "1.43"
+        ],
+        "soluzioni": [
+            "3.30"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (3), df = documenti che contengono il termine (6), N = documenti totali (18), IDF = ln(N/df). IDF = ln(18/6) = 1.0986; TF-IDF = 3·1.0986 = 3.2958. Risultato: 3.30. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Una tabella di embedding ha vocabolario di 500 token e dimensione 32. Quanti parametri contiene la sola tabella (senza bias)? (Risultato intero.)",
+        "opzioni": [
+            "16000",
+            "532",
+            "500",
+            "32",
+            "16500",
+            "16032"
+        ],
+        "soluzioni": [
+            "16000"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P = V·d, dove V è il numero di righe (token) e d il numero di componenti per vettore. Ogni token possiede un vettore distinto nella tabella: 500·32 = 16000. Non si aggiunge un bias. Risultato: 16000. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 2 (fino a 2 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «il piccolo gatto dorme vicino alla finestra»? (Risultato intero.)",
+        "opzioni": [
+            "22",
+            "28",
+            "11",
+            "7",
+            "20",
+            "24"
+        ],
+        "soluzioni": [
+            "22"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=7, r=2. Somma dei contributi: 2 + 3 + 4 + 4 + 4 + 3 + 2 = 22. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 22. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 15 token e nessun padding. Quanti pesi di attenzione sono nulli per la maschera causale nella matrice 15 × 15 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "105",
+            "225",
+            "15",
+            "106",
+            "120",
+            "210"
+        ],
+        "soluzioni": [
+            "105"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 15·16/2 = 120. Formula per quelli mascherati: n² − n(n+1)/2 = 225 − 120 = 105. Risultato: 105. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Corpus: d1 «oggi piove molto» · d2 «domani piove poco» · d3 «oggi non piove». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "6",
+            "7",
+            "9",
+            "3",
+            "8",
+            "5"
+        ],
+        "soluzioni": [
+            "6"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: oggi, piove, molto, domani, poco, non. I token totali sono 9, i distinti 6. Risultato: 6. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Corpus: d1 «il treno parte» · d2 «il bus parte» · d3 «il treno arriva» · d4 «il bus arriva». Con tokenizzazione basata sugli spazi, quanti token totali (occorrenze, non tipi distinti) contiene il corpus? (Risultato intero.)",
+        "opzioni": [
+            "14",
+            "5",
+            "4",
+            "13",
+            "12",
+            "11"
+        ],
+        "soluzioni": [
+            "12"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: N = somma del numero di token di ogni documento, incluse le ripetizioni. 3 + 3 + 3 + 3 = 12. I token totali sono 12, i distinti 5. Risultato: 12. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "In un GPT, una sequenza ha 16 token e nessun padding. Quanti pesi di attenzione sono nulli per la maschera causale nella matrice 16 × 16 di una testa? (Risultato intero.)",
+        "opzioni": [
+            "136",
+            "240",
+            "256",
+            "16",
+            "120",
+            "121"
+        ],
+        "soluzioni": [
+            "120"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: il token in posizione i (da 1 a n) vede sé stesso e i precedenti, quindi i pesi ammessi. N_ammessi = 1+2+…+n = n(n+1)/2 = 16·17/2 = 136. Formula per quelli mascherati: n² − n(n+1)/2 = 256 − 136 = 120. Risultato: 120. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 14; prova_3_alf.pdf, quesito 9.)"
+    },
+    {
+        "domanda": "Per una regressione, i target veri sono [1, 2, 3] e le previsioni [2, 2, 1]. Calcolare il MSE. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.00",
+            "1.67",
+            "0.11",
+            "5.00",
+            "1.29",
+            "-0.33"
+        ],
+        "soluzioni": [
+            "1.67"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: MSE = Σ(ŷᵢ−yᵢ)²/N. Errori: [1, 0, -2]; quadrati: [1, 0, 4]. Somma = 5; dividi per N=3: 5/3 = 1.6667. Risultato: 1.67. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "La classe vera è A. La softmax restituisce A=0.8, B=0.12, C=0.08. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.20",
+            "0.22",
+            "2.12",
+            "0.80",
+            "0.10",
+            "2.53"
+        ],
+        "soluzioni": [
+            "0.22"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.8) = 0.2231. Risultato: 0.22. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Corpus: d1 «pizza buona pizza» · d2 «pasta buona» · d3 «pizza fredda». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "7",
+            "6",
+            "3",
+            "4",
+            "8",
+            "5"
+        ],
+        "soluzioni": [
+            "4"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: pizza, buona, pasta, fredda. I token totali sono 7, i distinti 4. Risultato: 4. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Un neurone lineare ha loss L=(wx+b−y)². Dati x=3, w=1, b=0, y=1, η=0.1, quanto vale w dopo un passo di gradient descent? Considerare il bias fisso. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-11.00",
+            "2.20",
+            "0.40",
+            "1.00",
+            "0.60",
+            "-0.20"
+        ],
+        "soluzioni": [
+            "-0.20"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: r = wx+b−y; ∂L/∂w = 2rx per la regola della catena; w_nuovo = w−η·∂L/∂w. r=1·3+(0)−(1)=2; gradiente=2·(2)·3=12; aggiornamento=1−0.1·(12)=-0.2000. Risultato: -0.20. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Un language model assegna ai token corretti successivi le probabilità [0.2, 0.1, 0.4]. Calcolare la perplexity su questi token. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "5.83",
+            "0.23",
+            "1.61",
+            "125.00",
+            "5.00",
+            "1.43"
+        ],
+        "soluzioni": [
+            "5.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: PP = exp(−Σ ln(pᵢ)/N), dove N=3 è il numero di token valutati. Loss media = −(ln(0.2) + ln(0.1) + ln(0.4))/3 = 1.6094. Poi exp(1.6094) = 5.0000. Risultato: 5.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 12.)"
+    },
+    {
+        "domanda": "La classe vera è A. La softmax restituisce A=0.7, B=0.18, C=0.12. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.15",
+            "0.36",
+            "2.12",
+            "0.70",
+            "1.71",
+            "0.30"
+        ],
+        "soluzioni": [
+            "0.36"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.7) = 0.3567. Risultato: 0.36. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Corpus: d1 «rosso verde blu» · d2 «verde giallo rosso» · d3 «blu viola verde». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "7",
+            "5",
+            "3",
+            "6",
+            "4",
+            "9"
+        ],
+        "soluzioni": [
+            "5"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: rosso, verde, blu, giallo, viola. I token totali sono 9, i distinti 5. Risultato: 5. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (2, 0) e b = (0, 3). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-0.10",
+            "0.00",
+            "0.13",
+            "-0.20",
+            "1.00",
+            "0.10"
+        ],
+        "soluzioni": [
+            "0.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (2·0) + (0·3) = 0. Le norme sono radici delle somme dei quadrati: ||a|| = 2.0000, ||b|| = 3.0000. Quindi 0/(2.0000·3.0000) = 0.0000. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: 0.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "La classe vera è A. La softmax restituisce A=0.9, B=0.06, C=0.04. Quanto vale la cross-entropy del singolo esempio? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "0.90",
+            "2.81",
+            "0.11",
+            "0.10",
+            "3.22",
+            "0.05"
+        ],
+        "soluzioni": [
+            "0.11"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: L = −Σ yₖ ln(pₖ) = −ln(p della classe vera). Con one-hot gli altri termini valgono zero. Si usa il logaritmo naturale: L = −ln(0.9) = 0.1054. Risultato: 0.11. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 3; prova_3_alf.pdf, quesito 4.)"
+    },
+    {
+        "domanda": "Corpus: d1 «a b a c» · d2 «b c d» · d3 «d e a». Con tokenizzazione basata sugli spazi, quanti token totali (occorrenze, non tipi distinti) contiene il corpus? (Risultato intero.)",
+        "opzioni": [
+            "11",
+            "9",
+            "3",
+            "12",
+            "5",
+            "10"
+        ],
+        "soluzioni": [
+            "10"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: N = somma del numero di token di ogni documento, incluse le ripetizioni. 4 + 3 + 3 = 10. I token totali sono 10, i distinti 5. Risultato: 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Corpus: d1 «mare blu calmo» · d2 «mare blu profondo» · d3 «cielo blu». Con tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+        "opzioni": [
+            "8",
+            "4",
+            "7",
+            "5",
+            "3",
+            "6"
+        ],
+        "soluzioni": [
+            "5"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: |V| = numero di token distinti, contando ogni parola una sola volta. Token distinti: mare, blu, calmo, profondo, cielo. I token totali sono 8, i distinti 5. Risultato: 5. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Una testa di attenzione ha già calcolato i pesi softmax [0.1, 0.2, 0.7]. I value scalari sono [4, 2, 1]. Quanto vale il nuovo valore di output? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.00",
+            "4.00",
+            "3.30",
+            "7.00",
+            "1.50",
+            "2.33"
+        ],
+        "soluzioni": [
+            "1.50"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: output = Σ αᵢvᵢ, cioè somma pesata dei value. 0.1·(4) + 0.2·(2) + 0.7·(1) = 1.5000. Non si applica una seconda softmax: i pesi sono già normalizzati. Risultato: 1.50. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 13.)"
+    },
+    {
+        "domanda": "Corpus: d1 «rete neurale profonda» · d2 «rete neurale semplice» · d3 «modello lineare» · d4 «modello neurale». Con tokenizzazione basata sugli spazi, quanti token totali (occorrenze, non tipi distinti) contiene il corpus? (Risultato intero.)",
+        "opzioni": [
+            "9",
+            "11",
+            "6",
+            "12",
+            "10",
+            "4"
+        ],
+        "soluzioni": [
+            "10"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Regola: N = somma del numero di token di ogni documento, incluse le ripetizioni. 3 + 3 + 2 + 2 = 10. I token totali sono 10, i distinti 6. Risultato: 10. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 8; prova_3_alf.pdf, quesito 5.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 3 (fino a 3 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «il modello predice il prossimo token»? (Risultato intero.)",
+        "opzioni": [
+            "26",
+            "12",
+            "6",
+            "36",
+            "22",
+            "24"
+        ],
+        "soluzioni": [
+            "24"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=6, r=3. Somma dei contributi: 3 + 4 + 5 + 5 + 4 + 3 = 24. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 24. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "Un neurone lineare ha loss L=(wx+b−y)². Dati x=2, w=3, b=1, y=5, η=0.1, quanto vale w dopo un passo di gradient descent? Considerare il bias fisso. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "1.00",
+            "3.00",
+            "2.20",
+            "2.60",
+            "-5.00",
+            "3.80"
+        ],
+        "soluzioni": [
+            "2.20"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: r = wx+b−y; ∂L/∂w = 2rx per la regola della catena; w_nuovo = w−η·∂L/∂w. r=3·2+(1)−(5)=2; gradiente=2·(2)·2=8; aggiornamento=3−0.1·(8)=2.2000. Risultato: 2.20. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4.)"
+    },
+    {
+        "domanda": "Word2Vec skip-gram con finestra 1 (fino a 1 token a sinistra e a destra, senza padding). Quante coppie ordinate (centro, contesto) si generano dalla frase «il gatto dorme sul divano»? (Risultato intero.)",
+        "opzioni": [
+            "10",
+            "6",
+            "8",
+            "5",
+            "9",
+            "4"
+        ],
+        "soluzioni": [
+            "8"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: per la posizione i (da 0 a n−1), coppie = min(r,i)+min(r,n−1−i), perché ai bordi mancano alcuni vicini. n=5, r=1. Somma dei contributi: 1 + 2 + 2 + 2 + 1 = 8. Le coppie sono ordinate: (a,b) e (b,a) contano separatamente. Risultato: 8. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 7.)"
+    },
+    {
+        "domanda": "In un corpus di 15 documenti, «gatto» compare in 5 documenti e 4 volte nel documento d. Calcolare TF-IDF(gatto, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "4.39",
+            "1.91",
+            "12.00",
+            "5.10",
+            "1.10",
+            "-4.39"
+        ],
+        "soluzioni": [
+            "4.39"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (4), df = documenti che contengono il termine (5), N = documenti totali (15), IDF = ln(N/df). IDF = ln(15/5) = 1.0986; TF-IDF = 4·1.0986 = 4.3944. Risultato: 4.39. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (5))² + 0.5. Partendo da w = 2, si esegue un passo di gradient descent con learning rate η = 0.15. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "2.90",
+            "2.45",
+            "8.00",
+            "1.10",
+            "2.00",
+            "5.00"
+        ],
+        "soluzioni": [
+            "2.90"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(2.000 − (5)) = -6.000; w = 2.000 − 0.15·(-6.000) = 2.900. Risultato: 2.90. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "Si vuole minimizzare L(w) = (w − (-1))² + 0.5. Partendo da w = 3, si eseguono 2 passi di gradient descent con learning rate η = 0.25. Quanto vale w alla fine? (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-1.00",
+            "0.00",
+            "2.00",
+            "-5.00",
+            "3.00",
+            "5.00"
+        ],
+        "soluzioni": [
+            "0.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: w_nuovo = w − η·L′(w), dove η è il learning rate. La derivata della loss è L′(w) = 2(w−c); la costante 0.5 scompare. passo 1: gradiente = 2·(3.000 − (-1)) = 8.000; w = 3.000 − 0.25·(8.000) = 1.000; passo 2: gradiente = 2·(1.000 − (-1)) = 4.000; w = 1.000 − 0.25·(4.000) = 0.000. Risultato: 0.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 4; prova_3_alf.pdf, quesito 1.)"
+    },
+    {
+        "domanda": "In un corpus di 9 documenti, «modello» compare in 3 documenti e 2 volte nel documento d. Calcolare TF-IDF(modello, d) usando logaritmo naturale, senza smoothing né normalizzazione. (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "3.10",
+            "0.95",
+            "1.10",
+            "6.00",
+            "-2.20",
+            "2.20"
+        ],
+        "soluzioni": [
+            "2.20"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: TF-IDF = TF·IDF, con TF = frequenza nel documento (2), df = documenti che contengono il termine (3), N = documenti totali (9), IDF = ln(N/df). IDF = ln(9/3) = 1.0986; TF-IDF = 2·1.0986 = 2.1972. Risultato: 2.20. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10; prova_3_alf.pdf, quesito 6.)"
+    },
+    {
+        "domanda": "Una tabella di embedding ha vocabolario di 100 token e dimensione 16. Quanti parametri contiene la sola tabella (senza bias)? (Risultato intero.)",
+        "opzioni": [
+            "100",
+            "1600",
+            "116",
+            "1616",
+            "1700",
+            "16"
+        ],
+        "soluzioni": [
+            "1600"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P = V·d, dove V è il numero di righe (token) e d il numero di componenti per vettore. Ogni token possiede un vettore distinto nella tabella: 100·16 = 1600. Non si aggiunge un bias. Risultato: 1600. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 10.)"
+    },
+    {
+        "domanda": "Il training set contiene 64 esempi. Con batch size 16, 4 epoche e nessun ultimo batch scartato, quanti aggiornamenti dei pesi vengono effettuati se si usa un passo per batch? (Risultato intero.)",
+        "opzioni": [
+            "20",
+            "16",
+            "17",
+            "4",
+            "64",
+            "256"
+        ],
+        "soluzioni": [
+            "16"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: aggiornamenti = epoche·ceil(N/B). ceil arrotonda all’intero superiore, perché anche un batch incompleto viene usato. ceil(64/16) = 4; 4·4 = 16. Risultato: 16. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 5.)"
+    },
+    {
+        "domanda": "Calcolare la similarità coseno tra gli embedding non nulli a = (1, 2) e b = (-1, -2). (Arrotondare a 2 decimali.)",
+        "opzioni": [
+            "-1.00",
+            "-0.90",
+            "-0.60",
+            "-0.70",
+            "1.00",
+            "-0.80"
+        ],
+        "soluzioni": [
+            "-1.00"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: cos(a,b) = (a·b)/(||a||·||b||). Il prodotto scalare somma i prodotti delle coordinate: (1·-1) + (2·-2) = -5. Le norme sono radici delle somme dei quadrati: ||a|| = 2.2361, ||b|| = 2.2361. Quindi -5/(2.2361·2.2361) = -1.0000. Non sottrarre da 1: qui si chiede la similarità, non la distanza. Risultato: -1.00. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 11; prova_3_alf.pdf, quesito 8.)"
+    },
+    {
+        "domanda": "Un MLP fully connected con bias ha architettura 10 → 8 → 3. Quanti parametri addestrabili contengono i layer lineari? (Risultato intero.)",
+        "opzioni": [
+            "104",
+            "11",
+            "115",
+            "88",
+            "21",
+            "125"
+        ],
+        "soluzioni": [
+            "115"
+        ],
+        "tipologia": "singola",
+        "spiegazione": "Formula: P_layer = m·n+n = (m+1)n, perché ogni neurone di uscita ha m pesi e un bias. (10+1)·8 + (8+1)·3 = 88 + 27 = 115. Le attivazioni standard non aggiungono parametri. Risultato: 115. (Fonte: ALF_terzo_parziale_dispensa.pdf, pag. 2.)"
+    }
+]
