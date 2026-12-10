@@ -1,0 +1,267 @@
+[
+  {
+    "domanda": "Si vuole minimizzare la loss L(w) = (w − 4)² + 2. Partendo da w = 0 si esegue un passo di gradient descent con learning rate η = 0.25. Di quanto diminuisce la loss dopo il passo? (Risultato intero.)",
+    "opzioni": [],
+    "soluzioni": [
+      "12"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "Gradiente: L'(w) = 2(w − 4), in w = 0 vale −8. Aggiornamento: w₁ = w₀ − η·L'(w₀) = 0 − 0.25·(−8) = 2. Loss prima: (0−4)² + 2 = 18. Loss dopo: (2−4)² + 2 = 6. Diminuzione: 18 − 6 = 12. Attenzione: 2 è il nuovo valore di w, non la diminuzione della loss."
+  },
+  {
+    "domanda": "Un training set contiene 60 000 esempi e si addestra con mini-batch da 100 esempi. In un'epoca i pesi della rete vengono aggiornati 600 volte.",
+    "soluzioni": [
+      true
+    ],
+    "tipologia": "vero_falso",
+    "spiegazione": "In un'epoca si vedono tutti gli esempi una volta; c'è un aggiornamento dei pesi per ogni mini-batch. Numero di aggiornamenti = 60 000 / 100 = 600. Vero."
+  },
+  {
+    "domanda": "Una rete per un problema con 4 classi, all'inizio dell'addestramento (pesi casuali), assegna circa la stessa probabilità a tutte le classi. Quale valore (circa) della loss di cross-entropy ci si aspetta su un esempio?",
+    "opzioni": [
+      "0.25",
+      "1.39",
+      "4.00",
+      "0",
+      "2.30",
+      "0.69"
+    ],
+    "soluzioni": [
+      "1.39"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Con probabilità uniforme la classe corretta riceve p = 1/4. Cross-entropy = −ln(p) = −ln(1/4) = ln 4 ≈ 1.386 ≈ 1.39. 0.25 è la probabilità, non la loss; 2.30 = ln 10 (10 classi); 0.69 = ln 2 (2 classi)."
+  },
+  {
+    "domanda": "Corpus di 4 documenti — d1: «domani pioggia al nord»; d2: «pioggia pioggia e ancora pioggia»; d3: «sole al sud»; d4: «vento forte al centro». Calcolare il TF-IDF della parola «pioggia» nel documento d2 (TF = numero di occorrenze; IDF come nelle slide, con logaritmo naturale e senza smoothing). (Arrotondare a 2 decimali.)",
+    "opzioni": [],
+    "soluzioni": [
+      "2.08"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "TF = occorrenze di «pioggia» in d2 = 3. DF = documenti che contengono «pioggia» = 2 (d1 e d2). IDF = ln(N/DF) = ln(4/2) = ln 2 ≈ 0.6931. TF-IDF = 3 · 0.6931 = 2.079 ≈ 2.08. Errore tipico: contare DF = 1 o usare ln 4."
+  },
+  {
+    "domanda": "Corpus di 3 documenti — d1: «la luna splende»; d2: «il sole splende forte»; d3: «la luna e il sole». Con una tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+    "opzioni": [],
+    "soluzioni": [
+      "7"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "Si elencano le parole senza ripetizioni: la, luna, splende (d1); il, sole, forte (nuove da d2); e (unica nuova da d3). Totale: 7 token distinti."
+  },
+  {
+    "domanda": "Nel boosting i modelli vengono addestrati in sequenza: ogni nuovo modello si concentra sugli errori commessi dai modelli precedenti.",
+    "soluzioni": [
+      true
+    ],
+    "tipologia": "vero_falso",
+    "spiegazione": "Vero. È la differenza chiave con il bagging/random forest: lì i modelli sono indipendenti e addestrati in parallelo su campioni bootstrap; nel boosting ogni modello corregge gli errori (o i residui) dell'insieme costruito fino a quel momento."
+  },
+  {
+    "domanda": "In uno spazio di embedding 3D: Italia = (2, 1, 1), Roma = (2, 4, 1), Francia = (5, 1, 2). Si calcola il vettore Roma − Italia + Francia e si cerca la parola più vicina (distanza euclidea) tra i candidati: Parigi = (5, 4, 1.9), Lione = (5, 3.3, 2), Marsiglia = (4.4, 4, 2.5), Madrid = (5.5, 4.6, 2), Roma = (2, 4, 1), Francia = (5, 1, 2). Quale parola si ottiene?",
+    "opzioni": [
+      "Parigi",
+      "Lione",
+      "Marsiglia",
+      "Madrid",
+      "Roma",
+      "Francia"
+    ],
+    "soluzioni": [
+      "Parigi"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Roma − Italia + Francia = (2−2+5, 4−1+1, 1−1+2) = (5, 4, 2). Distanze: Parigi √(0+0+0.01) = 0.10; Lione √(0+0.49+0) = 0.70; Marsiglia √(0.36+0+0.25) ≈ 0.78; Madrid √(0.25+0.36+0) ≈ 0.78; Roma ≈ 3.16; Francia = 3. La più vicina è Parigi."
+  },
+  {
+    "domanda": "Corpus (<s> e </s> marcano inizio e fine di ogni frase): «<s> io corro </s>», «<s> io corro </s>», «<s> io corro al parco </s>», «<s> tu corri </s>». Con un modello a bigrammi stimato su questo corpus, calcolare la probabilità della frase «<s> io corro </s>». (Arrotondare a 2 decimali.)",
+    "opzioni": [],
+    "soluzioni": [
+      "0.50",
+      "0.5"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "P = P(io|<s>)·P(corro|io)·P(</s>|corro). P(io|<s>) = C(<s> io)/C(<s>) = 3/4. P(corro|io) = 3/3 = 1. P(</s>|corro) = C(corro </s>)/C(corro) = 2/3 (la terza volta «corro» è seguito da «al»; «corri» è un'altra parola). P = 3/4 · 1 · 2/3 = 0.50."
+  },
+  {
+    "domanda": "In un layer di self-attention, ai 3 token di una frase sono associati questi vettori — Token 1: query (1, 2), key (1, 0), value (3, 3); Token 2: query (1, −2), key (0, 1), value (0, 1); Token 3: query (0, 1), key (2, 2), value (1, 0). Per calcolare la propria nuova rappresentazione, che cosa userà soprattutto il token 1?",
+    "opzioni": [
+      "la value del token 1",
+      "la value del token 2",
+      "la key del token 3",
+      "la query del token 3",
+      "la value del token 3",
+      "la key del token 1"
+    ],
+    "soluzioni": [
+      "la value del token 3"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Si usa la query del token 1, q₁ = (1, 2), e si fa il prodotto scalare con tutte le key: k₁ → 1·1+2·0 = 1; k₂ → 1·0+2·1 = 2; k₃ → 1·2+2·2 = 6. Il punteggio più alto (e quindi il peso softmax più grande) è per il token 3. L'output è la somma pesata delle VALUE, quindi pesa soprattutto la value del token 3. Le key servono solo a calcolare i pesi, non vengono sommate."
+  },
+  {
+    "domanda": "Quale architettura usano gli LLM generativi come GPT, Llama o i modelli dietro ChatGPT?",
+    "opzioni": [
+      "Encoder-only, come BERT",
+      "Decoder-only, con maschera causale",
+      "Encoder-decoder, come il transformer del 2017",
+      "Encoder-only, senza self-attention",
+      "Nessun transformer: modelli a bigrammi",
+      "Encoder-decoder, senza maschera causale"
+    ],
+    "soluzioni": [
+      "Decoder-only, con maschera causale"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "GPT, Llama e simili sono transformer decoder-only: generano un token alla volta e la maschera causale impedisce a ogni token di guardare quelli futuri. BERT è encoder-only (attenzione bidirezionale, adatto a comprendere/classificare); l'encoder-decoder del 2017 era pensato per la traduzione."
+  },
+  {
+    "domanda": "Che cosa distingue un agente da una semplice chat con un LLM?",
+    "opzioni": [
+      "Usa sempre un modello con più parametri",
+      "Non usa un LLM, ma solo regole scritte a mano",
+      "Lavora in un ciclo: usa strumenti, osserva i risultati e decide il passo successivo",
+      "Aggiorna i propri pesi a ogni domanda",
+      "Risponde con una sola chiamata, senza strumenti",
+      "Usa una temperatura più alta"
+    ],
+    "soluzioni": [
+      "Lavora in un ciclo: usa strumenti, osserva i risultati e decide il passo successivo"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Un agente è un LLM inserito in un ciclo: decide un'azione (es. chiamare uno strumento), il programma la esegue, il risultato torna nel contesto e il modello decide il passo successivo, fino al completamento. Non dipende dalla dimensione del modello né dalla temperatura, e i pesi non cambiano durante l'uso."
+  },
+  {
+    "domanda": "Si vuole minimizzare la loss L(w) = (w − 3)² + 1. Partendo da w = 1 si esegue un passo di gradient descent con learning rate η = 0.25. Di quanto diminuisce la loss dopo il passo? (Risultato intero.)",
+    "opzioni": [],
+    "soluzioni": [
+      "3"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "Gradiente: L'(w) = 2(w − 3), in w = 1 vale −4. Aggiornamento: w₁ = 1 − 0.25·(−4) = 2. Loss prima: (1−3)² + 1 = 5. Loss dopo: (2−3)² + 1 = 2. Diminuzione: 5 − 2 = 3. Attenzione: 2 è il nuovo w (e anche la nuova loss), non la diminuzione."
+  },
+  {
+    "domanda": "Un training set contiene 48 000 esempi e si addestra con mini-batch da 64 esempi. In un'epoca i pesi della rete vengono aggiornati 64 volte.",
+    "soluzioni": [
+      false
+    ],
+    "tipologia": "vero_falso",
+    "spiegazione": "Un aggiornamento per mini-batch: 48 000 / 64 = 750 aggiornamenti per epoca, non 64 (64 è la dimensione del batch). Falso."
+  },
+  {
+    "domanda": "Una rete per un problema con 5 classi, all'inizio dell'addestramento (pesi casuali), assegna circa la stessa probabilità a tutte le classi. Quale valore (circa) della loss di cross-entropy ci si aspetta su un esempio?",
+    "opzioni": [
+      "0.20",
+      "5.00",
+      "0",
+      "1.61",
+      "2.30",
+      "0.69"
+    ],
+    "soluzioni": [
+      "1.61"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Probabilità uniforme: la classe corretta riceve p = 1/5. Cross-entropy = −ln(1/5) = ln 5 ≈ 1.609 ≈ 1.61. 0.20 è la probabilità, non la loss; 2.30 = ln 10; 0.69 = ln 2."
+  },
+  {
+    "domanda": "Corpus di 4 documenti — d1: «la partita finisce senza gol»; d2: «gol su rigore e gol di testa»; d3: «il governo approva la legge»; d4: «la legge sul calcio». Calcolare il TF-IDF della parola «gol» nel documento d2 (TF = numero di occorrenze; IDF come nelle slide, con logaritmo naturale e senza smoothing). (Arrotondare a 2 decimali.)",
+    "opzioni": [],
+    "soluzioni": [
+      "1.39"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "TF = occorrenze di «gol» in d2 = 2. DF = documenti che contengono «gol» = 2 (d1 e d2). IDF = ln(4/2) = ln 2 ≈ 0.6931. TF-IDF = 2 · 0.6931 = 1.386 ≈ 1.39."
+  },
+  {
+    "domanda": "Corpus di 3 documenti — d1: «il gatto dorme»; d2: «il cane dorme sul divano»; d3: «un gatto sul tetto». Con una tokenizzazione basata sugli spazi, quanti token distinti contiene il vocabolario? (Risultato intero.)",
+    "opzioni": [],
+    "soluzioni": [
+      "8"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "Parole senza ripetizioni: il, gatto, dorme (d1); cane, sul, divano (nuove da d2); un, tetto (nuove da d3). Totale: 8 token distinti."
+  },
+  {
+    "domanda": "In una random forest ogni albero viene addestrato su un campione bootstrap del training set (estratto con reinserimento) e la previsione finale si ottiene combinando le previsioni di tutti gli alberi (voto di maggioranza o media).",
+    "soluzioni": [
+      true
+    ],
+    "tipologia": "vero_falso",
+    "spiegazione": "Vero: è il bagging applicato agli alberi (in più la random forest sceglie a caso un sottoinsieme di feature a ogni split). Classificazione → voto di maggioranza; regressione → media. Gli alberi sono indipendenti, a differenza del boosting."
+  },
+  {
+    "domanda": "In uno spazio di embedding 3D: uomo = (1, 1, 2), re = (1, 4, 2), donna = (4, 1, 3). Si calcola il vettore re − uomo + donna e si cerca la parola più vicina (distanza euclidea) tra i candidati: sovrana = (3.5, 4.5, 3), principessa = (4, 3.3, 3), imperatrice = (4.6, 4, 3.5), regina = (4, 4, 3.1), re = (1, 4, 2), donna = (4, 1, 3). Quale parola si ottiene?",
+    "opzioni": [
+      "sovrana",
+      "principessa",
+      "imperatrice",
+      "regina",
+      "re",
+      "donna"
+    ],
+    "soluzioni": [
+      "regina"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "re − uomo + donna = (1−1+4, 4−1+1, 2−2+3) = (4, 4, 3). Distanze: regina √(0+0+0.01) = 0.10; principessa 0.70; sovrana √(0.25+0.25) ≈ 0.71; imperatrice √(0.36+0+0.25) ≈ 0.78; re ≈ 3.16; donna = 3. La più vicina è regina."
+  },
+  {
+    "domanda": "Corpus (<s> e </s> marcano inizio e fine di ogni frase): «<s> io leggo un libro </s>», «<s> io scrivo un libro </s>», «<s> tu leggi un giornale </s>», «<s> io leggo </s>». Con un modello a bigrammi stimato su questo corpus, calcolare la probabilità della frase «<s> io leggo </s>». (Arrotondare a 2 decimali.)",
+    "opzioni": [],
+    "soluzioni": [
+      "0.25"
+    ],
+    "tipologia": "aperta",
+    "spiegazione": "P = P(io|<s>)·P(leggo|io)·P(</s>|leggo). P(io|<s>) = 3/4. P(leggo|io) = C(io leggo)/C(io) = 2/3 (una volta c'è «io scrivo»). P(</s>|leggo) = C(leggo </s>)/C(leggo) = 1/2 («leggi» è un'altra parola). P = 3/4 · 2/3 · 1/2 = 0.25."
+  },
+  {
+    "domanda": "In un layer di self-attention, ai 3 token di una frase sono associati questi vettori — Token 1: query (1, −1), key (2, 2), value (0, 1); Token 2: query (0, 1), key (2, −1), value (4, 0); Token 3: query (2, 1), key (0, 1), value (1, 1). Per calcolare la propria nuova rappresentazione, che cosa userà soprattutto il token 3?",
+    "opzioni": [
+      "la value del token 2",
+      "la value del token 3",
+      "la value del token 1",
+      "la key del token 1",
+      "la query del token 1",
+      "la key del token 2"
+    ],
+    "soluzioni": [
+      "la value del token 1"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Si usa la query del token 3, q₃ = (2, 1), con tutte le key: k₁ → 2·2+1·2 = 6; k₂ → 2·2+1·(−1) = 3; k₃ → 2·0+1·1 = 1. Il punteggio massimo è col token 1, quindi l'output (somma pesata delle value) è dominato dalla value del token 1. Le key servono solo a calcolare i pesi."
+  },
+  {
+    "domanda": "Per quale compito è appropriato usare un modello encoder-only come BERT?",
+    "opzioni": [
+      "Generare testo token per token, come un chatbot",
+      "Fare da LLM conversazionale, come ChatGPT",
+      "Tradurre una frase generando il testo tradotto",
+      "Classificare un testo (es. recensione positiva o negativa)",
+      "Riassumere un documento generando un testo nuovo",
+      "Completare il codice scritto da uno sviluppatore"
+    ],
+    "soluzioni": [
+      "Classificare un testo (es. recensione positiva o negativa)"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Un encoder-only legge tutta la frase con attenzione bidirezionale e produce rappresentazioni contestuali: ottimo per comprensione (classificazione, sentiment, NER). Non ha un meccanismo di generazione autoregressiva, quindi chatbot, traduzione, riassunto generativo e completamento di codice richiedono decoder-only o encoder-decoder."
+  },
+  {
+    "domanda": "Un agente con tool calling riceve «Che tempo fa a Cagliari?» e produce {\"tool\": \"meteo\", \"args\": {\"citta\": \"Cagliari\"}}. Che cosa succede dopo?",
+    "opzioni": [
+      "Il modello esegue la funzione meteo dentro i propri pesi",
+      "Il tokenizer interpreta il JSON e risponde all'utente",
+      "L'utente esegue a mano la funzione e riscrive il prompt",
+      "Il reward model valuta la chiamata e aggiorna i pesi",
+      "Il programma attorno al modello esegue la funzione e rimette il risultato nel contesto",
+      "Il testo viene inviato all'utente così com'è, senza eseguire nulla"
+    ],
+    "soluzioni": [
+      "Il programma attorno al modello esegue la funzione e rimette il risultato nel contesto"
+    ],
+    "tipologia": "singola",
+    "spiegazione": "Il modello produce solo testo: la chiamata in JSON è una richiesta. Il programma che lo ospita (l'harness dell'agente) la riconosce, esegue davvero la funzione meteo, inserisce il risultato nel contesto e richiama il modello, che formula la risposta finale. Nessun peso viene aggiornato durante l'uso."
+  }
+]
