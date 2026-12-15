@@ -1,5 +1,6 @@
 import json
 import os
+import random
 import tkinter as tk
 from collections.abc import Callable
 from tkinter import filedialog, messagebox
@@ -23,6 +24,8 @@ elenco_file: list[str] = []  # elenco file con domande scelti
 randomizza_domande = True
 randomizza_ordine_opzioni = True
 mostra_spiegazioni = True
+numero_domande: int | None = None  # massimo di domande nel quiz (None = tutte)
+PRESET_NUMERO_DOMANDE = [10, 20, 30, 40]
 
 # tipologie di domande accettate
 # singola, multiple, aperta, vero_falso
@@ -344,8 +347,61 @@ def genera_schermata_scelta_file():
     opz_spiegazioni.pack(fill="x", pady=3)
     callback_wrap.append(lambda w: opz_spiegazioni.set_wrap(w - 130))
 
+    # numero di domande (vuoto = tutte)
+    riga_numero = tk.Frame(card_opz, bg=C["card"])
+    riga_numero.pack(fill="x", pady=(12, 3))
+    tk.Label(
+        riga_numero,
+        text="Numero di domande",
+        bg=C["card"],
+        fg=C["testo"],
+        font=UI.font_testo(),
+        anchor="w",
+    ).pack(side="left")
+
+    var_numero = tk.StringVar(value=str(numero_domande) if numero_domande else "")
+    bordo_numero = tk.Frame(riga_numero, bg=C["bordo"])
+    bordo_numero.pack(side="left", padx=(12, 8))
+    solo_cifre = (root.register(lambda s: s.isdigit() and len(s) <= 5 or s == ""), "%P")
+    entry_numero = tk.Entry(
+        bordo_numero,
+        textvariable=var_numero,
+        font=UI.font_testo(),
+        width=5,
+        relief="flat",
+        bd=6,
+        bg=C["input_bg"],
+        fg=C["testo"],
+        insertbackground=C["testo"],
+        validate="key",
+        validatecommand=solo_cifre,
+    )
+    entry_numero.pack(padx=1, pady=1)
+    entry_numero.bind("<FocusIn>", lambda _: bordo_numero.config(bg=C["primario"]))
+    entry_numero.bind("<FocusOut>", lambda _: bordo_numero.config(bg=C["bordo"]))
+
+    for testo, valore in [("Tutte", "")] + [(str(n), str(n)) for n in PRESET_NUMERO_DOMANDE]:
+        UI.bottone(
+            riga_numero,
+            testo,
+            lambda v=valore: var_numero.set(v),
+            "secondario",
+            UI.font_piccolo(),
+            padx=10,
+            pady=4,
+        ).pack(side="left", padx=(0, 6))
+
+    tk.Label(
+        card_opz,
+        text="Lascia vuoto per usare tutte le domande dei file scelti.",
+        bg=C["card"],
+        fg=C["testo_secondario"],
+        font=UI.font_info(),
+        anchor="w",
+    ).pack(fill="x")
+
     def conferma():
-        global randomizza_domande, randomizza_ordine_opzioni, mostra_spiegazioni
+        global randomizza_domande, randomizza_ordine_opzioni, mostra_spiegazioni, numero_domande
 
         # aggiorno elenco file scelti
         for var, file in scelte:
@@ -359,6 +415,8 @@ def genera_schermata_scelta_file():
         randomizza_domande = var_ordine_domande_random.get()
         randomizza_ordine_opzioni = var_ordine_opzioni_random.get()
         mostra_spiegazioni = var_spiegazioni.get()
+        testo_numero = var_numero.get().strip()
+        numero_domande = int(testo_numero) if testo_numero.isdigit() and int(testo_numero) > 0 else None
         inizio_quiz()
 
     btn = UI.bottone(
@@ -1052,6 +1110,15 @@ def inizializza_dati():
     # randomizza le domande
     if randomizza_domande:
         domande = utils.randomizza_lista(domande)
+
+    # limita il numero di domande: sottoinsieme casuale, che mantiene l'ordine
+    # originale se l'ordine casuale è disattivato
+    if numero_domande is not None and numero_domande < len(domande):
+        if randomizza_domande:
+            domande = domande[:numero_domande]
+        else:
+            scelti = sorted(random.sample(range(len(domande)), numero_domande))
+            domande = [domande[i] for i in scelti]
 
 
 def vai_a_domanda(i):
